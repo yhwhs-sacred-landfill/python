@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+
+import os
+import re
+import sys
+import time
+import json
+
+import asyncio
+import aiohttp
+import aiofile
+
+import alphatrai
+
+tickers = alphatrai.data.get_default_tickers('trade')
+
+
+def qualify_url(url, page_num):
+    return url if page_num == 1 else f'{url}?page={page_num}'
+
+
+async def fetch(loop, client, base_url, ticker, auth):
+
+    params = {
+        'identifier': ticker,
+        'start_date': '2008-06-22',
+        'frequency': 'daily',
+        'sort_order': 'desc',
+        'page_size': 1000
+    }
+
+    for item in ('adj_open_price', 'adj_close_price'):
+
+        params['item'] = item
+        next_page = 1
+        data = []
+
+        while True:
+
+            url = qualify_url(base_url, next_page)
+
+            params['page_number'] = next_page
+
+            async with client.get(url, params=params, auth=auth) as response:
+
+                try:
+                    assert response.status == 200
+                except:
+                    print(response)
+                    sys.exit(1)
+
+                content = await response.read()
+                # __import__('IPython').embed()
+                page = json.loads(content)
+                data += page['data']
+
+                current_page = page['current_page']
+                total_pages  = page['total_pages']
+
+                if total_pages == 0: return # for the good old "PUK_" stock
+
+                #print(f'Got page {current_page} of {total_pages} '
+                #      f'for item {item} of ticker {ticker}')
+
+                if current_page == total_pages:
+                    break
+                else:
+                    next_page = current_page + 1
+
+                del page
+                del content
+
+        # once we've got all the pages: write the file asynchronously
+        aio_file = aiofile.AIOFile(f'{ticker}_{item}', 'wb+', loop = loop)
+        await aio_file.write(json.dumps(data).encode())
+        await aio_file.fsync()
+        aio_file.close()
+        del data
+
+    print(f'Done fetching data for {ticker}')
+
+
+DATA_DIR = 'files'
+
+if not os.path.exists(DATA_DIR):
+    os.makedirs(DATA_DIR, exist_ok = True)
+
+# The god account
+auth = aiohttp.helpers.BasicAuth(
+    '613d2b65daaead422bf3cd95e527ada3',
+    password = '07eee091772d629d297e9d933f7ece51'
+)
+
+# Jason account
+#auth = aiohttp.helpers.BasicAuth(
+#    'a17920341b7367b7b62de3de7a87c697',
+#    password = 'e47dcd0edbad8507ed46afce4ccad4ca'
+#)
+
+# Av Lab Unpaid Account
+#auth = aiohttp.helpers.BasicAuth(
+#    'd6d30be11ba15937212fc077cf5e69c3',
+#    password = '23cd96d4dc91b7cb1e4909574b3a7b3d'
+#)
+
+def ohlord(tickers):
+
+    base_url = 'https://api.intrinio.com/historical_data'
+
+    os.chdir(DATA_DIR)
+
+    loop = asyncio.get_event_loop()
+
+    client = aiohttp.ClientSession(loop = loop)
+
+    futures = [asyncio.ensure_future(fetch(loop,client,base_url,ticker,auth))
+               for ticker in tickers]
+
+    results = loop.run_until_complete(asyncio.gather(*futures))
+
+    client.close()
+
+    loop.close()
+
+    os.chdir('..')
+
+import multiprocessing as mp
+
+N = len(tickers) // 4
+chunks = []
+chunks.append(tickers[0*N:1*N])
+chunks.append(tickers[1*N:2*N])
+chunks.append(tickers[2*N:3*N])
+chunks.append(tickers[3*N:])
+
+ps = [mp.Process(target = ohlord, args = (chunks[i],))
+      for i in range(mp.cpu_count())]
+
+[p.start() for p in ps]
+[p.join() for p in ps]
+

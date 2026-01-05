@@ -1,0 +1,27 @@
+#!/usr/bin/python3
+
+import random
+from curio import run
+
+from types import coroutine
+
+@coroutine
+def sleep(seconds):
+    yield ('sleep', seconds)
+
+async def sleepy(seconds):
+    print('Yawn. Getting sleepy.')
+    for i in range(10):
+        await sleep(seconds)
+    print('Awake at last!')
+
+c = sleepy(10)
+try:
+    while True:
+        result = c.send(None)
+        print(f'c.send(None) returned {result}')
+except StopIteration as e:
+    result = e.value
+    print(f'StopIteration had value {e.value}')
+finally:
+    print(f'Final result is {result}')

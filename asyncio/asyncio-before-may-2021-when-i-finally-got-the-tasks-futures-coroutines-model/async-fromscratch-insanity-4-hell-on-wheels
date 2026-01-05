@@ -1,0 +1,57 @@
+#!/usr/bin/python3
+
+# event loop with no imports
+
+def coroutine(generator):
+
+    co = generator.__code__
+
+    codetype = type(co)
+
+    generator.__code__ = codetype(
+        0,
+        0,
+        0,
+        0,
+        co.co_flags | 0x100, # 0x100 == CO_ITERABLE_COROUTINE
+        co.co_code,
+        (),
+        (),
+        (),
+        '',
+        '',
+        0,
+        b'',
+        (),
+        (),
+    )
+
+    return generator
+
+
+@coroutine
+def CoroYield():
+    yield
+
+
+async def coro(n):
+    k = n
+    while k > 0:
+        print(f"coro({n}), counter is {k}")
+        await CoroYield()
+        k -= 1
+    return n
+
+coroutines = [coro(n) for n in range(20, -1, -1)]
+
+while True:
+
+    for coroutine in coroutines:
+        try:
+            coroutine.send(None)
+        except StopIteration as e:
+            print(f"result is {e}")
+            coroutines.remove(coroutine)
+
+    if not coroutines:
+        break

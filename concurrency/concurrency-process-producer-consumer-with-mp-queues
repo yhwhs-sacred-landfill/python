@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+
+import os
+import sys
+import time
+import random
+from multiprocessing import Queue
+from multiprocessing import Process
+
+def produce(q):
+    while True:
+        value = random.random()
+        print(f"producer puts {value}")
+        q.put(value)
+        time.sleep(value)
+
+def consume(q):
+    while True:
+        value = q.get()
+        print(f"consumer gets {value}")
+
+q = Queue(maxsize = 10)
+
+producer = Process(target = produce, args = (q,))
+consumer = Process(target = consume, args = (q,))
+
+consumer.start()
+producer.start()
+
+producer.join()
+consumer.join()

@@ -1,0 +1,223 @@
+# Notes on some files I've visited #
+
+##########################
+### Objects/abstract.c ###
+##########################
+This file contains a lot of high-level functions that are called under the hood. For example, when "+=" shows up, a function with this signature is called: PyObject *PyNumber_InPlaceAdd(PyObject *v, PyObject *w). I added a function called "debug" to this file, so that we can see what's happening when we, say, add numbers, concatenate two lists, or whatever we want.
+
+PyObject *PyNumber_Negative(PyObject *o)
+{
+    PyNumberMethods *m;
+    debug("In PyNumber_Negative(PyObject *o)\n");
+    if (o == NULL)
+        return null_error();
+    m = o->ob_type->tp_as_number;
+    if (m && m->nb_negative)
+        return (*m->nb_negative)(o);
+
+    return type_error("bad operand type for unary -: '%.200s'", o);
+}
+
+
+########################
+### Include/object.h ###
+########################
+
+### I was led here by the line
+BINARY_FUNC(PyNumber_Or, nb_or, "|")
+in Objects/abstract.c
+This led me to search the source tree using
+$ grep -Er '^C*]nb_or' . | grep -v Binary
+
+This file seems to contain lots of fundamental information about python objects.
+For instance, the following is one of the more important chunks in the entire python source tree:
+
+(1) The definition of the PyObject struct
+/* Nothing is actually declared to be a PyObject, but every pointer to
+ * a Python object can be cast to a PyObject*.  This is inheritance built
+ * by hand.  Similarly every pointer to a variable-size Python object can,
+ * in addition, be cast to PyVarObject*.
+ */
+typedef struct _object {
+    _PyObject_HEAD_EXTRA
+    Py_ssize_t ob_refcnt;
+    struct _typeobject *ob_type;
+} PyObject;
+
+(2) The _PyObject_HEAD_EXTRA inside a PyObject struct
+/* Define pointers to support a doubly-linked list of all live heap objects. */
+// Note to self: This is almost certainly important for implementing cyclic gc.
+#define _PyObject_HEAD_EXTRA            \
+    struct _object *_ob_next;           \
+    struct _object *_ob_prev;
+
+### So unwrapping the above macro, a PyObject struct becomes
+
+typedef struct _object {
+    struct _object *_ob_next;
+    struct _object *_ob_prev;
+    Py_ssize_t ob_refcnt;
+    struct _typeobject *ob_type;
+} PyObject;
+
+### Py_ssize_t is just ssize_t (this is typedefed in pyport.h), 
+### and ssize_t is a signed long on 64 bit linux, 
+### (size_t is an unsigned long) so...
+
+typedef struct _object {
+    struct  _object     *_ob_next;      // A pointer to the next heap-allocated object
+    struct  _object     *_ob_prev;      // A pointer to the prev heap-allocated object
+    long    ob_refcnt;                  // The refcount of this object
+    struct  _typeobject *ob_type;       // I think this is the "arbitrary C data" Thomas Wouters mentioned
+} PyObject;
+
+### One more thing we need to find: _typeobject
+
+Grepping the Include directory... and filtering to lines with a typedef
+./object.h:typedef struct _typeobject PyTypeObject; /* opaque */
+./object.h:typedef struct _typeobject {
+
+Here's the definition of _typeobject:
+
+#ifdef Py_LIMITED_API
+typedef struct _typeobject PyTypeObject; /* opaque */
+#else
+typedef struct _typeobject {
+    PyObject_VAR_HEAD
+    const char *tp_name; /* For printing, in format "<module>.<name>" */
+    Py_ssize_t tp_basicsize, tp_itemsize; /* For allocation */
+
+    /* Methods to implement standard operations */
+
+    destructor tp_dealloc;
+    printfunc tp_print;
+    getattrfunc tp_getattr;
+    setattrfunc tp_setattr;
+    void *tp_reserved; /* formerly known as tp_compare */
+    reprfunc tp_repr;
+
+    /* Method suites for standard classes */
+
+    PyNumberMethods *tp_as_number;
+    PySequenceMethods *tp_as_sequence;
+    PyMappingMethods *tp_as_mapping;
+
+    /* More standard operations (here for binary compatibility) */
+
+    hashfunc tp_hash;
+    ternaryfunc tp_call;
+    reprfunc tp_str;
+    getattrofunc tp_getattro;
+    setattrofunc tp_setattro;
+
+    /* Functions to access object as input/output buffer */
+    PyBufferProcs *tp_as_buffer;
+
+    /* Flags to define presence of optional/expanded features */
+    unsigned long tp_flags;
+
+    const char *tp_doc; /* Documentation string */
+
+    /* Assigned meaning in release 2.0 */
+    /* call function for all accessible objects */
+    traverseproc tp_traverse;
+
+    /* delete references to contained objects */
+    inquiry tp_clear;
+
+    /* Assigned meaning in release 2.1 */
+    /* rich comparisons */
+    richcmpfunc tp_richcompare;
+
+    /* weak reference enabler */
+    Py_ssize_t tp_weaklistoffset;
+
+    /* Iterators */
+    getiterfunc tp_iter;
+    iternextfunc tp_iternext;
+
+    /* Attribute descriptor and subclassing stuff */
+    struct PyMethodDef *tp_methods;
+    struct PyMemberDef *tp_members;
+    struct PyGetSetDef *tp_getset;
+    struct _typeobject *tp_base;
+    PyObject *tp_dict;
+    descrgetfunc tp_descr_get;
+    descrsetfunc tp_descr_set;
+    Py_ssize_t tp_dictoffset;
+    initproc tp_init;
+    allocfunc tp_alloc;
+    newfunc tp_new;
+    freefunc tp_free; /* Low-level free-memory routine */
+    inquiry tp_is_gc; /* For PyObject_IS_GC */
+    PyObject *tp_bases;
+    PyObject *tp_mro; /* method resolution order */
+    PyObject *tp_cache;
+    PyObject *tp_subclasses;
+    PyObject *tp_weaklist;
+    destructor tp_del;
+
+    /* Type attribute cache version tag. Added in version 2.6 */
+    unsigned int tp_version_tag;
+
+    destructor tp_finalize;
+
+#ifdef COUNT_ALLOCS
+    /* these must be last and never explicitly initialized */
+    Py_ssize_t tp_allocs;
+    Py_ssize_t tp_frees;
+    Py_ssize_t tp_maxalloc;
+    struct _typeobject *tp_prev;
+    struct _typeobject *tp_next;
+#endif
+} PyTypeObject;
+#endif
+
+
+### Later, we see the following typedefs, which are used to define unary, binary, and ternary operators
+typedef PyObject * (*unaryfunc)(PyObject *);
+typedef PyObject * (*binaryfunc)(PyObject *, PyObject *);
+typedef PyObject * (*ternaryfunc)(PyObject *, PyObject *, PyObject *);
+
+So:
+unaryfunc  is a pointer to a function (taking 1 PyObject *) returning a PyObject *
+binaryfunc is a pointer to a function (taking 2 PyObject *) returning a PyObject *
+
+
+########################
+### Include/pyport.h ###
+########################
+
+### Things defined for portability
+Symbols and macros to supply platform-independent interfaces to basic
+C language & library operations whose spellings vary across platforms.
+
+Please try to make documentation here as clear as possible:  by definition,
+the stuff here is trying to illuminate C's darkest corners.
+...
+*/
+
+### This file contains the definition of Py_ssize_t
+./pyport.h:typedef ssize_t         Py_ssize_t;
+
+### PyAPI_FUNC
+PyAPI_FUNC(type): Declares a public Python API function and return type
+
+Notice: PyAPI_FUNC shows up 3 times in this file.
+The first two appear to be for cygwin or embedded situations. The third is just:
+#ifndef PyAPI_FUNC
+#       define PyAPI_FUNC(RTYPE) RTYPE
+#endif
+
+This seems pointless at first, until we see the lines right after it:
+#ifndef PyAPI_DATA
+#       define PyAPI_DATA(RTYPE) extern RTYPE
+#endif
+
+So I guess that since functions are globally visible in C by default (but variables aren't)
+the PyAPI_FUNC macro isn't 100% necessary in a normal C environment, but it's provided for consistency
+and/or as a form of documentation, to state that we intent this function to be exported, and visible
+in the Python API. There may be some code in the makefile, in setup scripts, or somewhere else, that uses
+this in a more useful way.
+
+

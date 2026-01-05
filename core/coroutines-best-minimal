@@ -1,0 +1,36 @@
+#!/usr/bin/python3
+
+import os, sys, re, glob, time
+
+# Note: We don't need to call server.send(None) to get the
+# generator to its first yield statement, because the "coroutine"
+# decorator defined below does this for us :)
+
+def coroutine(f):
+    def started(*args, **kwargs):
+        cr = f(*args, **kwargs)
+        cr.send(None)   # Same as next(cr). Gets us to the 1st yield.
+        return cr
+    return started
+
+@coroutine
+def server():
+    print("Server has begun execution")
+    send = 0
+    while True:
+        recv = yield send
+        time.sleep(0.1)
+        send = recv + 2
+        print("%s -> server -> %s" % (recv, send))
+
+def client(server):
+    print("Client has begun execution")
+    send = 100
+    while send < 150:
+        recv = server.send(send)
+        time.sleep(0.1)
+        send = recv + 1
+        print("%s -> client -> %s" % (recv, send))
+
+s = server()        # This is a generator
+c = client(s)       # This is a regular function

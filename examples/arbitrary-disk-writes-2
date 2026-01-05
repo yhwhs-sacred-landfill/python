@@ -1,0 +1,37 @@
+#!/usr/bin/python3
+
+# Implementing a NULL filesystem, or "I fucking love this shit: a story"
+
+# (1) dd a usb stick with zeros
+# dd if=/dev/zero of=/dev/sdb bs=1M
+
+# (2) Check that it worked:
+# hexdump -C /dev/sdb
+
+# (3) Open python as root, and get out my trusty example picture
+ifp = open("les.jpg", "rb+")
+ofp = open("/dev/sdb", "rb+")
+ofp.seek(0x6900)
+ofp.write(ifp.read())
+ofp.close()
+ifp.close()
+
+# (4) Exit python, and run the following
+# hexdump -Cv -s $[0x6900-0x30] /dev/sdb | head -n 10
+# We should be able to see the zeros end at 0x6900, where a file begins.
+# If we want, we can check that the file was written correctly like this:
+# foremost -v -t jpg -i /dev/sdb -o ./recovered
+
+# (5) Open python as root again, and grab that bitch!
+ifp = open("/dev/sdb", "rb+")
+ofp = open("recovered.jpg", "wb+")
+ifp.seek(0x6900)
+ofp.write(ifp.read(0x3678de))
+ofp.close()
+ifp.close()
+
+import os
+os.chmod("recovered.jpg", 0o666)
+
+# The recovered file is *identical* to the original, as we can verify
+# with a sha256sum

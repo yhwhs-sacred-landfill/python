@@ -1,0 +1,259 @@
+#!/usr/bin/python3
+
+import os
+import re
+import sys
+import glob
+import string
+import numpy as np
+from matplotlib import pyplot as plt
+from os.path import abspath, basename, isdir, isfile, join, split
+
+# my csv parsing class
+from jlib import CSV, enter_dir, debug
+
+class Graph:
+
+    stats = dict(raw = lambda x: x, mean = np.mean, median = np.median)
+
+    def __init__(self, pairs, xvar='', yvar='', title='', stat = 'raw'):
+        xs = [pair[0] for pair in pairs]
+        ys = [pair[1] for pair in pairs]
+        # xs, ys = list(zip(*pairs))
+
+        # Make the x-sorted pairs first, so line plots work as expected
+        assert(len(xs) == len(ys))
+        raw_pairs       = list(zip(xs, ys))
+        self.pairs      = sorted(raw_pairs, key = lambda p: p[0])
+        self.xs,self.ys = list(zip(*self.pairs))
+
+        self.xvar   = self.xlabel = xvar
+        self.yvar   = self.ylabel = yvar
+        self.stat   = stat
+        self.title  = (title) if (title) else \
+            "%s vs %s\nstat: %s" % (yvar, xvar, stat)
+
+    def above(self, x):
+        return [pair[1] for pair in self.pairs if pair[0] == x]
+
+    def statGraph(self, stat):
+        kwds  = dict(xvar=self.xvar, yvar=self.yvar)
+
+        func  = self.stats[stat]
+        pairs = [(x, func(self.above(x))) for x in set(self.xs)]
+        graph = type(self)(pairs, stat = stat, **kwds)
+
+        return graph
+
+
+class Trial:        
+
+    def __init__(self, subject, trial_dict):
+        self.__dict__.update(trial_dict)
+        self.subject            = subject
+        self.fuckup             = False
+
+    @property
+    def relrt(self):
+        controls = [t for t in self.subject.trials
+                    if ((t.letter == self.letter) 
+                    and (t.offset == 0))]
+        assert(len(controls) == 1)
+        return (self.reactionTime - controls[0].reactionTime)
+
+    def __str__(self):
+        fmt  = (self.subject.perm, self.number, self.letter,
+                ('+' if (self.offset >= 0) else '-'),
+                str(abs(self.offset)), self.correctResponse,
+                self.subjectResponse,  '+' if self.isCorrect else '-')
+        return "{0}.{1:03d}: {2} {3} {4} = {5} | {6} ({7})".format(*fmt)
+
+
+class Subject:
+
+    def __init__(self, subject_csv):
+        self.__dict__.update(CSV(subject_csv).dicts[0])
+        self.trials = [Trial(self,d) for d in CSV("trials.csv").dicts]
+        self.graphs = []
+        self.register(self)
+
+    def getGraph(self, xvar, yvar, stat):
+        graphs = [g for g in self.graphs if
+                 (g.xvar == xvar) and (g.yvar == yvar) and
+                 (g.stat == stat if (stat != '') else True)]
+        assert(len(graphs) == 1)
+        return graphs[0]
+
+    def getTrials(self, correct = None, selector = lambda t: True,
+                        offsets = None, offset  = None,
+                        letters = None, letter  = None):
+        ts = [t for t in self.trials
+            if  ((t.isCorrect==correct) if (correct != None) else True)
+            and ((t.offset in offsets)  if (offsets != None) else True)
+            and ((t.offset == offset)   if (offset  != None) else True)
+            and ((t.letter in letters)  if (letters != None) else True)
+            and ((t.letter == letter)   if (letter  != None) else True)
+            and (selector(t))
+        ]
+        return ts
+
+    # class-level descriptors
+    List = []
+    register  = classmethod(lambda cls, subj: cls.List.append(subj))
+    def makeselector(func): return classmethod(
+        lambda cls, *args: [o for o in cls.List if func(o, *args)])
+    computer  = makeselector(lambda s,n: s.computer  == n)
+    condition = makeselector(lambda s,n: s.condition == n)
+    potatos   = makeselector(lambda s,n=5: len(s.Fuckups) >= n)
+
+    # subject-level descriptors
+    fuckups = property(lambda s:[t for t in s.trials if not t.isCorrect])
+    Fuckups = property(lambda s:[t for t in s.fuckups if t.offset == 0])
+    offsets = property(lambda s:[i*s.condition for i in range(-3,4)])
+
+    # fluff
+    def __str__(self):
+        return """Subject:
+        perm:       {0}
+        computer:   {1}
+        condition:  {2}
+        random:     {3}""".format(
+            self.perm, self.computer, self.condition, self.random
+        )
+
+
+def do_assertions(subjects):
+    # Make sure all subjects now have the same set of attributes!
+    assert(all([dir(s) == dir(subjects[0]) for s in subjects]))
+    # Test our Subject classmethods
+    assert(all([s.computer  == 4 for s in Subject.computer(4)]))
+    assert(all([s.condition == 2 for s in Subject.condition(2)]))
+    assert(all([s not in subjects for s in Subject.potatos()]))
+
+def main():
+    os.chdir(os.path.abspath("data"))
+    for perm_dir in glob.glob("[0-9]*[0-9]"):
+        os.chdir(perm_dir)
+        subject = Subject("subject.csv")
+        os.chdir("..")
+    os.chdir("..")
+
+    # Filter out the potatos
+    subjects = [s for s in Subject.List if s not in Subject.potatos()]
+    print("All subjects: ", len(Subject.List))
+    print("Non-potatos:  ", len(subjects))
+    do_assertions(subjects)
+
+
+    # Get ready to make the 
+    xvar, yvar = ('offsets', 'relrts')
+    enter_dir('plots')
+    enter_dir("%s-vs-%s" % (yvar, xvar))
+
+    # Make the graph objects
+    for s in subjects:
+        pairs = [(t.offset, t.relrt) for t in s.trials]
+        g0    = Graph(pairs, xvar = xvar, yvar = yvar)
+        s.graphs = [g0, g0.statGraph('mean'), g0.statGraph('median')]
+        assert(g0 == s.getGraph(xvar, yvar, 'raw'))
+
+    def add_graph_to_plot(graph, type='bo', xticks=[]):
+        plt.plot(graph.xs, graph.ys, type)
+        plt.title(graph.title)
+        plt.xlabel(graph.xlabel)
+        plt.ylabel(graph.ylabel)
+        plt.xticks(xticks) if (xticks) else None
+
+    def make_all_plots(s, con, i):
+        lock.acquire()
+        g_raw    = s.getGraph(xvar, yvar, 'raw')
+        g_mean   = s.getGraph(xvar, yvar, 'mean')
+        g_median = s.getGraph(xvar, yvar, 'median')
+        prefix   = s.perm
+
+        # raw
+        suffix = 'basic'
+        debug("{prefix}: making graph {suffix}".format(**locals()))
+        add_graph_to_plot(g_raw, xticks = s.offsets)
+        plt.savefig("{0}-{1}.svg".format(prefix, suffix))
+        plt.close()
+
+        # mean
+        suffix = 'mean'
+        debug("{prefix}: making graph {suffix}".format(**locals()))
+        add_graph_to_plot(g_raw,  'bo', xticks = s.offsets)
+        add_graph_to_plot(g_mean, 'go', xticks = s.offsets)
+        add_graph_to_plot(g_mean, 'g-', xticks = s.offsets)
+        plt.savefig("{0}-{1}.svg".format(prefix, suffix))
+        plt.close()
+
+        # median
+        suffix = 'median'
+        debug("{prefix}: making graph {suffix}".format(**locals()))
+        add_graph_to_plot(g_raw,    'bo', xticks = s.offsets)
+        add_graph_to_plot(g_median, 'go', xticks = s.offsets)
+        add_graph_to_plot(g_median, 'g-', xticks = s.offsets)
+        plt.savefig("{0}-{1}.svg".format(prefix, suffix))
+        plt.close()
+
+        print("Writing to pipe: %s" % i)
+        con.send("message from %s (%s)" % (s.perm, i))
+        con.close()
+
+        lock.release()
+
+    # Make the plots in parallel
+    from multiprocessing import Process, BoundedSemaphore, cpu_count
+    import multiprocessing as mp
+    lock = BoundedSemaphore(cpu_count())
+    #ps = [Process(target=make_all_plots, args=(s,)) for s in subjects]
+
+    ps = []
+    pipes = []
+    i = 0
+    for s in subjects:
+        pipe = mp.Pipe()
+        pipe[0].index = i
+        pipes.append(pipe[0])
+        p = Process(target=make_all_plots, args=(s,pipe[1],i))
+        ps.append(p)
+        i += 1
+
+    msgs = []
+    [p.start() for p in ps]
+
+    while any([p.is_alive() for p in ps]):
+        for pipe in pipes:
+            if pipe.poll():
+                print("Reading from pipe %s" % pipe.index)
+                msg = pipe.recv()
+                msgs.append(msg)
+                pipes.remove(pipe)
+
+    [p.join()  for p in ps]
+    debug("Done making plots")
+    for msg in msgs:
+        print(msg)
+
+    os.chdir('../..')
+
+if __name__ == '__main__':
+    try: 
+        main()
+    except KeyboardInterrupt: 
+        sys.stdout.write('\b\bClean exit\n')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,47 @@
+#!/usr/bin/python2
+
+from __future__ import division
+import pygame
+
+pygame.init()
+w, h = 400, 400     # w, h = 1366, 750
+WHITE=(255, 255, 255)
+
+
+### Make a window ###
+screen = pygame.display.set_mode((w, h)) # screen appears
+pygame.display.set_caption("Social Decision Making")
+
+
+### Text ###
+pygame.font.init()
+# Basic Text
+font = pygame.font.Font(pygame.font.get_default_font(), 20)
+greeting = font.render("Hello World!", True, WHITE)
+screen.blit(greeting, (10, h-60))
+pygame.display.flip()
+# Centered text
+font = pygame.font.Font(pygame.font.get_default_font(), 20)
+msg = "Welcome to the experiment!"
+msgSize = font.size(msg)
+msgRendered = font.render(msg, True, WHITE)
+screen.blit(msgRendered, [(w-msgSize[0])/2, (h-msgSize[1])/2])
+pygame.display.flip()
+
+### Images ###
+backgroundRaw = pygame.image.load("pictures/background.jpg").convert()
+background    = pygame.transform.scale(backgroundRaw, (w, h))
+screen.blit(background, (0, 0))
+pygame.display.flip()
+
+
+### Sounds ###
+pygame.mixer.init()
+music = pygame.mixer.Sound("sounds/music.wav")
+music.play()
+music.stop()
+
+raw_input() # Press enter in the terminal to exit
+
+# GTFO
+pygame.quit()

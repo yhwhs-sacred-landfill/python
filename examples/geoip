@@ -1,0 +1,22 @@
+#!/usr/bin/python3
+
+import os, re, sys
+import urllib.request as urllib
+
+# argument 1 should be an ipv4 address
+try:    ip = str(sys.argv[1])
+except: sys.exit("Usage: geoip <ip>")
+
+# grab the page
+url = 'http://www.geoiptool.com/en/?IP=' + ip
+page = urllib.urlopen(url).read().decode()
+
+# parse the page
+ipv4 = re.findall("(?<=<div>)IP Address: [^<]*(?=</div>)*", page)
+city = re.findall("(?<=<div>)City: [^<]*(?=</div>)*", page)
+ctry = re.findall("(?<=<div>)Country: [^<]*(?=</div>)*", page)
+
+# List comprehensions can have side effect. Use this for great funs. :D
+[print(x) for x in ipv4]
+[print(x) for x in city]
+[print(x) for x in ctry]

@@ -1,0 +1,10 @@
+#!/bin/bash
+
+if [[ $1 == "cow" ]]; then
+    fortune -a hitchhiker | xcowsay
+elif [[ $1 == "trash" ]]; then
+    /home/jason/bin/trash
+fi
+
+# Record that the button was pushed
+echo "gtk2_bash.py run on $(date) with argument $1" >> ./gtk2_bash_history

@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# compile and run a cuda file
+
+[[ -z "$1" ]] && echo "usage: $(basename $0) <filename.cu>" && exit 1
+
+input="$1" && output=${input%.*} && nvcc -o "$output" "$input" && ./"${output}"

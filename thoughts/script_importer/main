@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+
+import script_importer
+script_importer.install()
+
+# this works if and only if pywhich is in our PATH
+try:
+    import pywhich
+    print(pywhich('os'))
+except:
+    pass
+
+# so let's add the current directory to our PATH
+import os
+os.environ['PATH'] = os.getenv('PATH') + ':.'
+
+# now it works
+import pywhich
+print(pywhich('os'))
+print(pywhich('pywhich'))
+
+# At this point we can move pywhich to our ~/bin,
+# and begin executing it from bash and importing it
+# as a script, even though it doesn't have a .py
+# extension.
+
+# Note:
+# We've used a convenient hack above in which we made
+# the module callable. Though it isn't strictly necessary
+# in order to import scripts, it's nice, so it's worth
+# talking about how we can support this.
+#
+# 1. We can do this using the hack where we put the
+# module's main function in sys.modules under the
+# module's name, or we can do it in the import hook,
+# by returning a callable subclass of module.
+# Let's do the latter, since then we can call the
+# module without losing access to its other functions
+# and attributes.
+

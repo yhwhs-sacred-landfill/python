@@ -1,0 +1,90 @@
+#!/usr/bin/python3
+
+from curio import run
+
+import time
+import random
+
+print("""
+##################
+### async with ###
+##################
+""")
+
+class AsyncManager:
+
+    async def __aenter__(self):
+        print('Entering async with')
+
+    async def __aexit__(self, ty, val, tb):
+        print('Exiting async with')
+
+async def async_func():
+    return 
+
+async def async_with():
+    m = AsyncManager()
+    async with m:
+        print('Inside async with!')
+
+run(async_with)
+
+print("""
+#################
+### async for ###
+#################
+""")
+
+class AsyncCountdownIter:
+
+    def __init__(self, n):
+        self.n = n
+
+    async def __anext__(self):
+        self.n -= 1
+        if self.n < 0:
+            raise StopAsyncIteration
+        return self.n + 1
+
+class AsyncCountdown:
+
+    def __init__(self, start):
+        self.start = start
+
+    def __aiter__(self):
+        return AsyncCountdownIter(self.start)
+
+
+async def async_for(n = 10):
+    async for k in AsyncCountdown(n):
+        print('T-minus', k)
+
+run(async_for)
+
+print("""
+###########################
+### async for (simpler) ###
+###########################
+""")
+
+class AsyncCountdown:
+
+    def __init__(self, start):
+        self.start = start
+        self.n = self.start
+
+    def __aiter__(self):
+        return self
+
+    async def __anext__(self):
+        if self.n < 0:
+            raise StopAsyncIteration
+        self.n -= 1
+        return self.n + 1
+
+async def async_for_comp(n = 10):
+    results = [f'J-minus {k}' async for k in AsyncCountdown(n)]
+    return results
+
+results = run(async_for_comp)
+[print(r) for r in results]

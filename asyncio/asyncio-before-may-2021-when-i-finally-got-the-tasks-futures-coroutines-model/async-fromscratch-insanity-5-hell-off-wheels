@@ -1,0 +1,30 @@
+#!/usr/bin/python3
+
+# event loop with no imports
+
+def CoroYield(): yield
+co = CoroYield.__code__
+code=type(co)(0,0,0,0,co.co_flags|0x100,co.co_code,(),(),(),'','',0,b'',(),())
+CoroYield.__code__ = code
+
+async def coro(n):
+    k = n
+    while k > 0:
+        print(f"coro({n}), counter is {k}")
+        await CoroYield()
+        k -= 1
+    return n
+
+coroutines = [coro(n) for n in range(20, -1, -1)]
+
+while True:
+
+    for coroutine in coroutines:
+        try:
+            coroutine.send(None)
+        except StopIteration as e:
+            print(f"result is {e}")
+            coroutines.remove(coroutine)
+
+    if not coroutines:
+        break

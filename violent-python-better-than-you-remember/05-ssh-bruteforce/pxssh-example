@@ -1,0 +1,25 @@
+#!/usr/bin/python2
+
+import pxssh
+
+def send_command(child, cmd):
+    child.sendline(cmd)
+    child.prompt()
+    print child.before
+
+def connect(host, user, password):
+    try:
+        child = pxssh.pxssh()
+        child.login(host, user, password)
+        return child
+    except:
+        print '[-] Error Connecting'
+        exit(0)
+
+user = 'jason'
+host = 'turingr'
+password = raw_input('Gimmie yo password: ')
+cmd = 'echo boop | cowsay > boop.txt'
+
+child = connect(host, user, password)
+send_command(child, cmd)

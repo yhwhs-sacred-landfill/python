@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+
+import os
+import re
+import bs4
+import time
+import asyncio
+import aiohttp
+
+global GLOBAL_MAX
+
+GLOBAL_MAX = 0
+
+def qualify_url(url, n):
+    return url if n == 1 else f"{url}/{n}"
+
+async def fetch(url, session, wait):
+
+    global GLOBAL_MAX
+
+    # await asyncio.sleep(0.001)
+
+    async with session.get(url) as response:
+
+        content = await response.read()
+
+        page = content.decode()
+
+        # soup = bs4.BeautifulSoup(page, 'lxml')
+        # threads = soup.find_all('div', attrs = {'class': 'thread'})
+        # post_lists = [thread.find_all('div', attrs = {'class': 'post reply'}) for thread in threads]
+        # final_posts = [post_list[-1] for post_list in post_lists if len(post_list) > 1]
+        # final_ids = [final_post.get('id').replace('p', '') for final_post in final_posts]
+        # final_ids = sorted([*map(int, final_ids)])
+
+        # post_ids = sorted(set(re.findall('(?<=Reply to this post">)\d+(?=</a>)', page)))
+        post_ids = set(re.findall('(?<=#q)\d+(?=")', page))
+
+        post_id = max(int(x) for x in post_ids)
+
+        if post_id > GLOBAL_MAX:
+            GLOBAL_MAX = post_id
+            print(post_id)
+
+        return GLOBAL_MAX
+
+
+url = 'http://boards.4chan.org/b'
+
+loop = asyncio.get_event_loop()
+session = aiohttp.ClientSession(loop = loop)
+
+while True:
+    futures = [asyncio.ensure_future(fetch(url, session, wait)) for wait in range(1000)]
+    results = loop.run_until_complete(asyncio.gather(*futures))
+
+loop.run_until_complete(session.close())

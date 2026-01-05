@@ -1,0 +1,53 @@
+#!/usr/bin/python3
+
+import os
+import asyncio
+import aiohttp
+import aiofile
+import multiprocessing as mp
+
+def get_filename(url):
+    return os.popen(f"youtube-dl --get-filename {url}").read().strip()
+
+def get_download_link(url):
+    return os.popen(f"youtube-dl -g {url}").read().strip()
+
+def get_file_info(url):
+    try:
+        return (get_download_link(url), get_filename(url))
+    except:
+        print(f'url failed: {url}')
+        return None
+
+async def download(client, file_info):
+
+    url, filename = file_info
+
+    loop = asyncio.get_event_loop()
+
+    async with client.get(url) as response:
+
+        content = await response.read()
+
+    aio_file = aiofile.AIOFile(filename, 'wb+', loop = loop)
+    await aio_file.write(content)
+    await aio_file.fsync()
+    aio_file.close()
+
+urls = [
+
+]
+
+loop = asyncio.get_event_loop()
+client = aiohttp.ClientSession(loop = loop)
+
+pool = mp.Pool(mp.cpu_count())
+file_infos = pool.map(get_file_info, urls)
+pool.close()
+
+futures = [asyncio.ensure_future(download(client,pair))
+           for pair in file_infos if pair]
+results = loop.run_until_complete(asyncio.gather(*futures))
+
+client.close()
+loop.close()

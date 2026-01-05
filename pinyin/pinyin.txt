@@ -1,0 +1,3035 @@
+0001 0001 一 yī one
+0002 0002 二 èr two
+0003 0003 三 sān three
+0004 0004 四 sì four
+0005 0005 五 wǔ five
+0006 0006 六 liù six
+0007 0007 七 qī seven
+0008 0008 八 bā eight
+0009 0009 九 jiǔ nine
+0010 0010 十 shí ten
+0011 0011 口 kǒu mouth
+0012 0012 日 rì day
+0013 0013 月 yuè month
+0014 0014 田 tián rice field
+0015 0015 目 mù eye
+0016 0016 古 gǔ ancient, old
+0017 2470 胡 hú recklessly, uncivilized
+0018 0017 吾 wú I (literary), I
+0019 0019 朋 péng companion
+0020 0020 明 míng bright
+0021 0021 唱 chàng sing, chant
+0022 0022 晶 jīng sparkling, sparkle
+0023 0023 品 pǐn goods
+0024 0025 昌 chāng prosperous
+0025 0026 早 zǎo early
+0026 0027 旭 xù rising sun
+0027 0028 世 shì generation
+0028 0029 胃 wèi stomach
+0029 0030 旦 dàn daybreak, nightbreak
+0030 0033 凹 āo|wā concave
+0031 0034 凸 tū convex
+0032 0036 自 zì oneself
+0033 0037 白 bái|bó white
+0034 0038 百 bǎi hundred
+0035 XXXX 皂 zào soap
+0036 0039 中 zhōng|zhòng middle, in
+0037 0040 千 qiān thousand
+0038 0041 舌 shé tongue
+0039 0042 升 shēng liter, measuring box
+0040 0043 昇 shēng rise up
+0041 0044 丸 wán pill, round
+0042 2103 卜 bǔ|bo divination, augury
+0043 0048 占 zhàn|zhān tell fortunes, fortune-telling
+0044 0049 上 shàng|shang|shǎng above
+0045 0050 下 xià below
+0046 XXXX 卡 kǎ|qiǎ card
+0047 0051 卓 zhuó eminent
+0048 0052 朝 cháo|zhāo dynasty, morning
+0049 2155 嘲 cháo|zhāo ridicule, derision
+0050 0053 只 zhǐ|zhī only
+0051 0054 貝 bèi shellfish
+0052 2736 貼 tiē paste, affix
+0053 0055 貞 zhēn chaste, upright
+0054 0056 員 yuán employee
+0055 0057 見 jiàn|xiàn see
+0056 0059 元 yuán beginning
+0057 0060 頁 yè page
+0058 0061 頑 wán stubborn
+0059 0062 凡 fán ordinary, mediocre
+0060 0066 肌 jī muscle, texture
+0061 0063 負 fù defeated, defeat
+0062 XXXX 勻 yún uniform
+0063 0065 句 jù sentence, phrase
+0064 0067 旬 xún decameron
+0065 0068 勺 sháo ladle
+0066 0069 的 de bull's eye
+0067 0070 首 shǒu heads, neck
+0068 0073 直 zhí straight, straightaway
+0069 0832 置 zhì set up, placement
+0070 0074 具 jù tool
+0071 0075 真 zhēn true
+0072 0076 工 gōng work, craft
+0073 0077 左 zuǒ left
+0074 0078 右 yòu right
+0075 0079 有 yǒu possess
+0076 0080 賄 huì bribe
+0077 0081 貢 gòng tribute
+0078 0082 項 xiàng item, paragraph
+0079 0083 刀 dāo sword
+0080 0084 刃 rèn blade
+0081 0085 切 qiē|qiè cut
+0082 0086 召 zhào summon, seduce
+0083 0087 昭 zhāo evident, shining
+0084 0088 則 zé rule
+0085 0089 副 fù vice-
+0086 0091 丁 dīng|zhēng fourth, street
+0087 XXXX 叮 dīng sting
+0088 0093 可 kě|kè can
+0089 XXXX 哥 gē older brother
+0090 0094 頂 dǐng crest, place on the head
+0091 0071 乙 yǐ second, fish guts
+0092 0095 子 zǐ|zi child
+0093 0096 孔 kǒng cavity
+0094 XXXX 吼 hǒu roar
+0095 0097 了 le|liǎo|liào|liāo|liáo (-ed), complete
+0096 0098 女 nǚ woman
+0097 0099 好 hǎo|hào|hāo good, fond
+0098 0100 如 rú be like, likeness
+0099 0101 母 mǔ mother, mama
+0100 0102 貫 guàn pierce
+0101 0103 兄 xiōng elder brother
+0102 0104 克 kè|kēi overcome
+0103 0105 小 xiǎo small, little
+0104 0106 少 shǎo|shào few
+0105 XXXX 吵 chǎo|chāo noisy
+0106 0107 大 dà|dài large
+0107 2903 尖 jiān tip, sharp point
+0108 0109 夕 xī evening
+0109 0108 多 duō many
+0110 XXXX 夠 gòu enough
+0111 0111 外 wài outside
+0112 0112 名 míng name
+0113 0125 厚 hòu thick
+0114 0113 石 shí|dàn stone
+0115 0117 砂 shā gravel, sand
+0116 0123 妙 miào wonderful, exquisite
+0117 0114 肖 xiào|Xiāo resemble, resemblance
+0118 0118 削 xiāo|xuē peel, plane
+0119 0119 光 guāng ray
+0120 0120 太 tài overly, plump
+0121 0124 省 shěng|xǐng economize, focus
+0122 0126 奇 qí|jī strange
+0123 0127 川 chuān stream
+0124 0128 州 zhōu state
+0125 0129 順 shùn obey
+0126 0130 水 shuǐ water
+0127 0132 永 yǒng eternity
+0128 0934 求 qiú request
+0129 0133 泉 quán spring
+0130 0134 原 yuán flatlands, meadow
+0131 0135 願 yuàn wish, petition
+0132 0138 沖 chōng wash away, open sea
+0133 0136 泳 yǒng swim
+0134 2289 洲 zhōu continent
+0135 0137 沼 zhǎo marsh
+0136 2296 沙 shā sand, grains of sand
+0137 0139 江 jiāng Yangtze, creek
+0138 0140 汁 zhī juice, soup
+0139 0141 潮 cháo tide
+0140 0142 源 yuán source
+0141 0143 活 huó lively
+0142 0144 消 xiāo extinguish
+0143 0145 況 kuàng situation, but of course
+0144 0146 河 hé river
+0145 0148 湖 hú lake
+0146 0149 測 cè fathom
+0147 0150 土 tǔ soil
+0148 0160 均 jūn equal, level
+0149 XXXX 肚 dù|dǔ belly
+0150 2190 填 tián fill in, stuff up
+0151 0151 吐 tǔ|tù spit
+0152 XXXX 哇 wa|wā waaah!
+0153 0045 寸 cùn Chinese inch, measurement
+0154 0156 封 fēng seal
+0155 0158 寺 sì Buddhist temple
+0156 0159 時 shí time
+0157 0161 火 huǒ fire
+0158 0168 灰 huī ashes
+0159 0163 煩 fán vexed, anxiety
+0160 0162 炎 yán inflammation
+0161 0164 淡 dàn thin
+0162 0167 災 zāi disaster
+0163 0170 照 zhào illuminate
+0164 0171 魚 yú fish
+0165 0172 漁 yú fishing
+0166 2095 堯 尭 Yáo Yao, lofty
+0167 1200 燒 焼 shāo fever, bake
+0168 1201 曉 暁 xiǎo dawn, daybreak
+0169 0173 里 lǐ|li li, ri
+0170 0177 量 liàng|liáng quantity
+0171 0179 埋 mái|mán bury
+0172 0174 黑 黒 hēi black
+0173 0169 點 点 diǎn spot
+0174 0175 墨 mò black ink
+0175 0018 冒 mào risk
+0176 0180 同 tóng|tòng same
+0177 0181 洞 dòng cave, den
+0178 0183 向 xiàng orientation, yonder
+0179 0184 尚 shàng esteem
+0180 0185 字 zì character
+0181 0186 守 shǒu guard
+0182 0187 完 wán finish, perfect
+0183 1572 實 実 shí|shī reality
+0184 0188 宣 xuān proclaim
+0185 0189 宵 xiāo nighttime, wee hours
+0186 0190 安 ān peaceful, relax
+0187 0191 宴 yàn banquet
+0188 0192 寄 jì mail, draw near
+0189 0193 富 fù wealthy, wealth
+0190 0194 貯 zhù store up, savings
+0191 0195 木 mù tree
+0192 0196 林 lín woods, grove
+0193 0197 森 sēn forest
+0194 0205 植 zhí plant
+0195 0203 杏 xìng apricot
+0196 2181 呆 dāi|ái dim-witted, dumbfounded
+0197 0206 枯 kū withered, wither
+0198 0208 村 cūn village, town
+0199 0209 相 xiāng|xiàng one another, inter-
+0200 0211 本 běn notebook, book
+0201 0214 案 àn case, plan
+0202 0216 未 wèi not yet
+0203 0217 末 me|mò last, extremity
+0204 0218 沫 mò foam, splash
+0205 0219 味 wèi flavor
+0206 0220 妹 mèi younger sister
+0207 1781 查 査 chá|Zhā investigate
+0208 XXXX 渣 zhā sediment
+0209 0509 染 rǎn dye
+0210 2511 李 lǐ plum, damson
+0211 XXXX 桌 zhuō table
+0212 0223 若 ruò|rě as if, young
+0213 0224 草 cǎo grass
+0214 0225 苦 kǔ suffering
+0215 0226 寬 寛 kuān wide, tolerant
+0216 0228 葉 yè leaf
+0217 2105 莫 mò nobody, shalt
+0218 0229 模 mó|mú imitate, imitation
+0219 0230 漠 mò desert, vague
+0220 0231 墓 mù grave
+0221 0234 苗 miáo seedling
+0222 XXXX 瞄 miáo aim
+0223 0235 兆 zhào portent
+0224 0236 桃 táo peach, peach tree
+0225 0238 犬 quǎn pooch, dog
+0226 2087 尤 yóu remarkable, understandably
+0227 0240 默 黙 mò silent, silence
+0228 0241 然 rán sort of thing
+0229 XXXX 哭 kū cry
+0230 0121 器 qì utensil
+0231 0122 臭 chòu|xiù stinking
+0232 2341 狗 gǒu dog, pup
+0233 2149 厭 yàn|yān detest, despondent
+0234 0152 壓 圧 yā|yà pressure
+0235 0245 牛 niú|niū cow
+0236 0246 特 tè special
+0237 0247 告 gào|gù declare, revelation
+0238 2311 浩 hào vast, abounding
+0239 0248 先 xiān before
+0240 0249 洗 xǐ|Xiǎn wash
+0241 0250 介 jiè introduce, jammed in
+0242 0251 界 jiè|gā|gà world
+0243 0252 茶 chá tea
+0244 0752 會 会 huì|huǐ|kuài meeting
+0245 0253 合 hé|gě fit
+0246 XXXX 哈 hā|hǎ|hà ha!
+0247 0254 塔 tǎ|dā pagoda
+0248 0255 王 wáng|wàng king
+0249 0256 玉 yù jade, jewel
+0250 0935 球 qiú ball
+0251 0259 現 xiàn present
+0252 2567 玩 wán play, toy
+0253 0260 狂 kuáng crazy, lunatic
+0254 0261 皇 huáng emperor
+0255 XXXX 煌 huáng resplendent
+0256 0262 呈 chéng submit, display
+0257 0263 全 quán whole
+0258 0265 理 lǐ logic
+0259 0266 主 zhǔ lord
+0260 0267 注 zhù pour
+0261 0269 金 jīn gold
+0262 0272 銅 tóng copper
+0263 0273 釣 diào go fishin', angling
+0264 0274 針 zhēn needle
+0265 2766 釘 dīng|dìng nail
+0266 0275 銘 míng inscription
+0267 0276 鎮 zhèn at ease, tranquillize
+0268 0277 道 dào|dǎo|dāo way, road-way
+0269 0278 導 dǎo guide, guidance
+0270 0280 迅 xùn speedy, swift
+0271 0281 造 zào create
+0272 0285 巡 xún patrol
+0273 XXXX 逛 guàng stroll
+0274 0286 車 chē|jū car
+0275 0287 連 lián one after another, take along
+0276 2360 蓮 lián lotus
+0277 0290 前 qián in front
+0278 2941 剪 jiǎn shears, pruning
+0279 0289 輸 shū transport
+0280 XXXX 逾 yú exceed
+0281 0291 各 gè|gě each
+0282 0292 格 gé|gē pattern, status
+0283 0294 客 kè guest
+0284 0295 額 é forehead
+0285 0296 夏 xià summer
+0286 2302 洛 Luò L.A., old Kyoto
+0287 0299 落 luò|là|lào|luō fall
+0288 0300 冗 rǒng superfluous
+0289 XXXX 沉 chén|chēn profound
+0290 0301 軍 jūn army
+0291 0302 輝 huī radiance
+0292 0303 運 yùn carry
+0293 0304 冠 guàn|guān crown
+0294 0305 夢 mèng dream
+0295 0306 坑 kēng pit
+0296 0307 高 gāo tall
+0297 0308 享 xiǎng enjoy, receive
+0298 0310 熟 shú|shóu ripe, mellow
+0299 0311 亭 tíng pavilion
+0300 2920 亮 liàng shiny, translucent
+0301 0312 京 jīng capital
+0302 0313 涼 liáng|liàng cool, refreshing
+0303 0314 景 jǐng scenery
+0304 1969 就 jiù at once, concerning
+0305 0317 周 zhōu circumference
+0306 0318 週 zhōu week
+0307 0319 士 shì soldier, gentleman
+0308 0320 吉 jí lucky, good luck
+0309 0831 買 mǎi buy
+0310 0323 賣 売 mài sell
+0311 0327 書 shū book, write
+0312 1170 畫 画 huà drawing, brush-stroke
+0313 XXXX 劃 huá|huà scratch
+0314 0330 攻 gōng attack, aggression
+0315 0331 敗 bài fail, failure
+0316 0333 故 gù deliberately, happenstance
+0317 0936 救 jiù rescue, salvation
+0318 0334 敬 jìng revere, awe
+0319 XXXX 敞 chǎng spacious
+0320 0335 言 yán say
+0321 0336 警 jǐng police, admonish
+0322 0337 計 jì plan, plot
+0323 0338 獄 yù prison
+0324 0340 討 tǎo condemn, chastise
+0325 0341 訓 xùn instruction
+0326 0344 話 huà|huo talk, tale
+0327 0346 詩 shī poem
+0328 0347 語 yǔ|yù language, word
+0329 0348 讀 読 dú|dòu read
+0330 0349 調 diào|tiáo tune
+0331 0350 談 tán discuss
+0332 2414 這 zhè this, crawl
+0333 0353 式 shì style
+0334 0354 試 shì test
+0335 XXXX 戈 gē halberd
+0336 2091 或 huò or, a
+0337 0357 賊 zéi burglar
+0338 0359 載 zài|zǎi laden, load
+0339 0846 鐵 鉄 tiě iron
+0340 0360 茂 mào lush, overgrown
+0341 0361 成 chéng turn into
+0342 0362 城 chéng city, castle
+0343 0363 誠 chéng sincere, sincerity
+0344 0364 威 wēi might, intimidate
+0345 0365 滅 miè destroy
+0346 XXXX 咸 xián everybody
+0347 0366 減 jiǎn reduce, dwindle
+0348 1928 單 単 dān|chán|Shàn list, simple
+0349 1929 戰 戦 zhàn war
+0350 0368 錢 銭 qián coin
+0351 0369 淺 浅 qiǎn shallow
+0352 XXXX 賤 jiàn cheap
+0353 0370 止 zhǐ stop
+0354 0371 步 歩 bù footstep, walk
+0355 0372 涉 渉 shè ford
+0356 0373 頻 pín repeatedly
+0357 0374 肯 kěn agree, agreement
+0358 0375 企 qǐ look forward to, undertake
+0359 0512 歲 歳 suì years of age, year-end
+0360 0377 武 wǔ military, warrior
+0361 0378 賦 fù levy
+0362 0379 正 zhèng|zhēng correct
+0363 0381 政 zhèng politics
+0364 0382 定 dìng settle on, determine
+0365 0384 走 zǒu walk, run
+0366 0385 超 chāo transcend
+0367 0387 越 yuè surpass
+0368 0388 是 shì be, just so
+0369 0389 題 tí topic
+0370 0391 建 jiàn build
+0371 0392 延 yán prolong
+0372 0393 誕 dàn nativity
+0373 XXXX 楚 chǔ clear
+0374 0394 礎 chǔ foundation, cornerstone
+0375 0396 衣 yī|yì clothing, garment
+0376 2973 裡 lǐ|li inside, back [old]
+0377 0401 哀 āi grief, pathetic
+0378 XXXX 袁 Yuán Yuan
+0379 0402 遠 yuǎn distant
+0380 0400 壞 壊 huài bad, demolition
+0381 0404 初 chū elementary, first time
+0382 2101 巾 jīn towel
+0383 0405 布 bù cloth, linen
+0384 0408 帽 mào hat, cap
+0385 0409 幕 mù curtain
+0386 2512 棉 mián cotton, raw cotton
+0387 XXXX 幫 bāng help
+0388 0412 市 shì market
+0389 0414 肺 fèi lungs
+0390 0415 帶 帯 dài sash
+0391 0416 滯 滞 zhì stagnant, stagnate
+0392 0417 刺 cì|cī thorn
+0393 0418 制 zhì system
+0394 0419 製 zhì manufacture, made in...
+0395 2102 云 yún utter, quote
+0396 0422 雨 yǔ rain
+0397 0423 雲 yún cloud
+0398 0425 雷 léi thunder
+0399 0535 電 diàn electricity
+0400 0426 霜 shuāng frost
+0401 0131 冰 氷 bīng ice, icicle
+0402 0427 冬 dōng winter
+0403 0428 天 tiān heavens
+0404 XXXX 夭 yāo die young
+0405 2104 喬 qiáo pretend, heaven-high
+0406 0429 橋 qiáo bridge
+0407 0430 嬌 jiāo attractive
+0408 0431 立 lì standing up, stand up
+0409 0432 泣 qì weep, cry
+0410 2620 站 zhàn station, outpost
+0411 0433 章 zhāng chapter, badge
+0412 0434 競 jìng compete, vie
+0413 0435 帝 dì sovereign
+0414 0436 童 tóng juvenile
+0415 0438 鐘 zhōng bell
+0416 0439 商 shāng salesman, make a deal
+0417 0441 適 shì|dí suitable
+0418 0443 敵 dí enemy
+0419 0444 匕 bǐ ancient spoon, spoon
+0420 0445 北 běi north
+0421 0446 背 bèi|bēi back, stature
+0422 0447 比 bǐ|pí|bì compare
+0423 0448 昆 kūn descendants
+0424 0450 混 hùn|hún mix
+0425 0449 皆 jiē all
+0426 2043 此 cǐ this (literary), this here
+0427 2046 些 xiē somewhat, whit
+0428 XXXX 它 tā it
+0429 0455 旨 zhǐ purpose, delicious
+0430 0456 脂 zhī grease, fat
+0431 0458 每 毎 měi every
+0432 0460 梅 méi small plum, plum
+0433 0461 海 hǎi sea
+0434 0462 乞 qǐ beg
+0435 2175 吃 chī eat, stammer
+0436 0463 乾 gān|qián dry, drought
+0437 0465 複 fù duplicate
+0438 0464 腹 fù abdomen
+0439 0466 欠 qiàn lack
+0440 0467 吹 chuī blow
+0441 0469 歌 gē song
+0442 0470 軟 ruǎn soft
+0443 0471 次 cì next
+0444 0473 資 zī assets
+0445 0474 姿 zī looks, figure
+0446 0475 諮 zī consult with
+0447 0476 賠 péi compensate, compensation
+0448 0477 培 péi cultivate
+0449 0479 音 yīn sound
+0450 0480 暗 àn dark, darkness
+0451 0481 韻 yùn rhyme
+0452 0482 識 shí|zhì knowledge, discriminating
+0453 2233 幟 zhì streamer, pennant
+0454 XXXX 竟 jìng unexpectedly
+0455 0483 鏡 jìng mirror
+0456 0484 境 jìng boundary
+0457 0485 亡 wáng deceased
+0458 0486 盲 máng blind
+0459 0487 妄 wàng absurd, delusion
+0460 0489 望 wàng expect, ambition
+0461 0490 方 fāng direction
+0462 0491 妨 fáng hinder, disturb
+0463 0496 放 fàng release, set free
+0464 0497 激 jī excite, violent
+0465 2900 於 yú|Yū|wū (all-purpose preposition), within
+0466 XXXX 旁 páng|bàng side
+0467 XXXX 兌 duì convert
+0468 0498 脫 脱 tuō undress
+0469 0499 說 説 shuō|shuì speak, explanation
+0470 0501 曾 曽 céng|zēng formerly
+0471 0502 增 増 zēng increase
+0472 0503 贈 zèng make a present of, presents
+0473 0504 東 dōng east
+0474 0505 棟 dòng building, ridgepole
+0475 0506 凍 dòng freeze, frozen
+0476 2094 也 yě also, est
+0477 XXXX 她 tā she
+0478 0515 地 de|dì ground
+0479 0516 池 chí pond
+0480 0517 蟲 虫 chóng insects, insect
+0481 0519 蛇 shé|yí serpent, snake
+0482 2683 蛋 dàn egg, protein
+0483 0524 風 fēng wind
+0484 XXXX 諷 fěng mock
+0485 0525 己 jǐ self
+0486 0528 改 gǎi alter, reformation
+0487 0529 記 jì remember, scribe
+0488 2937 已 yǐ already, stop short
+0489 0530 包 bāo wrap
+0490 0533 泡 pào|pāo bubbles
+0491 0526 起 qǐ begin, rouse
+0492 0541 家 jiā|jia|jie house
+0493 0545 場 chǎng|cháng site, location
+0494 0546 湯 tāng|shāng soup, hot water
+0495 0547 羊 yáng sheep
+0496 0548 美 měi beautiful, beauty
+0497 0549 洋 yáng|yāng ocean
+0498 0551 鮮 xiān|xiǎn fresh
+0499 0552 達 dá|dā|tà reach, accomplished
+0500 0933 樣 様 yàng appearance, Esq.
+0501 0554 差 chà|chā|cī|chāi|cuō fall short of, distinction
+0502 0559 集 jí gather
+0503 0561 進 jìn advance
+0504 0564 準 zhǔn standard, semi-
+0505 2712 誰 shuí who?, who
+0506 XXXX 售 shòu vend
+0507 XXXX 雖 suī although
+0508 0567 確 què reliable, assurance
+0509 0568 午 wǔ noon
+0510 0569 許 xǔ|hǔ permit
+0511 0573 羽 yǔ feathers
+0512 0574 習 xí learn
+0513 2933 翔 xiáng soar
+0514 0579 困 kùn trapped, quandary
+0515 0580 固 gù solid, harden
+0516 0581 國 国 guó country
+0517 1811 圓 円 yuán round, circle
+0518 0583 因 yīn cause
+0519 0585 園 yuán park
+0520 0586 回 huí return, -times
+0521 2886 迴 廻 huí revolve, circling
+0522 1180 圖 図 tú picture, map
+0523 0588 店 diàn store
+0524 0589 庫 kù warehouse
+0525 2626 褲 袴 kù trousers, pleated skirt
+0526 XXXX 廠 chǎng factory
+0527 0592 床 chuáng bed
+0528 0593 麻 má|mā hemp
+0529 0595 心 xīn heart
+0530 0596 忘 wàng forget
+0531 0597 忍 rěn endure
+0532 0598 認 rèn recognize, acknowledge
+0533 0600 志 zhì aspiration, intention
+0534 0601 誌 zhì annals, document
+0535 0605 思 sī|sāi consider, think
+0536 0608 意 yì idea
+0537 0609 想 xiǎng think, concept
+0538 0610 息 xī breath
+0539 0613 恐 kǒng fear
+0540 0615 感 gǎn feel, emotion
+0541 0631 憾 hàn regret, remorse
+0542 0616 憂 yōu worried, melancholy
+0543 XXXX 怕 pà dread
+0544 0618 忙 máng busy
+0545 0627 慣 guàn accustomed to, accustomed
+0546 0828 懷 懐 huái cherish, pocket
+0547 0635 必 bì certainly, invariably
+0548 0637 手 shǒu hand
+0549 0638 看 kàn|kān look at, watch over
+0550 XXXX 拿 ná hold
+0551 0640 我 wǒ I, ego
+0552 0641 義 yì righteousness
+0553 0642 議 yì deliberate, deliberation
+0554 2686 蟻 yǐ ant
+0555 0645 抱 bào embrace
+0556 0648 抗 kàng combat, confront
+0557 0649 批 pī criticize, criticism
+0558 0650 招 zhāo beckon
+0559 0653 打 dǎ|dá strike
+0560 0659 指 zhǐ finger
+0561 0660 持 chí support, hold
+0562 0661 括 kuò|guā include, fasten
+0563 0665 提 tí|dī bring up, propose
+0564 0662 揮 huī brandish
+0565 0663 推 tuī push, conjecture
+0566 0672 接 jiē welcome, touch
+0567 0674 掛 guà hang
+0568 2259 按 àn press down on
+0569 XXXX 掉 diào drop
+0570 3017 拉 lā|lá|lǎ|là pull, yank
+0571 XXXX 啦 la|lā|lá !!
+0572 XXXX 找 zhǎo look for
+0573 0675 研 yán grind away, polish
+0574 2558 弄 nòng|lòng play with, tinker with
+0575 0678 鼻 bí nose
+0576 0679 刑 xíng punishment, punish
+0577 0680 型 xíng mold
+0578 0681 才 cái genius
+0579 0682 財 cái riches, property
+0580 0684 存 cún deposit, suppose
+0581 0685 在 zài at, exist
+0582 0686 乃 nǎi only then, from
+0583 XXXX 奶 nǎi milk
+0584 0688 及 jí catch up with, reach out
+0585 0689 吸 xī inhale, suck
+0586 0692 史 shǐ history
+0587 0694 更 gèng|gēng even more, grow late
+0588 0695 硬 yìng hard, stiff
+0589 0696 又 yòu again, or again
+0590 0704 友 yǒu friend
+0591 0697 雙 双 shuāng pair
+0592 0699 隻 zhī one of a pair, vessels
+0593 0700 護 hù protect, safeguard
+0594 0701 獲 huò seize
+0595 0572 觀 観 guān|guàn observe, outlook
+0596 0570 歡 歓 huān joyous, delight
+0597 0706 投 tóu throw
+0598 0707 沒 没 méi|mò not have, drown
+0599 0708 設 shè establish, establishment
+0600 2454 股 gǔ thigh
+0601 0711 支 zhī offshoot, branch
+0602 0712 技 jì skill
+0603 0713 枝 zhī|qí branch, bough
+0604 0718 叔 shū uncle
+0605 0719 督 dū superintend, coach
+0606 0720 寂 jì lonely, loneliness
+0607 0722 反 fǎn|bǎn against, anti-
+0608 0724 板 bǎn plank
+0609 0725 返 fǎn go back, return
+0610 1855 派 pài|pā faction
+0611 1856 脈 mài|mò blood vessels, vein
+0612 0727 爪 zhuǎ|zhǎo claw
+0613 XXXX 抓 zhuā grab
+0614 2090 采 cǎi|cài pluck, grab
+0615 0733 採 cǎi pick
+0616 0734 菜 cài vegetable
+0617 0735 受 shòu accept
+0618 0736 授 shòu confer, impart
+0619 0737 愛 ài love
+0620 0743 雄 xióng grand, masculine
+0621 0744 台 tái|tāi platform, pedestal
+0622 0746 治 zhì govern, reign
+0623 0747 始 shǐ commence
+0624 0750 去 qù go, gone
+0625 0751 法 fǎ method
+0626 0753 至 zhì until, climax
+0627 0754 室 shì room
+0628 0755 到 dào arrive, arrival
+0629 0757 互 hù mutual, mutually
+0630 0761 充 chōng sufficient, allot
+0631 0759 育 yù|yō education, bring up
+0632 0764 流 liú flow, current
+0633 XXXX 梳 shū comb
+0634 0768 山 shān mountain
+0635 0767 出 chū exit
+0636 0709 擊 撃 jī beat
+0637 0775 密 mì secret, secrecy
+0638 0779 入 rù enter
+0639 1019 內 内 nèi internal, inside
+0640 XXXX 吶 na|nà holler
+0641 0781 分 fēn|fèn part
+0642 0782 貧 pín impoverished, poverty
+0643 0784 公 gōng public
+0644 0785 松 sōng pine tree
+0645 0788 谷 gǔ|yù valley
+0646 0789 浴 yù bathe
+0647 0792 欲 yù desire, longing
+0648 2984 慾 yù lust, longing [old]
+0649 0790 容 róng contain
+0650 0791 溶 róng dissolve, melt
+0651 1153 當 当 dāng|dàng|dǎng work as, hit
+0652 XXXX 檔 dàng|dǎng files
+0653 0797 黨 党 dǎng political party, party
+0654 0799 常 cháng often, usual
+0655 0798 堂 táng|tāng main room, public chamber
+0656 0802 皮 pí covering, pelt
+0657 0803 波 bō waves
+0658 0804 婆 pó old woman
+0659 0806 破 pò break, rend
+0660 0807 被 bèi|pī quilt, incur
+0661 XXXX 歹 dǎi malicious
+0662 0812 列 liè line up, file
+0663 0814 烈 liè intense, ardent
+0664 0815 死 sǐ death
+0665 0816 葬 zàng inter, interment
+0666 0818 耳 ěr ear
+0667 0819 取 qǔ take
+0668 0820 趣 qù interest, gist
+0669 0821 最 zuì most, utmost
+0670 0824 職 zhí job, post
+0671 0825 聖 shèng holy
+0672 0826 敢 gǎn brave, daring
+0673 1936 嚴 厳 yán strict, stern
+0674 2100 曼 màn drawn out, mandala
+0675 0829 慢 màn slow, ridicule
+0676 0830 漫 màn overflow, loose
+0677 0836 環 huán ring
+0678 0837 還 hái|huán give back, send back
+0679 0838 夫 fū|fú husband
+0680 0841 規 guī regulations, standard
+0681 0842 替 tì replace, exchange
+0682 0845 失 shī lose
+0683 0848 臣 chén feudal official, retainer
+0684 0854 臨 lín be about to, look to
+0685 0852 賢 xián worthy, intelligent
+0686 0853 堅 jiān firm, strict
+0687 0858 力 lì power
+0688 XXXX 另 lìng another
+0689 0090 別 bié|biè don't, separate
+0690 0656 拐 guǎi turn, kidnap
+0691 0859 男 nán male
+0692 0863 功 gōng achievement
+0693 0702 奴 nú slave, guy
+0694 0865 努 nǔ toil
+0695 0867 加 jiā add
+0696 0868 賀 hè congratulate, congratulations
+0697 0869 架 jià shelf, erect
+0698 0872 協 xié cooperate, co-
+0699 0873 行 xíng|háng|hàng|heng line of business, going
+0700 0874 律 lǜ law, rhythm
+0701 0875 復 fù recover, restore
+0702 0876 得 de|děi|dé must, gain
+0703 0879 待 dài|dāi treat, wait
+0704 0880 往 wǎng toward, journey
+0705 0889 微 wēi tiny, delicate
+0706 0890 街 jiē street, boulevard
+0707 0885 德 徳 dé morality, benevolence
+0708 0827 聽 聴 tīng listen
+0709 0591 廳 庁 tīng hall, government office
+0710 XXXX 禾 hé standing grain
+0711 0894 程 chéng journey, extent
+0712 0897 和 hé harmony
+0713 0898 移 yí shift
+0714 0900 秋 qiū autumn
+0715 0901 愁 chóu gloomy, distress
+0716 0906 利 lì profit
+0717 0911 香 xiāng perfume, incense
+0718 0912 季 jì seasons
+0719 0913 委 wěi|wēi committee
+0720 0914 秀 xiù elegant, excel
+0721 0915 透 tòu penetrate, transparent
+0722 0916 誘 yòu entice
+0723 0376 歷 歴 lì experience, curriculum
+0724 0919 米 mǐ rice
+0725 0924 迷 mí lost, astray
+0726 2709 謎 mí|mèi riddle
+0727 0931 類 lèi kind, sort
+0728 0937 竹 zhú bamboo
+0729 0938 笑 xiào laugh
+0730 0942 箱 xiāng box
+0731 0943 筆 bǐ pen, writing brush
+0732 0945 等 děng etc.
+0733 0946 算 suàn calculate
+0734 0947 答 dá|dā answer, solution
+0735 0948 策 cè strategy, scheme
+0736 0951 人 rén person
+0737 1018 囚 qiú prisoner, captured
+0738 XXXX 份 fèn portion
+0739 ch # 0048 佔 占 zhàn occupy, fortune-telling
+0740 ch # 0541 傢 jiā furniture
+0741 XXXX 你 nǐ you
+0742 XXXX 您 nín you (respectful)
+0743 2968 什 shén|shí what?, X
+0744 0298 條 条 tiáo strip, twig
+0745 0978 值 値 zhí value, price
+0746 2132 做 zuò make, make do
+0747 0953 但 dàn however
+0748 0954 住 zhù dwell
+0749 0955 位 wèi position, rank
+0750 0959 件 jiàn piece, affair
+0751 XXXX 仍 réng still
+0752 0961 他 tā he, other
+0753 0965 休 xiū rest
+0754 0969 信 xìn faith
+0755 0971 依 yī depend on, reliant
+0756 0972 例 lì example
+0757 0973 個 ge|gè|gě individual
+0758 0974 健 jiàn healthy
+0759 0977 停 tíng halt
+0760 0980 倒 dào|dǎo|dáo upside down, overthrow
+0761 0988 仁 rén benevolence, humanity
+0762 0993 優 yōu excellent, tenderness
+0763 0996 傷 shāng wound
+0764 0997 保 bǎo safeguard, protect
+0765 XXXX 堡 bǎo|pù|bǔ fort
+0766 1000 付 fù pay, adhere
+0767 1002 府 fǔ government office, municipality
+0768 XXXX 俯 fǔ bow one's head
+0769 1005 代 dài substitute for, substitute
+0770 1006 袋 dài bag, sack
+0771 1008 化 huà|huā transform, change
+0772 1009 花 huā flower
+0773 1010 貨 huò commodities, freight
+0774 1012 何 hé whatwhichwhowherewhy?, what
+0775 0991 便 biàn|pián convenient, convenience
+0776 0691 丈 zhàng 100 Chinese Inches, length
+0777 0990 使 shǐ use
+0778 1016 久 jiǔ long time
+0779 1017 畝 mǔ Chinese acre, furrow
+0780 1020 丙 bǐng third, third class
+0781 1021 柄 bǐng handle, design
+0782 1022 肉 ròu meat
+0783 1023 腐 fǔ rotten, rot
+0784 1857 眾 衆 zhòng multitude, masses
+0785 2844 坐 zuò sit, sitting in meditation
+0786 1024 座 zuò seat, sit
+0787 1673 檢 検 jiǎn examine, examination
+0788 XXXX 臉 liǎn face
+0789 1884 來 来 lái come
+0790 1533 麥 麦 mài wheat, barley
+0791 0454 喝 hē|hè drink, hoarse
+0792 0451 渴 渇 kě thirsty, thirst
+0793 1003 任 rèn|Rén appoint, responsibility
+0794 0508 廷 tíng royal court, courts
+0795 0590 庭 tíng court of law, courtyard
+0796 1028 以 yǐ by means of
+0797 1029 似 sì|shì similar
+0798 1030 併 bìng combine, join
+0799 XXXX 拼 pīn piece together
+0800 0024 呂 Lǚ spine
+0801 2121 侶 lǚ associate, partner
+0802 0326 榮 栄 róng glory, flourish
+0803 0860 勞 労 láo|lào labor
+0804 1034 營 営 yíng camp, occupation
+0805 1035 善 shàn virtuous
+0806 1036 年 nián year
+0807 1037 夜 yè night
+0808 1038 液 yè liquid, fluid
+0809 1042 喚 huàn call out, yell
+0810 1043 換 huàn exchange, interchange
+0811 1048 旅 lǚ travel, trip
+0812 1045 施 shī execute, alms
+0813 XXXX 游 yóu go swimming
+0814 1047 遊 yóu tour, play
+0815 1049 勿 wù not
+0816 2431 忽 hū suddenly, instantaneously
+0817 1050 物 wù thing
+0818 1051 易 yì easy
+0819 1052 賜 cì grant
+0820 2222 屍 shī corpse
+0821 1054 尼 ní nun
+0822 XXXX 呢 ne|ní woolen cloth
+0823 1055 泥 ní|nì mud
+0824 1058 屋 wū habitation, roof
+0825 1059 握 wò grip
+0826 1063 居 jū reside
+0827 2759 鋸 jù|jū saw, handsaw
+0828 1065 層 céng story, stratum
+0829 1066 局 jú bureau
+0830 1076 戶 戸 hù door
+0831 1078 房 fáng domicile, tassel
+0832 1083 雇 gù hire, employ
+0833 1084 顧 gù look back
+0834 1086 示 shì show
+0835 1092 社 shè society, company
+0836 1093 視 shì inspect, inspection
+0837 1090 福 fú happiness, blessing
+0838 1098 禁 jìn|jīn prohibit, prohibition
+0839 1099 襟 jīn front of a garment, collar
+0840 1100 宗 zōng religion
+0841 1101 崇 chóng worship, adore
+0842 1102 祭 jì offer sacrifice, ritual
+0843 1103 察 chá scrutinize, guess
+0844 1104 擦 cā scrub, grate
+0845 1105 由 yóu wherefore
+0846 1106 抽 chōu take out, pluck
+0847 1107 油 yóu oil
+0848 1113 甲 jiǎ first, armor
+0849 1114 押 yā pawn, push
+0850 1117 申 shēn express, speaketh
+0851 1118 伸 shēn extend, expand
+0852 1119 神 shén gods
+0853 1121 果 guǒ fruit
+0854 1123 課 kè lesson, chapter
+0855 XXXX 顆 kē granule
+0856 1125 斤 jīn catty, ax
+0857 1127 所 suǒ place
+0858 1129 近 jìn near
+0859 2092 斬 zhǎn hew, chop off
+0860 1134 暫 zàn temporary, temporarily
+0861 1135 漸 jiàn|jiān gradually, steadily
+0862 1137 質 zhì quality, substance
+0863 1138 斥 chì reprimand, reject
+0864 1139 訴 sù accuse, accusation
+0865 XXXX 乍 zhà for the first time
+0866 XXXX 怎 zěn how?
+0867 1140 昨 zuó yesterday
+0868 1142 作 zuò|zuō|zuó do, make
+0869 1143 雪 xuě snow
+0870 1146 急 jí anxious, hurry
+0871 1145 尋 xún|xín seek, inquire
+0872 1151 婦 fù married woman, lady
+0873 1152 掃 sǎo|sào sweep
+0874 1144 錄 録 lù record
+0875 XXXX 碌 lù|liù|lū commonplace
+0876 1154 爭 争 zhēng contend
+0877 1155 淨 浄 jìng clean
+0878 1156 事 shì matter
+0879 1157 唐 táng Tang, T'ang
+0880 1158 糖 táng sugar
+0881 1159 康 kāng hale, sane
+0882 XXXX 尹 yǐn overseer
+0883 1161 伊 yī Queen Elizabeth, Italy
+0884 1162 君 jūn monarch, old boy
+0885 XXXX 裙 qún skirt
+0886 1163 群 qún crowd, flock
+0887 3006 而 ér and, and then
+0888 1165 需 xū need, demand
+0889 1166 儒 rú Confucian
+0890 2563 瑞 ruì auspicious, fortunate
+0891 1167 端 duān upright, edge
+0892 1172 曲 qǔ|qū bent, bend
+0893 1177 斗 dòu|dǒu big dipper, Big Dipper
+0894 1178 料 liào material, fee
+0895 1179 科 kē academic discipline, department
+0896 1181 用 yòng utilize
+0897 1184 昔 xī times past, once upon a time
+0898 1186 借 jiè borrow
+0899 1185 錯 cuò mistaken, confused
+0900 1189 散 sàn|sǎn scattered, scatter
+0901 2271 撒 sā|sǎ scatter, sprinkle
+0902 1183 備 bèi prepare, equip
+0903 1190 廿 niàn twenty
+0904 1193 席 xí mat, seat
+0905 1194 度 dù|duó degrees
+0906 1195 渡 dù ferry, transit
+0907 1202 半 bàn half
+0908 1203 伴 bàn partner, consort
+0909 XXXX 胖 pàng|pán fat
+0910 1205 判 pàn judge, judgment
+0911 XXXX 眷 juàn dependents
+0912 2917 拳 quán boxing, fist
+0913 1209 勝 shèng victory
+0914 1212 片 piàn|piān slice, one-sided
+0915 1213 版 bǎn printing plate, printing block
+0916 XXXX 妝 zhuāng put on makeup
+0917 0321 壯 壮 zhuàng|Zhuàng robust
+0918 2238 莊 庄 zhuāng hamlet, shire
+0919 0398 裝 装 zhuāng attire
+0920 0731 將 将 jiāng|jiàng|qiāng General, leader
+0921 1214 之 zhī of
+0922 1215 乏 fá weary, destitution
+0923 XXXX 眨 zhǎ blink
+0924 1217 不 bù|bu no, negative
+0925 1218 否 fǒu|pǐ negate
+0926 1219 杯 bēi cup, cupfuls
+0927 1220 矢 shǐ dart
+0928 1222 族 zú tribe
+0929 1223 知 zhī|zhì know
+0930 1224 智 zhì wisdom
+0931 1225 矛 máo spear, halberd
+0932 1226 柔 róu gentle, tender
+0933 XXXX 揉 róu knead
+0934 1227 務 wù tasks, task
+0935 1228 霧 wù fog
+0936 1593 予 yú|yǔ bestow, beforehand
+0937 1594 序 xù preface
+0938 1595 預 yù beforehand, deposit
+0939 1596 野 yě wild, plains
+0940 1229 班 bān class, squad
+0941 1231 弓 gōng bow
+0942 1232 引 yǐn draw, pull
+0943 1235 強 qiáng|jiàng|qiǎng strong
+0944 1236 弱 ruò weak
+0945 1931 彈 弾 dàn|tán bullet
+0946 0964 佛 仏 fú|Fó Buddha
+0947 1238 費 fèi expense
+0948 1240 弟 dì|tì younger brother
+0949 1239 第 dì No.
+0950 1241 巧 qiǎo adroit
+0951 1248 身 shēn somebody
+0952 1249 射 shè shoot
+0953 1250 謝 xiè thank, apologize
+0954 1251 老 lǎo old man
+0955 1252 考 kǎo take an exam, consider
+0956 XXXX 烤 kǎo roast
+0957 1253 孝 xiào filial piety
+0958 1254 教 jiāo|jiào teach
+0959 1256 者 zhě someone
+0960 0555 著 着 zhe|zháo|zhāo|zhuó|zhù -ing, don
+0961 1262 豬 猪 zhū pig, boar
+0962 1268 追 zhuī chase
+0963 1270 帥 shuài commander
+0964 1269 師 shī teacher, expert
+0965 2345 獅 shī lion
+0966 1271 官 guān bureaucrat
+0967 1273 管 guǎn pipe
+0968 1274 父 fù|fǔ father
+0969 1275 交 jiāo mingle
+0970 1276 效 効 xiào effect, merit
+0971 1277 較 jiào|jiǎo relatively, contrast
+0972 1278 校 xiào|jiào school, exam
+0973 1279 足 zú lower leg, leg
+0974 XXXX 跑 pǎo|páo run
+0975 1284 跳 tiào jump, hop
+0976 1282 路 lù path
+0977 1283 露 lù|lòu dew
+0978 1288 骨 gǔ|gū skeleton
+0979 1289 滑 huá slippery
+0980 1293 過 guò|guo cross, overdo
+0981 1295 阿 ā|ē Apollo, Africa
+0982 XXXX 啊 a|ā|á|ǎ|à aah!
+0983 1296 際 jì occasion
+0984 1672 險 険 xiǎn perilous, precipitous
+0985 1298 隨 随 suí as you wish, follow
+0986 1300 陽 yáng Yang, sunshine
+0987 1301 陳 chén exhibit, line up
+0988 1302 防 fáng ward off
+0989 1303 附 fù attach, affixed
+0990 1304 院 yuàn Inst.
+0991 1305 陣 zhèn battle formation, camp
+0992 1306 隊 duì team, regiment
+0993 1308 降 jiàng|xiáng descend
+0994 1309 階 jiē stairs, story
+0995 1316 穴 xué hole
+0996 1320 究 jiū research
+0997 1319 突 tū abruptly, stab
+0998 1317 空 kōng|kòng empty
+0999 1318 控 kòng control, withdraw
+1000 0284 邊 辺 biān border, environs
+1001 1328 深 shēn deep
+1002 1327 探 tàn spy, grope
+1003 1329 丘 qiū hill
+1004 1331 兵 bīng troops, soldier
+1005 XXXX 絲 sī silk
+1006 1339 線 xiàn line
+1007 1341 維 wéi maintain, fiber
+1008 1342 羅 luó|luō silk gauze, gauze
+1009 1345 續 続 xù continue
+1010 1347 統 tǒng continuum, overall
+1011 1349 給 gěi|jǐ give, salary
+1012 1351 結 jié|jiē tie
+1013 1352 終 zhōng end
+1014 1353 級 jí rank, class
+1015 1354 紀 jì epoch, chronicle
+1016 1355 紅 hóng|gōng red, crimson
+1017 1362 約 yuē|yāo make an appointment, promise
+1018 1363 細 xì fine, dainty
+1019 1374 緊 jǐn tight, tense
+1020 1334 織 zhī weave
+1021 1373 網 wǎng net, netting
+1022 1371 綠 緑 lǜ|lù green
+1023 XXXX 彎 wān curved
+1024 1749 灣 湾 wān bay, gulf
+1025 1748 戀 恋 liàn be enamored of, romance
+1026 1745 變 変 biàn change, unusual
+1027 1360 經 経 jīng scripture, sutra
+1028 0717 輕 軽 qīng lightweight, lightly
+1029 1379 後 hòu behind
+1030 1381 幾 jǐ|jī how many?, how many
+1031 0210 機 机 jī machine, desk
+1032 1136 斷 断 duàn sever, severance
+1033 1370 繼 継 jì carry on, inherit
+1034 1789 顯 顕 xiǎn obvious, appear
+1035 1735 樂 楽 lè|yuè music
+1036 1736 藥 薬 yào medicine
+1037 1947 雞 鶏 jī chicken
+1038 XXXX 麼 me|má|mó (suffix)
+1039 1391 系 xì|jì lineage
+1040 1392 係 xì relate to, person in charge
+1041 1393 孫 sūn grandchild
+1042 1395 卻 却 què withdraw, instead
+1043 1396 腳 脚 jiǎo|jué foot, shins
+1044 1399 服 fú|fù apparel, clothing
+1045 1400 命 mìng fate
+1046 1423 留 liú stay, detain
+1047 2324 溜 liū|liù slide, cumulation
+1048 XXXX 聊 liáo chat
+1049 1421 柳 liǔ willow
+1050 1401 令 lìng|líng|lǐng orders
+1051 1404 冷 lěng cold, cool
+1052 1402 零 líng|līng zero
+1053 1405 領 lǐng collar, jurisdiction
+1054 1408 通 tōng|tòng communicate, traffic
+1055 1407 勇 yǒng courageous, courage
+1056 1414 犯 fàn criminal, crime
+1057 1416 危 wēi danger, dangerous
+1058 2462 脆 cuì fragile
+1059 1425 印 yìn print, stamp
+1060 1426 興 xīng|xìng excitement, entertain
+1061 1428 酒 jiǔ liquor, sake
+1062 1436 配 pèi distribute
+1063 2906 酋 qiú chieftain
+1064 1439 尊 zūn venerate, revered
+1065 2031 遵 zūn abide by
+1066 1440 豆 dòu beans
+1067 1441 頭 tóu|tou head
+1068 1442 短 duǎn short
+1069 1087 禮 礼 lǐ ceremony, salutation
+1070 0957 體 体 tǐ|tī body
+1071 1444 鼓 gǔ|gū drum
+1072 1445 喜 xǐ joyful, rejoice
+1073 2152 廚 厨 chú kitchen
+1074 1446 樹 shù timber, timber-trees
+1075 1448 血 xuè|xiě blood
+1076 XXXX 盡 jìn exhausted
+1077 1071 儘 尽 jǐn utmost, exhaust
+1078 2388 蓋 gài lid
+1079 1452 溫 温 wēn temperature, warm
+1080 1453 監 jiān|jiàn supervise, oversee
+1081 XXXX 籃 lán basket
+1082 2371 藍 lán blue, indigo
+1083 1459 銀 yín silver
+1084 XXXX 跟 gēn heel
+1085 XXXX 很 hěn very
+1086 1461 根 gēn root
+1087 1462 即 jí immediately, instant
+1088 1464 節 jié|jiē holiday, node
+1089 1465 退 tuì retreat
+1090 XXXX 腿 tuǐ leg
+1091 1466 限 xiàn limit
+1092 1467 眼 yǎn eyelet, eyeball
+1093 1468 良 liáng high-quality, good
+1094 1470 浪 làng breakers, wandering
+1095 1471 娘 niáng mom, daughter
+1096 1472 食 shí|sì food, eat
+1097 1473 飯 fàn meal
+1098 2798 餐 cān dine, repast
+1099 1478 館 guǎn Bldg.
+1100 1479 養 yǎng raise, foster
+1101 1481 既 jì since, previously
+1102 1482 概 gài approximate, outline
+1103 1484 平 píng even
+1104 1487 評 píng evaluate
+1105 1486 坪 píng level ground, two-mat area
+1106 XXXX 乎 hū ooh!
+1107 1485 呼 hū shout, call
+1108 1489 希 xī hope
+1109 2611 稀 xī scarce, sparse
+1110 0324 學 学 xué study
+1111 0325 覺 覚 jué|jiào senses, memorize
+1112 2257 攪 撹 jiǎo stir, churn up
+1113 1490 凶 xiōng sinister, villain
+1114 2853 兇 xiōng cruel, evil
+1115 1491 胸 xiōng bosom
+1116 1492 離 lí leave, detach
+1117 2049 禽 qín fowl
+1118 1496 辛 xīn peppery, spicy
+1119 XXXX 辦 bàn manage
+1120 XXXX 辯 biàn dispute
+1121 1500 壁 bì partition, wall
+1122 1501 避 bì evade
+1123 1502 新 xīn new
+1124 1503 薪 xīn fuel, firewood
+1125 1504 親 qīn|qìng relatives, parent
+1126 XXXX 襯 chèn inner garments
+1127 1505 幸 xìng good fortune, happiness
+1128 1506 執 zhí clench, tenacious
+1129 1507 報 bào newspaper, report
+1130 1508 叫 jiào call, shout
+1131 1510 收 収 shōu receive, income
+1132 1513 陸 liù|lù land
+1133 1515 勢 shì force, forces
+1134 1516 熱 rè heat
+1135 2352 藝 yì technique, technique [old]
+1136 1519 亥 hài sign of the hog
+1137 1520 核 hé|hú nucleus
+1138 XXXX 孩 hái tot
+1139 1521 刻 kè carve, engrave
+1140 1522 該 gāi should, above-stated
+1141 1524 述 shù narrate, mention
+1142 1525 術 shù|zhú art
+1143 1493 殺 shā kill
+1144 XXXX 襄 xiāng aid
+1145 1528 讓 譲 ràng yield, defer
+1146 1529 壤 壌 rǎng territory, lot
+1147 1526 寒 hán frigid, cold
+1148 XXXX 賽 sài competition
+1149 1531 毒 dú poison
+1150 1532 素 sù vegetarian diet, elementary
+1151 1534 青 qīng blue or green, blue
+1152 1535 精 jīng refined
+1153 1536 請 qǐng invite, solicit
+1154 1537 情 qíng feelings
+1155 XXXX 睛 jīng eyeball
+1156 1539 清 qīng pure
+1157 1540 靜 静 jìng quiet
+1158 1541 責 zé responsibility, blame
+1159 1542 績 jì accomplishments, exploits
+1160 1543 積 jī accumulate, volume
+1161 1546 表 biǎo surface
+1162 XXXX 錶 biǎo watch
+1163 1555 生 shēng life
+1164 1556 星 xīng star
+1165 1557 姓 xìng surname
+1166 1558 性 xìng sex
+1167 1551 害 hài harm
+1168 1553 割 gē cut off, proportion
+1169 2851 慧 huì intelligent, astute
+1170 1443 豐 豊 fēng plentiful, bountiful
+1171 1568 春 chūn springtime
+1172 1570 泰 tài tranquil, peaceful
+1173 1573 奉 fèng proffer, dedicate
+1174 1575 棒 bàng cudgel, rod
+1175 1577 勤 qín diligent, diligence
+1176 1576 謹 jǐn careful, discreet
+1177 2116 僅 jǐn merely, trifle
+1178 1578 漢 Hàn|hàn Han, Sino-
+1179 1580 難 nán|nàn difficult
+1180 XXXX 攤 tān vendor's stand
+1181 1581 華 huá|Huà splendor
+1182 2160 嘩 huā|huá clamor, quarrel
+1183 1582 垂 chuí droop
+1184 1584 錘 chuí hammer, spindle
+1185 1583 睡 shuì sleep, drowsy
+1186 1587 今 jīn now
+1187 1588 含 hán harbor, include
+1188 1590 念 niàn miss, wish
+1189 1592 陰 yīn Yin, shade
+1190 2374 蔭 yìn|yīn shady, behind the scenes
+1191 1602 西 xī west
+1192 1604 要 yào|yāo want, need
+1193 1605 腰 yāo waist, loins
+1194 1606 票 piào ticket, ballot
+1195 1607 漂 piǎo|piào|piāo drift
+1196 1608 標 biāo mark, signpost
+1197 XXXX 賈 gǔ|Jiǎ merchant
+1198 1603 價 価 jià|jie price, value
+1199 1612 煙 yān smoke
+1200 1613 南 nán|nā south
+1201 1616 門 mén gate, gates
+1202 XXXX 們 men (plural)
+1203 XXXX 閒 xián leisure
+1204 1617 問 wèn ask, question
+1205 1620 間 jiān|jiàn|gān interval
+1206 1621 簡 jiǎn simple, simplicity
+1207 1622 開 kāi open
+1208 1626 聞 wén hear
+1209 1630 倉 cāng storehouse, godown
+1210 2516 槍 qiāng|chēng gun, lance
+1211 1631 創 chuàng|chuāng initiate, genesis
+1212 1632 非 fēi non-, un-
+1213 1634 排 pái|pǎi row, repudiate
+1214 1636 罪 zuì guilt
+1215 XXXX 靠 kào lean on
+1216 1639 侯 hóu marquis
+1217 1640 候 hòu wait, climate
+1218 1641 決 jué decide
+1219 1642 快 kuài fast, cheerful
+1220 XXXX 筷 kuài chopsticks
+1221 XXXX 韋 wéi tanned hide
+1222 1807 圍 囲 wéi surround
+1223 1643 偉 wěi great, admirable
+1224 1646 衛 wèi defend, defense
+1225 1648 干 gàn|gān offend, dry
+1226 1653 岸 àn shore, beach
+1227 1654 幹 gàn trunk, tree trunk
+1228 2441 旱 hàn drought, dry weather
+1229 XXXX 趕 gǎn hurry
+1230 XXXX 于 yú|Yú Yu
+1231 1656 宇 yǔ eaves
+1232 ch # 1657 余 yú|Yú moi
+1233 1657 餘 余 yú|Yú excess, too much
+1234 1658 除 chú eliminate, exclude
+1235 1661 途 tú route
+1236 1664 束 shù bundle up, bundle
+1237 1669 速 sù quick
+1238 3025 辣 là|lā spicy hot, bitter
+1239 1670 整 zhěng entire, organize
+1240 1343 練 liàn practice
+1241 XXXX 揀 jiǎn opt for
+1242 1675 重 zhòng|chóng heavy
+1243 XXXX 懂 dǒng understand
+1244 1676 動 dòng move
+1245 1679 種 zhǒng|zhòng species
+1246 1680 衝 chōng|chòng collide
+1247 1682 病 bìng illness, ill
+1248 1690 痛 tòng ache, pain
+1249 XXXX 瘋 fēng insane
+1250 1695 匹 pǐ match, equal
+1251 1696 區 区 qū|Ōu region, ward
+1252 1697 樞 枢 shū hub, hinge
+1253 1699 歐 欧 Ōu Europe
+1254 1694 醫 医 yī physician, doctor
+1255 1701 仰 yǎng look up to, faceup
+1256 1702 迎 yíng greet, welcome
+1257 1703 登 dēng ascend
+1258 0165 燈 灯 dēng lamp
+1259 XXXX 證 zhèng evidence
+1260 1705 發 発 fā send out, discharge
+1261 1706 廢 廃 fèi discard, abolish
+1262 1711 形 xíng shape
+1263 1712 影 yǐng shadow
+1264 1714 彩 cǎi hue, coloring
+1265 1718 須 xū have to, ought
+1266 1723 珍 zhēn rare
+1267 1720 參 参 cān|cēn|shēn participate, visit
+1268 1721 慘 惨 cǎn wretched
+1269 1722 修 xiū repair, discipline
+1270 1725 文 wén literature, sentence
+1271 1728 蚊 wén mosquito
+1272 1716 彥 彦 yàn erudite, lad
+1273 1717 顏 顔 yán countenance, face
+1274 1560 產 産 chǎn products
+1275 1737 率 lǜ|shuài rate, ratio
+1276 XXXX 摔 shuāi tumble
+1277 1740 央 yāng center
+1278 1741 英 yīng England
+1279 2096 巴 bā|bà crust, comma-design
+1280 1752 把 bǎ|bà grasp
+1281 XXXX 爸 bà papa
+1282 XXXX 吧 ba|bā bar
+1283 1753 色 sè|shǎi color
+1284 1754 絕 絶 jué discontinue
+1285 1757 甘 gān sweet
+1286 1759 某 mǒu such and such, so-and-so
+1287 XXXX 其 qí|jī his-hers-its-theirs
+1288 1765 期 qī|jī period of time, period
+1289 1767 基 jī base, fundamentals
+1290 2890 斯 sī Sphinx, this
+1291 1768 甚 shèn|shén tremendously
+1292 1771 貴 guì expensive, precious
+1293 1772 遺 yí|wèi bequeath
+1294 1774 舞 wǔ dance
+1295 1775 無 wú|mó nothing, nothingness
+1296 2270 撫 fǔ comfort, petting
+1297 2034 且 qiě moreover
+1298 2206 姐 jiě older sister, young miss
+1299 1776 組 zǔ group, association
+1300 1779 祖 zǔ ancestor
+1301 1782 助 zhù assist, help
+1302 1785 並 bìng side by side, row
+1303 1786 普 pǔ universal
+1304 1792 業 yè profession
+1305 1726 對 対 duì that's right, vis-a-vis
+1306 1795 共 gòng together
+1307 1796 供 gōng|gòng supply, submit
+1308 1797 異 yì different, uncommon
+1309 XXXX 巷 xiàng|hàng lane
+1310 1800 港 gǎng port, harbor
+1311 1804 選 xuǎn choose, elect
+1312 1806 井 jǐng well
+1313 1809 亞 亜 yà Asia
+1314 1810 惡 悪 è|ě|wù evil, bad
+1315 1812 角 jiǎo|jué angle
+1316 1814 解 jiě|jiè|xiè untie, unravel
+1317 XXXX 嘴 zuǐ orifice
+1318 1815 再 zài once more, again
+1319 0905 稱 称 chēng|chèn weigh, appellation
+1320 1816 講 jiǎng lecture
+1321 1818 構 gòu frame, posture
+1322 XXXX 扁 biǎn|piān flat
+1323 2645 篇 piān piece of writing, livraison
+1324 1825 編 biān compile, compilation
+1325 1820 論 lùn|lún theory, argument
+1326 1822 輪 lún wheel
+1327 1827 典 diǎn canon, code
+1328 1828 氏 shì|zhī family name
+1329 1829 紙 zhǐ paper
+1330 2451 昏 hūn dusk
+1331 1830 婚 hūn marriage
+1332 1831 低 dī low, lower
+1333 1833 底 dǐ bottom
+1334 1834 民 mín people
+1335 1835 眠 mián slumber, sleep
+1336 2097 甫 fǔ Fu, offspring
+1337 1840 補 bǔ patch, supplement
+1338 0047 博 bó knowledgeable, Dr.
+1339 XXXX 搏 bó wrestle
+1340 1846 都 dōu metropolis
+1341 1845 部 bù department, section
+1342 1851 郎 láng|làng young man, son
+1343 1849 鄉 郷 xiāng countryside, hometown
+1344 1850 響 xiǎng echo
+1345 1859 段 duàn section, grade
+1346 1860 鍛 duàn forge
+1347 1862 幻 huàn unreal, phantasm
+1348 1863 司 sī take charge of, director
+1349 1865 詞 cí word, parts of speech
+1350 1868 舟 zhōu boat
+1351 1874 船 chuán ship
+1352 1871 般 bān|pán|bō sort, carrier
+1353 1872 盤 pán tray
+1354 1873 搬 bān relocate, conveyor
+1355 1877 瓜 guā melon
+1356 1879 孤 gū orphan
+1357 1881 益 yì benefit
+1358 0966 假 仮 jiǎ|jià vacation, provisional
+1359 2689 蝦 xiā|há shrimp
+1360 1885 氣 気 qì air, spirit
+1361 1886 汽 qì vapor
+1362 1887 飛 fēi fly
+1363 1892 面 miàn face-to-face, mask
+1364 2752 麵 麺 miàn noodles
+1365 1893 革 gé|jí leather
+1366 XXXX 鞋 xié shoes
+1367 2925 馨 xīn fragrant, ambrosial
+1368 1896 聲 声 shēng voice
+1369 1897 吳 呉 Wú Wu, give
+1370 1898 娛 娯 yú amusement, recreation
+1371 1899 誤 wù error, mistake
+1372 1901 承 chéng undertake, acquiesce
+1373 1900 蒸 zhēng steam
+1374 1904 牙 yá tooth, tusk
+1375 2616 穿 chuān pass through, drill
+1376 XXXX 呀 ya|yā wow!
+1377 1908 釋 釈 shì explain, explanation
+1378 1909 番 fān|Pān try, turn
+1379 1911 翻 fān turn over, flip
+1380 2262 播 bō broadcast, disseminate
+1381 1913 毛 máo fur
+1382 1915 尾 wěi|yǐ tail
+1383 1916 宅 zhái dwelling, home
+1384 1917 託 tuō entrust, consign
+1385 1918 為 wèi|wéi act, do
+1386 1919 偽 wěi bogus, falsehood
+1387 1920 長 cháng|zhǎng long
+1388 1921 張 zhāng stretch, lengthen
+1389 XXXX 漲 zhǎng|zhàng swell
+1390 2901 套 tào cover, hackneyed
+1391 1924 髮 髪 fà hair of the head
+1392 1925 展 zhǎn unfold
+1393 1926 喪 sāng|sàng funeral, miss
+1394 2150 雁 yàn wild goose
+1395 0607 應 応 yīng|yìng ought to, apply
+1396 1941 鳥 niǎo|diǎo bird
+1397 2237 鷹 yīng hawk
+1398 2835 鴨 yā duck, wild duck
+1399 1948 島 dǎo island
+1400 1956 遇 yù encounter, interview
+1401 2969 萬 wàn|Mò ten thousand, ten thousand [old]
+1402 2970 邁 mài stride, pass through
+1403 1961 岡 gāng ridge of a hill, Mount
+1404 1964 剛 gāng just now, sturdy
+1405 XXXX 缺 quē deficient
+1406 0257 寶 宝 bǎo treasure
+1407 2418 遙 遥 yáo remote, far off
+1408 1967 搖 揺 yáo shake, swing
+1409 2093 兔 兎 tù rabbit
+1410 1973 逸 yì flee, elude
+1411 1972 免 miǎn avoid, excuse
+1412 1974 晚 晩 wǎn nightfall
+1413 1976 象 xiàng elephant
+1414 1977 像 xiàng likeness, statue
+1415 1978 馬 mǎ horse
+1416 XXXX 媽 mā mama
+1417 2699 罵 mà scold, insult
+1418 XXXX 嗎 ma yes or no
+1419 1980 驗 験 yàn check, verification
+1420 1981 騎 qí|jì ride, equestrian
+1421 1987 驚 jīng startled, wonder
+1422 1990 虎 hǔ|hū|hù tiger
+1423 1996 慮 lǜ ponder, prudence
+1424 0297 處 処 chù|chǔ location, dispose
+1425 1994 戲 戯 xì frolic
+1426 1997 劇 jù drama
+1427 1064 據 据 jù|jū certificate, set
+1428 1999 鹿 lù deer
+1429 2838 塵 chén dust
+1430 2002 麗 lí|lì lovely
+1431 2003 熊 xióng bear
+1432 2004 能 néng ability
+1433 2005 態 tài attitude
+1434 2006 寅 yín sign of the tiger
+1435 2007 演 yǎn perform, performance
+1436 2008 辰 chén sign of the dragon
+1437 2443 晨 chén morning, morrow
+1438 2014 農 nóng agriculture
+1439 2015 濃 nóng concentrated
+1440 2016 送 sòng deliver, send off
+1441 2019 鬼 guǐ ghost
+1442 2022 魔 mó demon, witch
+1443 2024 塊 kuài lump, clod
+1444 2981 龍 lóng dragon, dragon [old]
+1445 2025 襲 xí raid, attack
+1446 0058 兒 児 ér|r youngster, newborn babe
+1447 0035 舊 旧 jiù old, olden times
+1448 1247 寫 写 xiě|xiè write, copy
+1449 XXXX 瀉 xiè diarrhea
+1450 1168 兩 両 liǎng dos, both
+1451 XXXX 倆 liǎ|liǎng duo
+1452 1169 滿 満 mǎn full
+1453 2074 爾 ěr you (literary), let it be
+1454 2241 彌 弥 mí fill, more and more
+1455 1993 虛 虚 xū false, void
+1456 2676 聯 lián unite, strung together
+1457 2017 關 関 guān shut, connection
+1458 2960 那 nà that, interrogative
+1459 XXXX 哪 nǎ|na|něi|Né which?
+1460 2930 巫 wū witch, sorceress
+1461 1791 靈 霊 líng spirit, spirits
+1462 0513 縣 県 xiàn county, prefecture
+1463 1394 懸 xuán suspend
+1464 1246 與 与 yǔ|yù|yú offer, bestow
+1465 1938 舉 挙 jǔ lift up, raise
+1466 1934 腦 脳 nǎo brain
+1467 1935 惱 悩 nǎo annoyed, trouble
+1468 0046 專 専 zhuān specialty
+1469 0963 傳 伝 chuán|zhuàn spread, transmit
+1470 0420 轉 転 zhuǎn|zhuàn|zhuǎi rotate, revolve
+1471 0582 團 団 tuán troupe, group
+1472 1750 黃 黄 huáng yellow
+1473 0739 廣 広 guǎng extensive, wide
+1474 1751 橫 横 héng|hèng horizontal, sideways
+1475 0749 窗 窓 chuāng window
+1476 1366 總 総 zǒng general
+1477 XXXX 詹 zhān verbose
+1478 0668 擔 担 dān|dàn assume, shouldering
+1479 0929 數 数 shù|shǔ|shuò number
+1480 0930 樓 楼 lóu multistory building, watchtower
+1481 0522 獨 独 dú alone, single
+1482 1953 屬 属 shǔ|zhǔ belong to, belong
+1483 XXXX 爛 làn|lān spoiled
+1484 2363 蘭 lán orchid
+1485 0877 從 従 cóng|zòng|cōng follow, accompany
+1486 1338 縱 縦 zòng vertical
+1487 1729 齊 斉 qí|zī|zhāi identical, adjusted
+1488 1731 濟 済 jǐ|jì relieve, finish
+1489 2040 丑 chǒu clown, sign of the cow
+1490 XXXX 扭 niǔ|niū twist
+1491 1511 卑 bēi lowly
+1492 2873 牌 pái brand, mahjong tiles
+1493 1242 號 号 hào|háo appellation, nickname
+1494 0716 怪 guài peculiar, suspicious
+1495 1743 赤 chì crimson, red
+1496 XXXX 亦 yì likewise
+1497 1903 極 jí extreme, poles
+1498 0562 雜 雑 zá|zā miscellaneous
+1499 0578 曰 yuē sayeth
+1500 0072 亂 乱 luàn chaos, riot
+1501 XXXX 叭 ba|bā trumpet
+1502 XXXX 咕 gū mutter
+1503 XXXX 咱 zán we (inclusive)
+1504 0603 串 chuàn string together, shish kebab
+1505 XXXX 罩 zhào overspread
+1506 XXXX 囂 xiāo hubbub
+1507 2789 顛 diān invert, overturn
+1508 XXXX 叨 dāo|tāo talkative
+1509 XXXX 刮 guā|kā scrape
+1510 XXXX 盯 dīng stare at
+1511 XXXX 呵 hē rebuke
+1512 2194 姦 jiān adultery, violate
+1513 2193 嬰 yīng baby, suckling infant
+1514 2205 姑 gū father's sister, mother-in-law
+1515 XXXX 姆 mǔ nanny
+1516 XXXX 兢 jīng cautious
+1517 2593 碩 shuò big, illustrious
+1518 XXXX 砌 qì|qiè lay brick
+1519 2154 哨 shào whistle, scout
+1520 2446 晃 huàng|huǎng sway, limpid
+1521 0147 泊 pō|bó moor, overnight
+1522 2316 汰 tài get rid of, cleanse
+1523 XXXX 沾 zhān soak
+1524 XXXX 渺 miǎo insignificant
+1525 2466 腺 xiàn gland
+1526 2188 坦 tǎn level, flat
+1527 2200 娃 wá newborn, fair
+1528 0157 涯 yá bank, horizon
+1529 2952 吋 cùn|dòu inch
+1530 2464 肘 zhǒu elbow
+1531 2544 灼 zhuó scorch, refulgent
+1532 XXXX 炒 chǎo stir-fry
+1533 XXXX 澆 jiāo sprinkle
+1534 2950 哩 li|lǐ|lī mile
+1535 0176 鯉 lǐ carp
+1536 XXXX 嘿 hēi Hey!
+1537 2038 丹 dān cinnabar red, cinnabar
+1538 2163 喧 xuān boisterous, clamor
+1539 0511 賓 bīn visitor, V.I.P.
+1540 1332 濱 浜 bīn water's edge, seacoast
+1541 0617 寡 guǎ widowed, widow
+1542 0202 棚 péng shed, shelf
+1543 0199 柏 bǎi|bó|bò cypress, oak
+1544 XXXX 槓 gàng thick stick
+1545 XXXX 朵 duǒ flouds
+1546 2500 杜 dù prevent, temple grove
+1547 0198 桂 guì cassia-bark tree, Japanese Judas-tree
+1548 2480 椅 yǐ chair
+1549 XXXX 杰 jié hero
+1550 1932 櫻 桜 yīng cherry, cherry tree
+1551 0201 梢 shāo treetops
+1552 0204 桐 tóng paulownia
+1553 2215 宋 Sòng Song Dynasty, Sung dynasty
+1554 2310 淋 lín|līn|lìn drench, solitude
+1555 2537 焚 fén burn, kindle
+1556 2445 昧 mèi obscure
+1557 0221 朱 zhū vermillion, vermilion
+1558 0222 株 zhū tree trunk, stocks
+1559 2299 樑 梁 liáng roof beam, roofbeam
+1560 XXXX 碟 dié saucer
+1561 2377 萌 méng bud, germinate
+1562 2373 苛 kē exacting, bullying
+1563 0233 膜 mó membrane
+1564 XXXX 寞 mò solitary
+1565 0232 暮 mù sunset, livelihood
+1566 0510 燃 rán ignite, burn
+1567 2169 咒 呪 zhòu curse
+1568 1933 獸 獣 shòu beast, animal
+1569 2338 狸 lí raccoon dog
+1570 3008 嗅 xiù sniff
+1571 2552 牡 mǔ dude, male animal
+1572 2213 牢 láo jail
+1573 XXXX 贊 zàn succor
+1574 0316 舍 舎 shě|shè abode, cottage
+1575 XXXX 啥 shá|shà wha?
+1576 XXXX 洽 qià in agreement
+1577 2450 旺 wàng thriving, effulgent
+1578 2588 碧 bì green jade, blue-green
+1579 XXXX 汪 wāng tearful
+1580 XXXX 枉 wǎng crooked
+1581 0258 珠 zhū pearl
+1582 XXXX 噩 è shocking
+1583 2824 鱷 鰐 è crocodile, alligator
+1584 1629 鬥 闘 dòu fight
+1585 0264 栓 shuān plug
+1586 0268 柱 zhù pillar
+1587 XXXX 鉤 gōu hook
+1588 XXXX 鈔 chāo paper money
+1589 XXXX 銷 xiāo put up for sale
+1590 1937 鎖 suǒ lock, chain
+1591 XXXX 鑽 zuān|zuàn drill
+1592 0282 迫 pò|pǎi compel, urge
+1593 2420 逼 bī press, pressing
+1594 0283 逃 táo escape
+1595 2971 逞 chěng flaunt, tough
+1596 2729 轟 hōng rumble
+1597 0288 軌 guǐ rails, rut
+1598 XXXX 軋 yà|zhá|gá flatten
+1599 2731 輻 fú spokes, spoke
+1600 2548 煎 jiān saute, roast
+1601 3009 喻 喩 yù figure of speech, metaphor
+1602 XXXX 榆 yú elm
+1603 0293 略 lüè abbreviation
+1604 2439 暈 yūn|yùn dizzy, halo
+1605 2295 渾 hún muddled, gushing
+1606 2923 膏 gāo|gào ointment
+1607 3001 亨 hēng go smoothly
+1608 XXXX 哼 hēng|hng hum
+1609 2318 淳 chún honest, immaculate
+1610 0315 鯨 jīng whale
+1611 XXXX 贖 shú redeem
+1612 1075 晝 昼 zhòu daylight, daytime
+1613 0328 津 jīn Tianjin, haven
+1614 0178 釐 厘 xǐ|lí smidgen, rin
+1615 0332 枚 méi small objects, sheet of
+1616 0329 牧 mù herd, breed
+1617 XXXX 玫 méi rose
+1618 2931 敦 dūn|Dūn|duì candid, empathetic
+1619 0351 諾 nuò promise, consent
+1620 2725 謂 wèi meaning, so-called
+1621 2705 詢 xún inquire, counsel
+1622 0833 罰 fá penalize, penalty
+1623 0339 訂 dìng place an order, revise
+1624 0345 詠 yǒng chant, recitation
+1625 2726 諜 dié espionage, secret agent
+1626 2727 註 zhù annotate, footnote
+1627 2710 諒 liàng forgive, verify
+1628 2711 讚 讃 zàn praise, compliment
+1629 0355 貳 弐 èr II, II (two)
+1630 XXXX 膩 nì sick and tired of
+1631 2849 洩 xiè|yì discharge, dribble out
+1632 XXXX 划 huá|huà paddle
+1633 XXXX 嘎 gā|gá|gǎ caw
+1634 0356 域 yù domain, range
+1635 0358 栽 zāi sow, plantation
+1636 2882 戚 qī kin, relatives
+1637 2390 蔑 miè despise, revile
+1638 XXXX 喊 hǎn yell
+1639 XXXX 濺 jiàn splatter
+1640 XXXX 址 zhǐ address
+1641 1738 澀 渋 sè astringent
+1642 XXXX 蘋 píng apple
+1643 0386 赴 fù go to, proceed
+1644 XXXX 趟 tàng|tāng trip
+1645 0390 堤 dī dike
+1646 2761 鍵 jiàn keyboard keys, key
+1647 0395 婿 xù son-in-law, bridegroom
+1648 0397 裁 cái tailor
+1649 XXXX 襪 wà socks
+1650 XXXX 滾 gǔn trundle
+1651 1890 衰 shuāi|cuī decline
+1652 1891 衷 zhōng innermost feelings, inmost
+1653 1930 禪 禅 chán|shàn meditation, Zen
+1654 0403 猿 yuán ape, monkey
+1655 2171 吊 diào dangle
+1656 XXXX 帕 pà handkerchief
+1657 2231 帖 tiē|tiě|tiè note, quire
+1658 0406 帆 fān sail
+1659 0407 幅 fú width of cloth, hanging scroll
+1660 0411 錦 jǐn brocade
+1661 XXXX 沛 pèi copious
+1662 2481 柿 shì persimmon
+1663 XXXX 鬧 nào stir up trouble
+1664 2938 棘 jí thorn bushes, thornbush
+1665 XXXX 棗 zǎo jujube
+1666 XXXX 蕾 lěi flower bud
+1667 2080 吞 呑 tūn gulp down, quaff
+1668 2078 妖 yāo bewitching, bewitched
+1669 2079 沃 wò fertile, irrigate
+1670 XXXX 轎 jiào sedan chair
+1671 XXXX 垃 lā|lè garbage
+1672 XXXX 啼 tí weep aloud
+1673 XXXX 蒂 dì fruit stem
+1674 0442 滴 dī drip
+1675 2791 頃 qǐng 100 Chinese acres, about that time
+1676 2891 匙 shi|chí spoon, wooden spoon
+1677 XXXX 乖 guāi well-behaved
+1678 1585 乘 乗 chéng|shèng hitch a ride, ride
+1679 1586 剩 剰 shèng leftover, surplus
+1680 XXXX 棍 gùn club
+1681 3012 諧 xié in accord, orderliness
+1682 2044 柴 chái firewood, brushwood
+1683 0459 敏 mǐn quick-witted, cleverness
+1684 XXXX 霉 méi mildew
+1685 2421 迄 qì so far, until
+1686 XXXX 砍 kǎn chop
+1687 XXXX 坎 kǎn hump
+1688 0468 炊 chuī cook
+1689 3004 欽 qīn think highly of, circumspect
+1690 0478 剖 pōu cut open, divide
+1691 2957 菩 pú bodhisattva, bo tree
+1692 XXXX 芒 máng mango
+1693 0488 荒 huāng wasteland, laid waste
+1694 XXXX 謊 huǎng lie
+1695 XXXX 茫 máng boundless
+1696 XXXX 贏 yíng win
+1697 2713 訊 xùn interrogate, query
+1698 0492 坊 fāng|fáng workshop, boy
+1699 0493 芳 fāng aromatic, perfumed
+1700 0495 訪 fǎng call on
+1701 XXXX 熬 áo|āo stew
+1702 XXXX 菸 yān|yū tobacco
+1703 XXXX 榜 bǎng|bàng roster
+1704 XXXX 磅 bàng|páng|bāng pound
+1705 XXXX 膀 bǎng|páng|pāng upper arm
+1706 0500 銳 鋭 ruì sharp, pointed
+1707 0520 虹 hóng|jiàng rainbow
+1708 XXXX 蝠 fú bat
+1709 2693 蛙 wā frog
+1710 XXXX 蝗 huáng locust
+1711 2692 蟬 蝉 chán cicada
+1712 2471 楓 fēng maple, maple tree
+1713 0531 胞 bāo placenta
+1714 XXXX 炮 pào|páo|bāo fireworks
+1715 XXXX 袍 páo robe
+1716 XXXX 雹 báo hail
+1717 0539 逐 zhú pursue
+1718 0540 遂 suí|suì satisfy, consummate
+1719 2384 蒙 méng|mēng|Měng Mongolia, darken
+1720 XXXX 朦 méng dim
+1721 0543 豪 háo unrestrained, overpowering
+1722 2168 啄 zhuó peck, peck at
+1723 2560 琢 zhuó|zuó chisel, hone
+1724 0542 嫁 jià marry, marry into
+1725 0544 腸 cháng intestines
+1726 2473 楊 yáng poplar, purple willow
+1727 XXXX 燙 tàng scald
+1728 2357 蕩 dàng licentious, prodigal
+1729 0550 詳 xiáng detailed
+1730 0553 羨 xiàn envy, envious
+1731 0556 唯 wéi|wěi solely
+1732 2185 堆 duī|zuī pile, piled high
+1733 0557 焦 jiāo apprehensive, char
+1734 XXXX 瞧 qiáo lay eyes on
+1735 0558 礁 jiāo reef
+1736 2367 蕉 jiāo banana
+1737 XXXX 雕 diāo sculpture
+1738 2703 截 jié lop off, incision
+1739 0560 准 zhǔn allow, quasi-
+1740 2878 雀 qiāo|què|qiǎo sparrow
+1741 XXXX 霍 huò all at once
+1742 0565 奮 fèn exert oneself, stirred up
+1743 0566 奪 duó take by force, rob
+1744 XXXX 翹 qiào|qiáo turn upward
+1745 XXXX 塌 tā fall down
+1746 2780 翰 hàn writing brush, quill
+1747 2159 咽 yàn|yān|yè throat, windpipe
+1748 0584 姻 yīn in-law, matrimony
+1749 2239 廟 miào temple, tomb sanctuary
+1750 XXXX 廂 xiāng side room
+1751 XXXX 嘛 ma|má (pause marker)
+1752 0594 磨 mó|mò grind
+1753 XXXX 廈 shà|Xià skyscraper
+1754 XXXX 廁 cè|si toilet
+1755 0622 悟 wù realize, enlightenment
+1756 0602 忠 zhōng loyal, loyalty
+1757 0621 悼 dào mourn, lament
+1758 0630 慎 shèn prudent, humility
+1759 2434 恕 shù pardon, sensitive
+1760 XXXX 悄 qiāo|qiǎo noiseless
+1761 XXXX 恍 huǎng all of a sudden
+1762 0629 惰 duò indolent, lazy
+1763 2282 恢 huī immense, enlarge
+1764 0620 恆 恒 héng permanent, constancy
+1765 0633 慕 mù admire, pining
+1766 2281 恰 qià just right, as if
+1767 XXXX 惶 huáng fearful
+1768 0628 愉 yú overjoyed, pleasure
+1769 2433 愈 yù more and more, in the nick of time
+1770 0614 惑 huò be bewildered, beguile
+1771 XXXX 怔 zhèng|zhēng terror-stricken
+1772 0623 怖 bù be scared of, dreadful
+1773 0634 添 tiān augment, annexed
+1774 0625 悔 huǐ be sorry about, repent
+1775 0624 慌 huāng nervous, disconcerted
+1776 0619 悅 悦 yuè delighted, ecstasy
+1777 0626 憎 zēng loathe, hate
+1778 0599 忌 jì shun, mourning
+1779 2276 惟 wéi thinking, ponder
+1780 3015 懼 惧 jù be frightened, disquieting
+1781 0604 患 huàn troubles, afflicted
+1782 2429 惹 rě provoke, attract
+1783 0606 恩 ēn kindness, grace
+1784 0632 憶 yì recall, recollection
+1785 XXXX 媳 xí daughter-in-law
+1786 XXXX 熄 xī put out
+1787 XXXX 瑟 sè Chinese harp
+1788 0636 泌 mì secrete, ooze
+1789 0776 蜜 mì honey
+1790 0639 摩 mó|mā rub, chafe
+1791 2694 蛾 é moth
+1792 XXXX 扒 bā|pá pick pockets
+1793 XXXX 扣 kòu button
+1794 XXXX 捐 juān contribute
+1795 0652 拍 pāi racquet, clap
+1796 XXXX 啪 pā clapping sound
+1797 0666 損 sǔn damage
+1798 XXXX 扛 káng|gāng carry over the shoulder
+1799 XXXX 扎 zhā|zā|zhá prick
+1800 XXXX 拇 mǔ thumb
+1801 0654 拘 jū detain, arrest
+1802 0647 抄 chāo copy, extract
+1803 0651 拓 tuò|tà pioneer, clear the land
+1804 XXXX 捏 niē pinch
+1805 XXXX 撓 náo chafe
+1806 0644 抹 mǒ|mā|mò smear on, rub
+1807 0670 描 miáo describe, sketch
+1808 XXXX 摸 mō grope
+1809 0658 挑 tiāo|tiǎo|tāo foment, challenge
+1810 XXXX 拴 shuān tether
+1811 0667 拾 shí|shè tidy up, pick up
+1812 0646 搭 dā|dá put up, board
+1813 2247 掠 lüè|lüě pillage
+1814 0655 捨 shě abandon, discard
+1815 2254 拭 shì wipe away, wipe
+1816 XXXX 扯 chě yank
+1817 XXXX 拖 tuō drag
+1818 0664 揚 yáng publicize, hoist
+1819 XXXX 搞 gǎo engage in
+1820 2245 撞 zhuàng bump into
+1821 0657 摘 zhāi handpick, pinch
+1822 XXXX 捆 kǔn lash together
+1823 XXXX 撼 hàn joggle
+1824 2268 擾 rǎo harass, commotion
+1825 XXXX 擅 shàn act without authority
+1826 0587 壇 tán altar, podium
+1827 XXXX 顫 chàn|zhàn tremble
+1828 XXXX 莽 mǎng rude
+1829 0676 戒 jiè take precautions against, commandment
+1830 0677 械 xiè weapon, contraption
+1831 XXXX 誡 jiè warn
+1832 1196 奔 bēn|bèn dash, bustle
+1833 1197 噴 pēn|pèn spurt, erupt
+1834 1198 墳 fén tomb
+1835 1199 憤 fèn indignation, aroused
+1836 0683 材 cái stuff, lumber
+1837 2208 孕 yùn pregnant, expecting
+1838 XXXX 扔 rēng throw away
+1839 XXXX 圾 jī|sè trash
+1840 2914 叉 chā|chǎ|chà|chá fork, forked
+1841 0698 桑 sāng mulberry tree, mulberry
+1842 XXXX 嗓 sǎng voicebox
+1843 XXXX 寇 kòu outlaw
+1844 XXXX 敲 qiāo knock
+1845 2314 灌 潅 guàn pour into, souse
+1846 0571 權 権 quán authority
+1847 2889 毅 yì resolute, stalwart
+1848 0714 肢 zhī limb
+1849 2199 妓 jì prostitute, courtesan
+1850 XXXX 歧 qí fork in the road
+1851 XXXX 翅 chì fins
+1852 0721 淑 shū graceful
+1853 XXXX 椒 jiāo spice plant
+1854 1861 后 hòu queen, empress
+1855 1853 盾 dùn shield
+1856 0726 販 fàn peddler, marketing
+1857 XXXX 扳 pān|bān tug
+1858 XXXX 覓 mì try to find
+1859 0728 妥 tuǒ appropriate, gentle
+1860 XXXX 睬 cǎi notice
+1861 0765 允 yǔn consent, license
+1862 2148 勾 gōu|gòu cross out, flexed
+1863 2436 晉 晋 Jìn promote, progress
+1864 2212 宏 hóng magnificent, extensive
+1865 0748 胎 tāi fetus, womb
+1866 2137 冶 yě smelt, metallurgy
+1867 XXXX 颱 tái typhoon
+1868 0745 怠 dài negligent, neglect
+1869 XXXX 抬 tái elevate
+1870 XXXX 丟 diū mislay
+1871 XXXX 臺 tái Taiwan
+1872 0756 致 zhì bring about, doth
+1873 0760 撤 chè remove
+1874 0763 硫 liú sulfur
+1875 2557 琉 liú glaze, lapis lazuli
+1876 2922 疏 shū sparse, transcription
+1877 XXXX 蔬 shū veggies
+1878 0774 崩 bēng crumble
+1879 0770 岩 yán rock, boulder
+1880 0778 崎 qí rugged, promontory
+1881 2227 崖 yá cliff, bluffs
+1882 0771 炭 tàn charcoal
+1883 XXXX 碳 tàn carbon
+1884 XXXX 盼 pàn await hopefully
+1885 0783 頒 bān promulgate, partition
+1886 XXXX 芬 fēn essence
+1887 2246 扮 bàn play the part of, disguise
+1888 XXXX 岔 chà diverge
+1889 2794 頌 sòng extol, accolade
+1890 0787 訟 sòng litigate, sue
+1891 0786 翁 wēng elderly man, venerable old man
+1892 0793 裕 yù abundant
+1893 XXXX 榕 róng banyan
+1894 0796 賞 shǎng prize
+1895 2870 嘗 cháng attempt, lick
+1896 XXXX 嚐 cháng taste
+1897 0801 掌 zhǎng palm of the hand, manipulate
+1898 XXXX 擋 dǎng|dàng fend off
+1899 XXXX 膛 táng chest
+1900 2793 頗 pō quite, exceedingly
+1901 XXXX 坡 pō slope
+1902 0805 披 pī drape over the shoulders, expose
+1903 0883 彼 bǐ the other, he
+1904 XXXX 皺 zhòu wrinkles
+1905 2085 雛 chú chick
+1906 2086 趨 qū hasten, scurry
+1907 XXXX 菠 bō spinach
+1908 0811 殖 zhí|shi breed, augment
+1909 0810 殊 shū dissimilar, particularly
+1910 0808 殘 残 cán incomplete, remainder
+1911 XXXX 咧 lie|liē|liě grin
+1912 0813 裂 liè|liě crack, split
+1913 XXXX 耿 gěng dedicated
+1914 0823 恥 chǐ shame
+1915 2732 輯 jí edit, assemble
+1916 1739 攝 摂 shè take a photo, vicarious
+1917 XXXX 娶 qǔ take a wife
+1918 0839 扶 fú lend a hand, aid
+1919 3005 熙 煕 xī splendid, cheer
+1920 2453 腎 shèn kidneys, kidney
+1921 0861 募 mù recruit
+1922 0871 脅 xié threaten
+1923 0862 劣 liè inferior, inferiority
+1924 1677 勳 勲 xūn merit, meritorious deed
+1925 0864 勸 勧 quàn advise, persuade
+1926 2857 劫 jié plunder, kalpa
+1927 0703 怒 nù anger, angry
+1928 2372 茄 jiā|qié eggplant
+1929 XXXX 彷 páng|fǎng seemingly
+1930 0881 征 zhēng go on an expedition, subjugate
+1931 0878 徒 tú follower, junior
+1932 XXXX 徊 huái|huí undecided
+1933 0887 徵 徴 zhēng|zhǐ solicit, indications
+1934 0888 懲 chéng chasten, penal
+1935 1854 循 xún comply with, sequential
+1936 0886 徹 chè thorough, penetrate
+1937 0884 役 yì service, duty
+1938 XXXX 衍 yǎn develop
+1939 0891 衡 héng weight, equilibrium
+1940 XXXX 銜 xián title
+1941 2606 禿 tū bald
+1942 XXXX 頹 tuí decrepit
+1943 0899 秒 miǎo seconds, second
+1944 XXXX 稍 shāo|shào a little
+1945 XXXX 穌 sū rise again
+1946 2380 蘇 Sū revive, resurrect
+1947 2355 萎 wēi|wěi wilt, numb
+1948 XXXX 黏 nián sticky
+1949 2935 黎 lí host, tenebrous
+1950 0932 漆 qī wall paint, lacquer
+1951 2461 膝 xī knees, knee
+1952 XXXX 稠 chóu dense
+1953 0892 稿 gǎo draft
+1954 2790 穎 yǐng clever, brush tip
+1955 0895 稅 税 shuì tax
+1956 0893 稼 jià crops, earnings
+1957 0918 菌 jūn|jùn fungus, germ
+1958 0896 稚 zhì immature
+1959 0908 穫 huò harvest
+1960 0902 私 sī private
+1961 0903 秩 zhì order, regularity
+1962 XXXX 殼 ké|qiào shell
+1963 0917 穀 gǔ cereal, cereals
+1964 2762 鍬 qiāo shovel, hoe
+1965 XXXX 揪 jiū hold tight
+1966 0907 梨 lí pear, pear tree
+1967 XXXX 犁 lí plow
+1968 0213 曆 暦 lì calendar
+1969 XXXX 糕 gāo cake
+1970 2650 糊 hú|hū|hù batter, paste
+1971 0921 粘 zhān|nián glue, sticky
+1972 0926 糧 liáng provisions
+1973 0927 菊 jú chrysanthemum
+1974 XXXX 糙 cāo rough
+1975 0922 粒 lì grain, grains
+1976 2543 燦 càn brilliant, dazzling
+1977 0920 粉 fěn powder, flour
+1978 XXXX 瞇 mī|mí squint
+1979 1040 幣 bì currency, cash
+1980 XXXX 斃 bì die a violent death
+1981 2358 蔽 bì shelter, cover over
+1982 XXXX 撇 piē|piě cast aside
+1983 1041 弊 bì fraud, abuse
+1984 XXXX 筍 sǔn bamboo shoot
+1985 0944 筒 tǒng tube, cylinder
+1986 0950 築 zhù construct, fabricate
+1987 XXXX 笨 bèn stupid
+1988 2636 箭 jiàn arrow, arrow shaft
+1989 0941 筋 jīn tendon, muscle
+1990 2967 伍 wǔ V
+1991 2114 仇 chóu|qiú animosity, foe
+1992 XXXX 倡 chàng|chāng start
+1993 0967 伯 bǎi|bó father's older brother, chief
+1994 0956 仲 zhòng mid-, go-between
+1995 XXXX 估 gū|gù estimate
+1996 0981 偵 zhēn detect, spy
+1997 2124 俱 倶 jù altogether, mate
+1998 0975 側 cè|zhāi lateral, side
+1999 2126 佑 yòu bless, adjutant
+2000 0952 佐 zuǒ assistant
+2001 2113 仔 zǎi|zǐ|zī meticulous, animal offspring
+2002 XXXX 俏 qiào comely
+2003 XXXX 倘 tǎng if
+2004 XXXX 倚 yǐ count on
+2005 0970 佳 jiā superb, excellent
+2006 0976 侍 shì serve, waiter
+2007 XXXX 伙 huǒ mate
+2008 0995 宿 xiǔ|sù|xiù stay overnight, inn
+2009 0962 伏 fú bend over, prostrated
+2010 XXXX 袱 fú wrapping cloth
+2011 XXXX 偷 tōu steal
+2012 0994 伐 fá fell
+2013 XXXX 佩 pèi wear at the waist
+2014 ch # 0405 佈 布 bù announce
+2015 2120 僑 qiáo live abroad, emigrant
+2016 0983 億 yì one hundred million, hundred million
+2017 1011 傾 qīng incline, lean
+2018 0989 侮 wǔ insult, scorn
+2019 0992 倍 bèi times, double
+2020 XXXX 仿 fǎng mimic
+2021 3018 傲 ào haughty, arrogance
+2022 0982 僧 sēng Buddhist monk, Buddhist priest
+2023 0958 悠 yōu without haste, remote
+2024 2110 俄 é Russia, abrupt
+2025 0984 儀 yí rite, ceremony
+2026 XXXX 侄 zhí nephew
+2027 0986 仙 xiān immortal, hermit
+2028 0968 俗 sú custom, vulgar
+2029 0985 償 cháng repay, reparation
+2030 2909 臥 wò for sleeping, supinate
+2031 1015 傍 bàng close to, bystander
+2032 2058 俺 ǎn we (exclusive), myself
+2033 XXXX 淹 yān inundate
+2034 2057 掩 yǎn conceal, shrouded
+2035 0987 催 cuī prod, sponsor
+2036 XXXX 摧 cuī wreck
+2037 0687 攜 携 xié take along, portable
+2038 1001 符 fú symbol, token
+2039 1007 貸 dài loan, lend
+2040 1013 荷 hé|hè Holland, baggage
+2041 XXXX 仗 zhàng battle
+2042 2504 杖 zhàng cane
+2043 XXXX 夾 jiā|jiá|gā press from both sides
+2044 2107 俠 侠 xiá chivalrous person, chivalry
+2045 2792 頰 頬 jiá cheek
+2046 1266 狹 狭 xiá narrow, cramped
+2047 1267 挾 挟 xié coerce, sandwiched
+2048 1265 峽 峡 xiá gorge
+2049 1026 傘 sǎn umbrella
+2050 2939 聚 jù assemble, crowd
+2051 2845 挫 cuò frustrate, sprain
+2052 1671 劍 剣 jiàn saber
+2053 XXXX 斂 liǎn restrain
+2054 XXXX 撿 jiǎn pick up
+2055 XXXX 簽 qiān sign
+2056 1674 儉 倹 jiǎn thrifty, frugal
+2057 XXXX 萊 lái lambsquarters
+2058 2398 葛 gé|Gě kudzu
+2059 0453 褐 hè brown
+2060 XXXX 竭 jié use up
+2061 XXXX 歇 xiē take a rest
+2062 0673 揭 掲 jiē reveal, put up a notice
+2063 2298 淫 yín promiscuous, lewd
+2064 2267 挺 tǐng erect, counter for tools
+2065 1031 瓦 wǎ|wā|wà tile
+2066 XXXX 瓷 cí porcelain
+2067 1032 瓶 píng bottle, flower pot
+2068 XXXX 鋁 lǚ aluminum
+2069 1033 宮 gōng palace, Shinto shrine
+2070 XXXX 瑩 yíng|yīng lustrous
+2071 0518 螢 蛍 yíng firefly, lightning bug
+2072 XXXX 撈 lāo scoop up
+2073 XXXX 煥 huàn glowing
+2074 1046 旋 xuán|xuàn whirl, rotation
+2075 2174 吻 wěn kiss, sides of the mouth
+2076 XXXX 匆 cōng hurriedly
+2077 2764 錫 xī tin
+2078 XXXX 惕 tì watchful
+2079 2219 屑 xiè bits, rubbish
+2080 1053 尿 niào|suī urine
+2081 1069 刷 shuā|shuà brush, printing
+2082 2069 犀 xī rhinoceros
+2083 1067 遲 遅 chí|zhì tardy, slow
+2084 1068 漏 lòu leak
+2085 2218 屁 pì fart
+2086 1057 履 lǚ footwear, footgear
+2087 XXXX 屎 shǐ excrement
+2088 2223 屏 bǐng|píng|bīng folding screen
+2089 1060 屈 qū knuckle under, yield
+2090 1061 掘 jué excavate, dig
+2091 1070 尺 chǐ|chě ruler, shaku
+2092 2583 眉 méi eyebrows, eyebrow
+2093 XXXX 媚 mèi flatter
+2094 1077 肩 jiān shoulder
+2095 2195 妒 妬 dù jealous of, jealous
+2096 1082 淚 涙 lèi tears
+2097 1085 啓 qǐ enlighten, disclose
+2098 1079 扇 shàn|shān fan
+2099 1094 奈 nài can't help but, Nara
+2100 1097 款 kuǎn funds, goodwill
+2101 2945 祟 suì evil spirit, cast a spell
+2102 1089 祝 zhù wish well, celebrate
+2103 1088 祥 xiáng propitious, auspicious
+2104 0904 祕 秘 mì|bì confidential, secret
+2105 1096 慰 wèi console, consolation
+2106 2406 蔚 wèi luxuriant, grow plentiful
+2107 2404 蒜 suàn garlic
+2108 XXXX 棕 zōng palm tree
+2109 1109 宙 zhòu universe, mid-air
+2110 1112 軸 zhóu|zhòu axle, axis
+2111 1108 袖 xiù sleeve
+2112 1111 笛 dí flute
+2113 2184 坤 kūn female, autochthonous
+2114 XXXX 呻 shēn groan
+2115 2885 暢 chàng smooth, carefree
+2116 2943 夥 huǒ partnership, plentiful
+2117 1927 巢 巣 cháo nest
+2118 XXXX 棵 kē flora
+2119 1124 裸 luǒ naked
+2120 XXXX 裹 guǒ envelop
+2121 1126 析 xī analyze, chop
+2122 XXXX 晰 xī distinct
+2123 2396 芹 qín celery, parsley
+2124 1130 折 zhé|zhē|shé discount, fold
+2125 1131 哲 zhé philosopher, philosophy
+2126 1132 逝 shì pass away, departed
+2127 1133 誓 shì vow
+2128 2888 欣 xīn elated, elation
+2129 XXXX 掀 xiān uncover
+2130 1128 祈 qí supplicate, pray
+2131 XXXX 慚 cán conscience-stricken
+2132 XXXX 嶄 zhǎn towering
+2133 XXXX 拆 chāi|cā take apart
+2134 XXXX 炸 zhà|zhá blow up
+2135 1141 詐 zhà swindle, lie
+2136 1889 妻 qī wife
+2137 2133 淒 凄 qī|qiàn miserable, nifty
+2138 2496 棲 qī|xī perch, roost
+2139 XXXX 煞 shā|shà goblin
+2140 2273 捷 jié nimble, spoils
+2141 XXXX 秉 bǐng wield
+2142 2145 剝 剥 bō|bāo peel off
+2143 2997 彙 huì collection, glossary
+2144 1597 兼 jiān double, concurrently
+2145 XXXX 賺 zhuàn|zuàn earn
+2146 1598 嫌 xián dislike
+2147 1600 謙 qiān unassuming, self-effacing
+2148 XXXX 歉 qiàn apology
+2149 1601 廉 lián inexpensive, bargain
+2150 1599 鐮 鎌 lián sickle
+2151 2630 簾 lián drapes, bamboo blinds
+2152 XXXX 睜 zhēng unshut
+2153 XXXX 掙 zhèng|zhēng struggle
+2154 XXXX 箏 zhēng Chinese zither
+2155 XXXX 塘 táng pool
+2156 1160 逮 dǎi|dài arrest, apprehend
+2157 2036 隸 隷 lì bondservant, slave
+2158 XXXX 慷 kāng generous
+2159 2652 糠 kāng chaff, rice bran
+2160 XXXX 耍 shuǎ mess around
+2161 1164 耐 nài -proof
+2162 XXXX 喘 chuǎn wheeze
+2163 XXXX 揣 chuāi|chuǎi|chuài conjecture
+2164 2649 糟 zāo messed up, lees
+2165 1174 遭 zāo meet with, encounter
+2166 1176 槽 cáo trough, vat
+2167 XXXX 抖 dǒu quiver
+2168 1182 庸 yōng mediocre, comfortable
+2169 2128 傭 yōng|yòng put to work, hire
+2170 XXXX 甩 shuǎi fling
+2171 1187 惜 xī rue, pity
+2172 1188 措 cuò arrange, set aside
+2173 0758 棄 qì forsake, abandon
+2174 2869 燕 yàn|Yān swallow
+2175 1192 遮 zhē screen, intercept
+2176 1204 畔 pàn littoral, paddy ridge
+2177 XXXX 拌 bàn blend
+2178 2902 叛 pàn betray, rebellion
+2179 1206 券 quàn|xuàn voucher, ticket
+2180 1210 藤 téng rattan, wisteria
+2181 0239 狀 状 zhuàng state of affairs, status quo
+2182 XXXX 牆 qiáng wall
+2183 2865 鼎 dǐng old cooking pot, tripod
+2184 1150 寢 寝 qǐn get some shuteye, lie down
+2185 1148 侵 qīn invade, encroach
+2186 1149 浸 jìn immerse, immersed
+2187 XXXX 贓 zāng stolen goods
+2188 0850 藏 蔵 cáng|Zàng|zàng hide, storehouse
+2189 0851 臟 臓 zàng guts, entrails
+2190 0732 獎 奨 jiǎng award, exhort
+2191 XXXX 漿 jiàng|jiāng thick liquid
+2192 XXXX 槳 jiǎng oar
+2193 XXXX 蔣 Jiǎng Jiang
+2194 2966 淵 yuān abyss, abyss [old]
+2195 1733 肅 粛 sù solemn
+2196 XXXX 嘯 xiào howl
+2197 XXXX 蕭 xiāo desolate
+2198 XXXX 鏽 xiù rust
+2199 1216 芝 zhī sesame, turf
+2200 XXXX 貶 biǎn devalue
+2201 XXXX 泛 fàn nonspecific
+2202 2862 歪 wāi askew, warped
+2203 1221 矯 jiǎo|jiáo rectify
+2204 XXXX 矮 ǎi short of stature
+2205 XXXX 唉 āi|ài sigh--ay-ay
+2206 XXXX 埃 āi fine dust
+2207 2248 挨 āi|ái suffer, shove
+2208 XXXX 簇 cù cluster
+2209 2385 茅 máo thatch, grassy reed
+2210 2494 橘 jú tangerine, mandarin orange
+2211 XXXX 舒 shū relax
+2212 1234 弘 hóng noble, vast
+2213 2881 夷 yí barbarian, ebisu
+2214 XXXX 姨 yí maternal aunt
+2215 XXXX 疆 jiāng dividing line
+2216 XXXX 僵 jiāng stiff
+2217 XXXX 薑 jiāng ginger
+2218 2243 粥 zhōu porridge, rice gruel
+2219 1237 沸 fèi bring to a boil, seethe
+2220 0738 拂 払 fú|bì caress, pay
+2221 2146 剃 tì shave
+2222 XXXX 涕 tì snot
+2223 2479 梯 tī ladder
+2224 1243 朽 xiǔ decayed, decay
+2225 2678 聘 pìn employ, summons
+2226 0643 犧 犠 xī sacrifice
+2227 XXXX 姊 zǐ elder sister
+2228 XXXX 躺 tǎng lie down
+2229 XXXX 躲 duǒ dodge
+2230 XXXX 躬 gōng stoop
+2231 XXXX 嗜 shì hanker
+2232 1255 拷 kǎo flog, torture
+2233 1260 暑 shǔ summer heat, sultry
+2234 XXXX 睹 dǔ behold
+2235 1264 賭 dǔ gamble
+2236 XXXX 奢 shē extravagant
+2237 2192 堵 dǔ stop up, railing
+2238 1257 煮 zhǔ boil
+2239 1261 諸 zhū various
+2240 2118 儲 chǔ put in storage, make a profit
+2241 2217 屠 tú slaughter, butchering
+2242 1259 署 shǔ add your John Hancock, signature
+2243 2365 薯 shǔ yam
+2244 1230 歸 帰 guī come back, homecoming
+2245 XXXX 篩 shāi sift
+2246 1272 棺 guān coffin
+2247 XXXX 爹 diē dad
+2248 2333 斧 fǔ axe, hatchet
+2249 XXXX 咬 yǎo bite
+2250 2337 狡 jiǎo sly, cunning
+2251 XXXX 趴 pā prostrate oneself
+2252 1287 踏 tà|tā trample, step
+2253 1286 踐 践 jiàn tread on, tread
+2254 2741 蹄 tí hoof
+2255 2260 捉 zhuō catch, nab
+2256 XXXX 踩 cǎi step on
+2257 XXXX 蹦 bèng hop
+2258 XXXX 跌 diē slump
+2259 1280 促 cù urge, stimulate
+2260 XXXX 踢 tī kick
+2261 XXXX 躁 zào impetuous
+2262 XXXX 噪 zào chirping
+2263 XXXX 澡 zǎo bath
+2264 2035 藻 zǎo algae, seaweed
+2265 0671 操 cāo|cào exercise, maneuver
+2266 0215 燥 zào parched, parch
+2267 1285 躍 yuè leap
+2268 XXXX 戳 chuō jab
+2269 2880 耀 yào show off, shimmering
+2270 2335 猾 huá cunning, sly
+2271 1290 髓 髄 suǐ marrow
+2272 XXXX 髒 zāng dirty
+2273 1292 渦 wō whirlpool
+2274 2757 鍋 guō pot
+2275 XXXX 蝸 wō snail
+2276 1291 禍 huò misfortune, calamity
+2277 XXXX 陌 mò footpath
+2278 2426 隙 xì rift, chink
+2279 XXXX 陡 dǒu steep
+2280 1297 障 zhàng barrier, hinder
+2281 1299 陪 péi accompany, auxiliary
+2282 XXXX 隧 suì tunnel
+2283 1307 墜 zhuì plunge, crash
+2284 XXXX 陋 lòu undesirable
+2285 XXXX 挖 wā dig
+2286 1325 窯 yáo kiln
+2287 2613 窺 kuī peep
+2288 2615 窟 kū den, cavern
+2289 2614 窄 zhǎi strait, tight
+2290 XXXX 榨 zhà extract
+2291 XXXX 窘 jiǒng poverty-stricken
+2292 1326 窮 qióng poor, hard up
+2293 XXXX 窩 wō hollow
+2294 2465 腔 qiāng body cavity
+2295 1364 累 lèi|lěi|léi tired, accumulate
+2296 2691 螺 luó spiral shell, screw
+2297 2673 紗 shā yarn, gossamer
+2298 XXXX 綽 chuò ample
+2299 1359 紹 shào acquaint, introduce
+2300 XXXX 絮 xù long-winded
+2301 XXXX 繞 rào go around
+2302 XXXX 紮 zā|zhā|zhá bind
+2303 1367 綿 mián continuous, cotton
+2304 1346 繪 絵 huì paint, picture
+2305 1350 絡 luò|lào web, entwine
+2306 XXXX 綢 chóu silk fabric
+2307 2657 絨 róng down, carpet yarn
+2308 1340 締 dì conclude, tighten
+2309 1375 紫 zǐ purple
+2310 1337 繁 fán numerous, luxuriant
+2311 1357 紡 fǎng spin, spinning
+2312 1880 繭 jiǎn cocoon
+2313 2663 纏 chán wind around, summarize
+2314 3020 緻 zhì delicate, fine
+2315 2655 繫 繋 jì|xì fasten, link up
+2316 1356 納 nà let in, settlement
+2317 1358 紛 fēn disorderly, distract
+2318 1336 縮 suō shrink
+2319 2660 綜 zōng sum up, synthesis
+2320 1361 紳 shēn gentry, sire
+2321 1372 緣 縁 yuán reason, affinity
+2322 1344 緒 xù inception, thong
+2323 1348 絞 jiǎo wring, strangle
+2324 1952 緩 huǎn unhurried, slacken
+2325 1949 暖 nuǎn warm, warmth
+2326 1951 援 yuán provide assistance, abet
+2327 1365 索 suǒ|suō large rope, cord
+2328 2858 勃 bó vibrant, erection
+2329 XXXX 脖 bó head-hinge
+2330 XXXX 繳 jiǎo|zhuó shell out
+2331 XXXX 邀 yāo request the presence of
+2332 2665 繡 繍 xiù embroidery
+2333 XXXX 蘿 luó edible root
+2334 XXXX 鑼 luó gong
+2335 XXXX 邏 luó make the rounds
+2336 XXXX 籮 luó bamboo basket
+2337 1747 蠻 蛮 mán barbaric, barbarian
+2338 2796 頸 頚 jǐng|gěng neck, neck and throat
+2339 0715 莖 茎 jīng plant stem, stalk
+2340 2990 勁 jìn|jìng powerful, formidable
+2341 0882 徑 径 jìng trail, diameter
+2342 0840 溪 渓 xī creek, mountain stream
+2343 1378 幼 yòu young, infancy
+2344 1380 幽 yōu secluded, faint
+2345 1788 濕 湿 shī wet, damp
+2346 1383 玄 xuán mysterious
+2347 1384 畜 chù|xù livestock
+2348 1385 蓄 xù save up, amass
+2349 2550 牽 qiān lead along, tug
+2350 1386 弦 xián bowstring
+2351 1390 磁 cí magnetism, magnet
+2352 1388 滋 zī nourish, nourishing
+2353 1389 慈 cí kindhearted, mercy
+2354 XXXX 譏 jī deride
+2355 XXXX 爍 shuò luminous
+2356 2422 遜 xùn modest
+2357 1397 卸 xiè unload, wholesale
+2358 1398 御 yù imperial, honorable
+2359 2597 禦 yù withstand, fend off
+2360 1422 卵 luǎn nest eggs, egg
+2361 XXXX 孵 fū hatch
+2362 0729 乳 rǔ breast, milk
+2363 0730 浮 fú float, floating
+2364 XXXX 俘 fú captive
+2365 2898 卿 qīng minister, magistrate
+2366 1424 貿 mào trade
+2367 XXXX 榴 liú pomegranate
+2368 1410 疑 yí doubt
+2369 2592 礙 碍 ài obstruct, obstacle
+2370 1412 凝 níng congeal
+2371 1411 擬 nǐ simulate, mimic
+2372 2568 玲 líng exquisite, tinkling
+2373 1406 鈴 líng small bell
+2374 2112 伶 líng actor, minstrel
+2375 2228 嶺 lǐng mountain range, mountaintop
+2376 2530 桶 tǒng bucket
+2377 XXXX 誦 sòng read aloud
+2378 2284 湧 yǒng gush, bubble up
+2379 1409 踴 踊 yǒng eagerly, jump
+2380 1207 卷 巻 juǎn|juàn|quán exam paper, scroll
+2381 1208 圈 圏 quān|juàn|juān circle, sphere
+2382 XXXX 捲 juǎn roll up
+2383 2108 倦 juàn worn out, fed up
+2384 1413 範 fàn model, pattern
+2385 1420 怨 yuàn resentment, grudge
+2386 1417 宛 wǎn|yuān winding, address
+2387 1418 腕 wàn wrist, arm
+2388 2197 婉 wǎn tactful, well finished
+2389 2591 碗 wǎn bowl, teacup
+2390 XXXX 詭 guǐ deceitful
+2391 2745 跪 guì kneel
+2392 2860 輿 yú popular, palanquin
+2393 1432 酬 chóu reward, repay
+2394 1429 酌 zhuó pour wine, bartending
+2395 1431 酷 kù brutal, cruel
+2396 2751 醇 chún mellow wine, strong saké
+2397 1434 醋 酢 cù vinegar
+2398 1435 醉 酔 zuì drunk
+2399 0925 粹 粋 cuì unmixed, chic
+2400 2863 翠 cuì emerald green, jade green
+2401 XXXX 碎 suì shattered
+2402 1437 酸 suān sour, acid
+2403 XXXX 梭 suō shuttle
+2404 2061 峻 jùn lofty, steep
+2405 XXXX 俊 jùn pretty
+2406 XXXX 釁 xìn quarrel
+2407 2746 醬 醤 jiàng thick sauce, soy sauce
+2408 1438 猶 yóu just like, waver
+2409 XXXX 奠 diàn found
+2410 XXXX 蹲 dūn squat
+2411 2423 逗 dòu tease, standstill
+2412 XXXX 豈 qǐ (rhetorical question)
+2413 2077 凱 kǎi triumphant, triumph
+2414 2618 豎 竪 shù perpendicular, longness
+2415 2852 嘉 jiā commend, applaud
+2416 XXXX 嘻 xī giggling
+2417 1450 盟 méng|míng alliance
+2418 2872 孟 mèng Mencius, start
+2419 1456 猛 měng fierce
+2420 1457 盛 chéng|shèng flourishing, boom
+2421 XXXX 盞 zhǎn small cup
+2422 XXXX 盒 hé small box
+2423 1451 盜 盗 dào master thief, steal
+2424 XXXX 盪 dàng|tàng swing
+2425 0834 寧 níng|nìng calm, rather
+2426 XXXX 盈 yíng replete
+2427 1449 盆 pén basin
+2428 XXXX 盃 bēi trophy
+2429 XXXX 蘊 yùn amass
+2430 1454 濫 làn indiscriminate, overflow
+2431 1455 鑑 jiàn probe, specimen
+2432 XXXX 尷 gān abashed
+2433 XXXX 尬 gà embarrassed
+2434 XXXX 拋 pāo toss
+2435 2679 耽 dān indulge in, addiction
+2436 2472 枕 zhěn pillow
+2437 0855 覽 覧 lǎn view, perusal
+2438 XXXX 攬 lǎn take on
+2439 XXXX 纜 lǎn cable
+2440 XXXX 狠 hěn ruthless
+2441 1460 恨 hèn hate, resentment
+2442 1463 爵 jué upper crust, baron
+2443 XXXX 嚼 jiáo|jué|jiào chew
+2444 1970 懇 kěn wholeheartedly, sociable
+2445 1971 墾 kěn reclaim, groundbreaking
+2446 2734 豹 bào leopard, panther
+2447 0244 貓 猫 māo|máo cat
+2448 2733 貌 mào mien, countenance
+2449 1469 朗 lǎng lucent, melodious
+2450 2339 狼 láng wolf
+2451 1475 飢 jī starving, hungry
+2452 XXXX 饒 ráo spare
+2453 1477 飾 shì ornaments, decorate
+2454 1474 飲 yǐn|yìn beverage, drink
+2455 2800 蝕 shí eat away, eclipse
+2456 1480 飽 bǎo sated
+2457 2998 饅 mán bread, bean jam
+2458 2802 餅 bǐng cookie, mochi
+2459 XXXX 餃 jiǎo dumpling
+2460 1476 餓 è hungry, starve
+2461 0844 潛 潜 qián submerge
+2462 0523 蠶 蚕 cán silkworm
+2463 XXXX 溉 gài irrigate
+2464 1483 慨 kǎi incensed, rue
+2465 XXXX 萍 píng duckweed
+2466 2604 秤 chèng scale, balancing scales
+2467 XXXX 淆 xiáo confuse
+2468 XXXX 艾 ài|yì Chinese mugwort
+2469 XXXX 哎 āi|ēi Good grief!
+2470 0705 拔 抜 bá pull out, slip out
+2471 XXXX 攀 pān climb
+2472 2033 屯 tún stockpile, barracks
+2473 2788 頓 dùn pause, immediate
+2474 2949 噸 dūn ton
+2475 1494 純 chún unadulterated, genuine
+2476 1110 屆 届 jiè fall due, deliver
+2477 1171 齒 歯 chǐ teeth, tooth
+2478 XXXX 齣 chū shows
+2479 1403 齡 齢 líng length of service, age
+2480 XXXX 洶 xiōng turbulent
+2481 XXXX 籬 lí fence
+2482 XXXX 辜 gū crime
+2483 1499 宰 zǎi butcher, superintend
+2484 XXXX 辨 biàn differentiate
+2485 XXXX 辮 biàn braid
+2486 XXXX 臂 bì|bei arm
+2487 XXXX 劈 pī|pǐ split
+2488 2728 譬 pì analogy, parable
+2489 2117 僻 pì out-of-the-way, biased
+2490 XXXX 譯 yì translate
+2491 1074 擇 択 zé|zhái select, choose
+2492 1072 澤 沢 zé swamp
+2493 XXXX 墊 diàn pad
+2494 3022 摯 zhì earnest, clasp
+2495 1509 糾 jiū entangle, twist
+2496 2136 凌 líng bully, pull through
+2497 1517 菱 líng water caltrop, diamond
+2498 1518 陵 líng mausoleum
+2499 2162 咳 hāi|ké cough
+2500 2144 剎 刹 chà|shā brake, moment
+2501 XXXX 嚷 rǎng|rāng cry out
+2502 1527 釀 醸 niàng brew
+2503 2214 塞 sāi|sài|sè stronghold, block up
+2504 XXXX 寨 zhài stockade
+2505 1554 憲 xiàn constitution
+2506 1538 晴 qíng sunny, clear up
+2507 XXXX 猜 cāi guess
+2508 2621 靖 jìng pacify, repose
+2509 1544 債 zhài debt, bond
+2510 2743 蹟 jī remains, vestiges
+2511 1559 牲 shēng domestic animal, animal sacrifice
+2512 1561 隆 lōng|lóng impressive, hump
+2513 XXXX 腥 xīng fishy smell
+2514 XXXX 猩 xīng orangutan
+2515 2750 醒 xǐng awaken, awakening
+2516 XXXX 瞎 xiā visionless
+2517 1552 轄 xiá administer, control
+2518 1549 契 qì|qiè contract, pledge
+2519 1564 拜 拝 bài|bái adore, worship
+2520 1548 潔 jié spotless, undefiled
+2521 2687 蜂 fēng bee
+2522 1562 峰 fēng peak, summit
+2523 2768 鋒 fēng cutting edge, sword's point
+2524 2417 逢 féng chance upon, tryst
+2525 2375 蓬 pēng|péng disheveled, wormwood
+2526 1563 縫 fèng|féng sew
+2527 1571 奏 zòu play an instrument, play music
+2528 2309 湊 còu gather together, port
+2529 2877 秦 Qín Qin, Manchu dynasty
+2530 XXXX 蠢 chǔn foolish
+2531 2265 捧 pěng carry in both hands, devote
+2532 1579 嘆 tàn sigh
+2533 XXXX 艱 jiān arduous
+2534 2321 灘 tān beach, rough seas
+2535 2570 畢 bì complete, lastly
+2536 2165 唾 tuò saliva
+2537 1589 吟 yín recite, versify
+2538 3023 貪 tān greedy, covet
+2539 1591 琴 qín stringed instrument, harp
+2540 1609 栗 lì chestnut
+2541 XXXX 潭 tán deep pool
+2542 1610 遷 qiān resituate, transition
+2543 1611 覆 fù overturn, capsize
+2544 XXXX 飄 piāo flutter
+2545 XXXX 闆 bǎn|pǎn boss
+2546 XXXX 闊 kuò broad
+2547 1623 閉 bì close, closed
+2548 1627 潤 rùn moisten, wet
+2549 1624 閣 gé cabinet, tower
+2550 XXXX 擱 gē|gé put aside
+2551 XXXX 闡 chǎn explicate
+2552 1618 閱 閲 yuè peruse, review
+2553 2775 悶 mēn|mèn stuffy, agony
+2554 2774 閃 shǎn flash
+2555 1619 閥 fá valve, clique
+2556 XXXX 閘 zhá floodgate
+2557 XXXX 闢 pì repudiate
+2558 2399 蒼 cāng ash-colored, pale blue
+2559 XXXX 搶 qiǎng|qiāng rob
+2560 XXXX 菲 fēi|fěi humble
+2561 1637 輩 bèi lifetime, comrade
+2562 1635 悲 bēi sad
+2563 XXXX 徘 pái irresolute
+2564 XXXX 殲 jiān annihilate
+2565 2082 籤 qiān bamboo slip, lottery
+2566 1790 纖 繊 xiān|qiàn fiber, slender
+2567 2164 喉 hóu gullet, throat
+2568 XXXX 猴 hóu monkey
+2569 1647 韓 Hán Korea
+2570 1644 違 wéi disobey, difference
+2571 1645 緯 wěi latitude, horizontal
+2572 2632 竿 gān pole
+2573 XXXX 罕 hǎn rarely
+2574 1652 軒 xuān veranda, flats
+2575 1649 肝 gān liver
+2576 1650 刊 kān publication, publish
+2577 1651 汗 hàn|hán sweat
+2578 XXXX 桿 gǎn shaft
+2579 XXXX 悍 hàn bold
+2580 1659 徐 xú slowly, gradually
+2581 1660 敘 叙 xù recount, confer
+2582 1663 塗 tū|tú smear, paint
+2583 1662 斜 xié slanting, diagonal
+2584 XXXX 喇 lǎ|lā|lá flared horn
+2585 XXXX 嗽 sòu hack
+2586 1665 賴 頼 lài rely on, trust
+2587 XXXX 懶 lǎn lazy
+2588 XXXX 嫩 nèn tender
+2589 2542 煉 liàn refine, firing
+2590 XXXX 鍊 liàn|jiàn chain
+2591 2467 腫 zhǒng swollen, tumor
+2592 XXXX 董 dǒng director
+2593 2772 鍾 zhōng draw together, cluster
+2594 2573 痰 tán phlegm
+2595 1685 症 zhèng|zhēng disease, symptoms
+2596 XXXX 疼 téng hurt
+2597 2037 癒 yǔ get well, healing
+2598 1689 疫 yì epidemic
+2599 2576 癌 ái cancer
+2600 1688 疲 pí fatigued, tired
+2601 1686 疾 jí rapid, rapidly
+2602 1683 痴 chī idiotic, stupid
+2603 XXXX 瘤 liú tumor
+2604 2578 痕 hén trace, scar
+2605 2572 癢 痒 yǎng itch
+2606 XXXX 癱 tān paralysis
+2607 XXXX 瘡 chuāng sore
+2608 1147 穩 穏 wěn stable, calm
+2609 1313 隱 隠 yǐn hidden, conceal
+2610 XXXX 癮 yǐn addiction
+2611 0856 巨 jù gigantic
+2612 XXXX 渠 qú canal
+2613 0857 拒 jù refuse, repel
+2614 2585 矩 jū|jǔ square, carpenter's square
+2615 1281 距 jù distance, long-distance
+2616 XXXX 框 kuàng rectangular frame
+2617 XXXX 筐 kuāng rectangular basket
+2618 XXXX 砸 zá smash
+2619 XXXX 匯 huì converge
+2620 1693 匠 jiàng artisan
+2621 XXXX 匪 fěi bandit
+2622 1692 匿 nì keep out of sight, hide
+2623 2854 兜 dōu pocket, helmet
+2624 2999 嘔 òu|ǒu|ōu vomit, retch
+2625 1698 毆 殴 ōu hit, assault
+2626 2986 軀 躯 qū human body, body [old]
+2627 2449 昂 áng hold one's head high, elevate
+2628 1700 抑 yì curb, repress
+2629 2391 葵 kuí large-flowered plants, hollyhock
+2630 1707 僚 liáo coworker, colleague
+2631 2419 遼 liáo far away, faraway
+2632 2582 瞭 liào comprehend, obvious
+2633 1709 療 liáo cure, heal
+2634 XXXX 瞪 dèng glare
+2635 XXXX 凳 dèng bench
+2636 1704 澄 chéng|dèng transparent, lucidity
+2637 2307 潑 溌 pō splash, spray
+2638 XXXX 撥 bō allocate
+2639 1713 杉 shān|shā fir tree, cedar
+2640 2529 彬 bīn|Bīn well-mannered, copious
+2641 XXXX 衫 shān shirt
+2642 1715 彰 zhāng manifest, patent
+2643 1719 膨 péng puffy, swell
+2644 XXXX 趁 chèn take advantage of
+2645 1724 診 zhěn diagnose, checkup
+2646 2291 滲 shèn seep
+2647 XXXX 膠 jiāo gum
+2648 2720 謬 miù wrong, fallible
+2649 XXXX 寥 liáo deserted
+2650 2556 斑 bān speck, speckled
+2651 1727 紋 wén design, family crest
+2652 XXXX 鏟 chǎn small shovel
+2653 2956 薩 Sà Samoa, bodhisattva
+2654 2071 脊 jǐ backbone, spinal column
+2655 1902 函 hán letter, bin
+2656 XXXX 涵 hán culvert
+2657 1742 映 yìng reflect
+2658 XXXX 殃 yāng calamity
+2659 1756 肥 féi plump, fertilizer
+2660 XXXX 爬 pá|pā crawl
+2661 XXXX 疤 bā scar
+2662 1755 艷 艶 yàn gorgeous, glossy
+2663 XXXX 甜 tián sugary
+2664 XXXX 鉗 qián pliers
+2665 1761 媒 méi matchmaker, mediator
+2666 2541 煤 méi coal, soot
+2667 1760 謀 móu scheme, conspire
+2668 1763 棋 qí chess, chess piece
+2669 1762 欺 qī dupe, deceit
+2670 1764 旗 qí flag, national flag
+2671 XXXX 嘶 sī hoarse
+2672 XXXX 撕 sī|xī rip
+2673 1770 堪 kān tolerate, withstand
+2674 1769 勘 kān survey, intuition
+2675 1773 遣 qiǎn dispatch
+2676 XXXX 譴 qiǎn censure
+2677 2883 囊 嚢 náng|nāng sack, cyst
+2678 2319 潰 kuì|huì burst, defile
+2679 XXXX 櫃 guì cupboard
+2680 1783 宜 yí fitting, best regards
+2681 2719 誼 yì friendship, familiarity
+2682 1778 租 zū rent, tariff
+2683 1777 粗 cū coarse
+2684 1780 阻 zǔ block, thwart
+2685 1784 疊 畳 dié heap, tatami mat
+2686 1734 壘 塁 lěi baseball base, bases
+2687 2756 鋤 chú hoe, plow
+2688 2895 叢 cóng thicket, conglomerate
+2689 0207 樸 朴 pǔ plain, crude
+2690 1793 撲 pū pounce on, slap
+2691 1794 僕 pú servant, me
+2692 1787 譜 pǔ musical score
+2693 XXXX 哄 hòng|hǒng|hōng fool
+2694 1799 洪 hóng deluge
+2695 XXXX 烘 hōng warm by a fire
+2696 1803 恭 gōng respectful, respect
+2697 XXXX 拱 gǒng arch
+2698 1801 暴 bào|pù violent, outburst
+2699 XXXX 瀑 pù waterfall
+2700 1802 爆 bào explode, bomb
+2701 1805 殿 diàn ceremonial hall, Mr.
+2702 2702 戴 dài have on, accept humbly
+2703 1798 翼 yì wings, wing
+2704 2653 糞 fèn dung, excrement
+2705 2253 撰 zhuàn compose, assortment
+2706 2958 啞 唖 yā|yǎ mute, babble
+2707 2904 壺 壷 hú kettle, crock
+2708 2682 蟹 xiè crab
+2709 XXXX 懈 xiè lax
+2710 1817 購 gòu purchase, subscription
+2711 1819 溝 gōu ditch, gutter
+2712 XXXX 鑰 yào|yuè key
+2713 XXXX 籲 yù plead
+2714 1826 冊 cè Vol., tome
+2715 XXXX 刪 shān delete
+2716 2507 柵 zhà|shān palisade
+2717 2561 珊 shān coral
+2718 1824 遍 biàn everywhere
+2719 1823 偏 piān partial
+2720 XXXX 淪 lún sink
+2721 1821 倫 lún human relationships, ethics
+2722 1832 抵 dǐ resist
+2723 XXXX 氓 máng|méng hoodlum
+2724 3027 哺 bǔ breastfeed, suckle
+2725 2975 鋪 pū|pù shop, shop [alternate]
+2726 2730 輔 fǔ supplement, reinforce
+2727 1836 捕 bǔ capture, catch
+2728 1883 敷 fū apply, spread
+2729 1837 浦 pǔ river mouth, bay
+2730 1838 蒲 pú cattail, bullrush
+2731 0227 薄 báo|bó|bò slight, dilute
+2732 0949 簿 bù register
+2733 XXXX 傅 fù mentor
+2734 1376 縛 fù bind fast, truss
+2735 1842 郭 guō outer walls, enclosure
+2736 2235 廓 kuò limitless, licensed quarters
+2737 XXXX 鄙 bǐ despicable
+2738 2680 耶 yé|Yē Jerusalem, exclamation
+2739 2334 爺 yé grandfather, grandpa
+2740 1844 郊 jiāo outskirts
+2741 1848 邦 bāng nation, home country
+2742 XXXX 綁 bǎng truss
+2743 1847 郵 yóu post, mail
+2744 XXXX 鄧 Dèng Deng
+2745 XXXX 擲 zhì hurl
+2746 1852 廊 láng hallway, corridor
+2747 1387 擁 yōng hug
+2748 XXXX 緞 duàn satin
+2749 XXXX 刁 diāo wily
+2750 XXXX 叼 diāo hold in the mouth
+2751 XXXX 殷 yīn|yān ardent
+2752 2995 壽 shòu longevity, longevity [old]
+2753 XXXX 濤 tāo large waves
+2754 1566 鑄 鋳 zhù cast, casting
+2755 2598 禱 祷 dǎo pray, beseech
+2756 XXXX 籌 chóu make arrangements
+2757 1864 伺 cì|sì attend to, pay respects
+2758 1866 飼 sì rear, domesticate
+2759 1869 舶 bó liner
+2760 1870 航 háng navigate
+2761 1876 艇 tǐng light boat, rowboat
+2762 1875 艦 jiàn warship
+2763 XXXX 艙 cāng ship's cabin
+2764 0795 沿 yán along, run alongside
+2765 0794 鉛 qiān lead, lead (metal)
+2766 2342 狐 hú fox
+2767 XXXX 瓣 bàn petal
+2768 2315 溢 yì brim over, brimming
+2769 1882 暇 xiá spare time
+2770 2779 霞 xiá red sky, haze
+2771 XXXX 氧 yǎng oxygen
+2772 XXXX 氛 fēn atmosphere
+2773 XXXX 氯 lǜ chlorine
+2774 XXXX 氫 qīng hydrogen
+2775 XXXX 鞏 gǒng strengthen
+2776 1895 霸 覇 bà tyrant, hegemony
+2777 XXXX 壩 bà dam
+2778 XXXX 勒 lēi|lè tighten
+2779 2787 鞠 jū bow respectfully, terminate
+2780 1894 靴 xuē boots, shoes
+2781 2783 鞭 biān whip
+2782 1905 芽 yá sprout, bud
+2783 XXXX 訝 yà surprised
+2784 XXXX 撐 chēng prop up
+2785 1907 雅 yǎ|yā polished, gracious
+2786 1906 邪 xié|yé wicked
+2787 0928 奧 奥 ào of great depth, core
+2788 XXXX 澳 ào deep inlet
+2789 XXXX 懊 ào remorseful
+2790 2430 悉 xī be informed, without exception
+2791 1322 竊 窃 qiè pilfer, stealth
+2792 1910 審 shěn painstaking, hearing
+2793 XXXX 嬸 shěn auntie
+2794 XXXX 毯 tǎn blanket
+2795 XXXX 毫 háo milli-
+2796 1914 耗 hào consume, decrease
+2797 1808 耕 gēng till
+2798 1567 籍 jí records, enroll
+2799 XXXX 藉 jí|jiè excuse
+2800 2264 托 tuō hold up, receptacle
+2801 2569 畏 wèi be afraid of, apprehensive
+2802 XXXX 喂 wèi Hello...
+2803 1923 脹 zhàng bloated, dilate
+2804 1922 帳 zhàng tent, notebook
+2805 XXXX 肆 sì IV
+2806 XXXX 鬍 hú beard
+2807 XXXX 鬆 sōng loose
+2808 2829 鵬 péng roc
+2809 1942 鳴 míng twitter, chirp
+2810 2313 鴻 hóng swan, large goose
+2811 XXXX 鴿 gē pigeon
+2812 1943 鶴 hè crane
+2813 2907 鶯 鴬 yīng oriole, nightingale
+2814 XXXX 鵲 què magpie
+2815 2828 鷗 鴎 ōu gull, seagull
+2816 XXXX 鴉 yā raven
+2817 XXXX 鵝 é goose
+2818 1944 烏 wū|wù crow
+2819 XXXX 嗚 wū zoom-zoom
+2820 XXXX 搗 dǎo pound with a pestle
+2821 2211 寓 yù residence, imply
+2822 1957 愚 yú pea-brained, foolish
+2823 1955 偶 ǒu by chance, accidentally
+2824 XXXX 厲 lì stern
+2825 0866 勵 励 lì encourage
+2826 1962 鋼 gāng|gàng steel
+2827 XXXX 崗 gāng|gǎng|gàng hillock
+2828 1963 綱 gāng guidelines, hawser
+2829 1959 逆 nì go against, inverted
+2830 2847 溯 遡 sù go upstream
+2831 1960 塑 sù plastic, model
+2832 XXXX 缸 gāng vat
+2833 XXXX 罐 guàn jar
+2834 3030 鬱 yù depressed, gloom
+2835 1458 鹽 塩 yán salt
+2836 XXXX 鹹 xián salty
+2837 XXXX 掏 tāo draw out
+2838 XXXX 淘 táo wash in a container
+2839 1966 陶 táo pottery
+2840 1968 謠 謡 yáo rumor, Noh chanting
+2841 XXXX 冤 yuān injustice
+2842 XXXX 饞 chán gluttonous
+2843 2244 挽 wǎn tow, lathe
+2844 1975 勉 miǎn strive, exertion
+2845 XXXX 橡 xiàng rubber tree
+2846 XXXX 豫 yù|Yù pleased
+2847 1989 騰 téng|tēng take flight, inflation
+2848 XXXX 碼 mǎ numeral
+2849 2807 馴 xùn tame
+2850 XXXX 瑪 mǎ Mary
+2851 1982 駐 zhù be stationed, parking
+2852 XXXX 驕 jiāo arrogant
+2853 2805 馳 chí gallop, rush
+2854 XXXX 螞 mǎ|mà|mā leech-hopper
+2855 2428 憑 píng proof, possessed
+2856 XXXX 駛 shǐ maneuver
+2857 1985 騷 騒 sāo disturb, boisterous
+2858 2803 駕 jià drive, stretcher
+2859 XXXX 騾 luó mule
+2860 2808 駁 bó refute, rebuttal
+2861 XXXX 闖 chuǎng rush
+2862 1983 驅 駆 qū drive away, drive
+2863 2806 騙 piàn cheat
+2864 XXXX 驟 zhòu trot
+2865 1858 遞 逓 dì hand over, parcel post
+2866 1991 虜 lǔ take captive, captive
+2867 1998 虐 nüè despotic, tyrannize
+2868 1992 膚 fū skin
+2869 XXXX 盧 lú Louvre
+2870 1080 爐 炉 lú stove, hearth
+2871 2364 蘆 芦 lú reeds, hollow reed
+2872 2810 驢 lǘ donkey
+2873 XXXX 虧 kuī loss
+2874 1245 污 汚 wū filthy, dirty
+2875 XXXX 愕 è stunned
+2876 1244 誇 kuā brag, boast
+2877 XXXX 垮 kuǎ collapse
+2878 2744 跨 kuà straddle
+2879 1615 獻 献 xiàn donate, offering
+2880 1044 融 róng melt, dissolve
+2881 1312 隔 gé separate, isolate
+2882 2328 濾 lǜ filter, strainer
+2883 2001 慶 qìng celebrate, jubilation
+2884 2000 薦 jiàn recommend
+2885 0999 傑 jié outstanding, greatness
+2886 0817 瞬 shùn instant, wink
+2887 2053 麟 lín Chinese unicorn, camelopard
+2888 2051 憐 lián pity, sympathize with
+2889 1311 鄰 隣 lín neighbor, neighboring
+2890 2444 曬 晒 shài bask, bleaching
+2891 2292 灑 洒 sǎ|xiǎn spill, rinse
+2892 2032 罷 bà|pí cease, quit
+2893 XXXX 擺 bǎi put in order
+2894 2013 唇 chún lips
+2895 2009 辱 rǔ disgrace, embarrass
+2896 2010 震 zhèn quake
+2897 2011 振 zhèn vibrate, shake
+2898 XXXX 魄 pò vigor
+2899 XXXX 槐 huái scholar tree
+2900 2023 魅 mèi enchant, fascination
+2901 XXXX 瑰 guī marvelous
+2902 2021 魂 hún soul
+2903 XXXX 愧 kuì ashamed
+2904 2924 魁 kuí leader, pioneer
+2905 2020 醜 chǒu ugly
+2906 XXXX 壟 lǒng raised path between fields
+2907 2982 寵 chǒng dote on, patronage
+2908 2089 龐 厖 páng huge, immense
+2909 XXXX 攏 lǒng draw near
+2910 2983 聾 lóng deaf, deafness
+2911 3028 籠 lóng|lǒng cage, cage [old]
+2912 1116 插 挿 chā insert
+2913 2067 毀 huǐ ruin, break
+2914 2064 舅 jiù mother's brother, father-in-law
+2915 XXXX 樁 zhuāng stake
+2916 2066 鑿 záo|zuò bore a hole, bore
+2917 2065 鼠 shǔ mouse
+2918 XXXX 竄 cuàn scurry
+2919 XXXX 臘 là dried meat
+2920 2688 蠟 蝋 là wax
+2921 1940 獵 猟 liè hunt, game hunting
+2922 2068 艘 sōu vessels, small craft
+2923 XXXX 嫂 sǎo elder brother's wife
+2924 2577 瘦 痩 shòu emaciated, lose weight
+2925 1120 搜 捜 sōu search
+2926 0910 稻 稲 dào unhulled rice, rice plant
+2927 XXXX 蹈 dǎo tread
+2928 XXXX 滔 tāo surging
+2929 1315 陷 陥 xiàn get stuck, collapse
+2930 2546 焰 焔 yàn flame, flames
+2931 XXXX 餡 xiàn filling
+2932 XXXX 輛 liàng vehicles
+2933 XXXX 瞞 mán dissemble
+2934 2855 爽 shuǎng frank, bracing
+2935 2073 綴 zhuì|chuò embellish, mend
+2936 XXXX 碰 pèng bump
+2937 XXXX 挪 nuó transfer
+2938 XXXX 誣 wū charge falsely
+2939 1939 譽 誉 yù reputation
+2940 XXXX 嶼 yǔ islet
+2941 XXXX 傻 shǎ thick-headed
+2942 XXXX 磚 zhuān brick
+2943 0612 惠 恵 huì favor
+2944 0909 穗 穂 suì ear of grain, ear of a plant
+2945 XXXX 曠 kuàng expansive
+2946 0741 礦 鉱 kuàng mine, mineral
+2947 0740 擴 拡 kuò enlarge, broaden
+2948 2677 聰 聡 cōng smart, attentive
+2949 2389 蔥 葱 cōng onion
+2950 0031 膽 胆 dǎn gall bladder
+2951 XXXX 瞻 zhān look upward
+2952 XXXX 摟 lǒu|lōu cuddle
+2953 2221 屢 屡 lǚ time and again, frequently
+2954 0835 濁 zhuó turbid, voiced
+2955 2539 燭 zhú candle, candlelight
+2956 1813 觸 触 chù touch, contact
+2957 1954 囑 嘱 zhǔ admonish, entrust
+2958 1628 欄 lán railing, column
+2959 XXXX 攔 lán impede
+2960 3019 蹤 踪 zōng tracks, trail
+2961 XXXX 聳 sǒng shrug
+2962 1730 劑 剤 jì pharmaceutical, dose
+2963 1732 齋 斎 zhāi abstain from food, purification
+2964 XXXX 擠 jǐ squeeze
+2965 XXXX 鈕 niǔ push button
+2966 3029 羞 xiū shy, humiliate
+2967 2661 紐 niǔ New York, string
+2968 XXXX 脾 pí spleen
+2969 XXXX 啤 pí beer
+2970 1512 碑 bēi stele, tombstone
+2971 2908 赫 hè illustrious, incandescent
+2972 2026 嚇 xià|hè terrify, upbraid
+2973 XXXX 奕 yì radiating vitality
+2974 1746 跡 jì indication, tracks
+2975 1497 辭 辞 cí phraseology, resign
+2976 0534 龜 亀 guī|jūn|Qiū tortoise
+2977 1377 繩 縄 shéng rope, straw rope
+2978 2685 蠅 蝿 yíng flies, housefly
+2979 XXXX 蝴 hú butterfly (front end)
+2980 0521 蝶 dié butterfly (back end), butterfly
+2981 XXXX 蜘 zhī spider (front end)
+2982 XXXX 蛛 zhū spider (back end)
+2983 XXXX 駱 luò camel (front end)
+2984 XXXX 駝 tuó camel (back end)
+2985 XXXX 蜻 qīng dragonfly (front end)
+2986 XXXX 蜓 tíng dragonfly (back end)
+2987 2142 鳳 fèng male phoenix, phoenix
+2988 XXXX 凰 huáng female phoenix
+2989 XXXX 橄 gǎn olive (A)
+2990 XXXX 欖 lǎn olive (B)
+2991 XXXX 玻 bō glass (front side)
+2992 2048 璃 lí glass (back side), crystal
+2993 XXXX 咖 gā|kā coffee (first drop)
+2994 XXXX 啡 fēi coffee (last drop)
+2995 2378 葡 pú grapes (A), grape
+2996 2379 萄 táo grapes (B), grape vine
+2997 XXXX 吩 fēn in-
+2998 XXXX 咐 fù -struct
+2999 XXXX 乒 pīng ping
+3000 XXXX 乓 pāng pong
+3001 XXXX 崔 cuī Cui
+3002 1173 曹 cáo Cao, cadet
+3003 2143 劉 Liú Liu, slaughter
+3004 XXXX 潘 Pān Pan
+3005 ch2299 梁 liáng|Liáng Liang
+3006 1888 沈 shěn|Shěn Shen, sink
+3007 2425 鄭 Zhèng Zheng, courtesy
+3008 XXXX 譚 tán Tan
+3009 XXXX 趙 Zhào Zhao
+3010 XXXX 姚 Yáo Yao-2
+3011 XXXX 魯 lǔ Lu
+3012 XXXX 姜 jiāng Jiang-2
+3013 XXXX 范 fàn|Fàn Fan
+3014 XXXX 薛 Xuē Xue
+3015 XXXX 涂 tū|tú Tu
+3016 XXXX 彭 Péng Peng
+3017 2424 郁 yù Yu-2, cultured
+3018 XXXX 馮 Féng|píng Feng
+3019 XXXX 魏 Wèi Wei
+3020 1330 岳 yuè Yue, Point
+3021 XXXX 彿 fú as though
+3022 2349 莉 lì jasmine, hawthorn
+3023 XXXX 湘 Xiāng Hunan Province
+3024 XXXX 甸 diān|diàn outlying areas
+3025 XXXX 滄 cāng dark blue
+3026 2612 穆 mù reverent, obeisant
+3027 XXXX 娜 nuó na
+3028 XXXX 瓊 qióng fine jade
+3029 2554 琳 lín gem, chime
+3030 XXXX 鈞 jūn 30 catties
+3031 XXXX 喲 yo|yō Oh!
+3032 0532 砲 pào|báo|pū cannon
+3033 2409 蒐 sōu|huì search for, collector
+3034 2361 芙 fú hibiscus (A), lotus flower
+3035 2362 蓉 róng cottonrose hibiscus (B), lotus blossom

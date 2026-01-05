@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+
+# As root
+
+import os
+import sys
+import time
+import uuid
+import socket
+import struct
+
+# On Jaynes:
+# sudo tcpdump -i any -XXnnvv arp and 'src (192.168.0.7 or 192.168.0.14) and dst (192.168.0.7 or 192.168.0.14)'
+
+# On Shannon:
+# sudo tcpdump -i wlan0 -XXnnvv arp and src (192.168.0.7 or 192.168.0.14) and dst (192.168.0.7 or 192.168.0.14)
+
+# socket.setdefaulttimeout(1)
+
+def get_mac():
+    mac_as_int = uuid.getnode()
+    mac_as_list = [(mac_as_int >> 8*n) & 0xff for n in range(6)][::-1]
+    return mac_as_list
+
+
+def arp_request(remote_ip_as_str, iface='wlan0'):
+
+    local_mac = get_mac()
+
+    local_ip_as_str = socket.gethostbyname(socket.gethostname())
+    local_ip = [int(x) for x in local_ip_as_str.split('.')]
+
+    #remote_ip_as_str = socket.gethostbyname('jaynes')
+    remote_ip = [int(x) for x in remote_ip_as_str.split('.')]
+
+    # From: /usr/include/net/ethernet.h
+    # define        ETHERTYPE_IP        0x0800      /* IP */
+    # define        ETHERTYPE_ARP       0x0806      /* Address resolution */
+
+    # From /usr/include/linux/if_ether.h
+    ETHERTYPE_IP  = 0x0800   # This is also ETH_P_IP
+    ETHERTYPE_ARP = 0x0806
+    ETH_P_802_3   = 0x0001   # Dummy type for 802.3 frames
+    ETH_ALEN      = 6
+
+    # /* ARP protocol opcodes. */
+    # #define        ARPOP_REQUEST      1       /* ARP request.  */
+    # #define        ARPOP_REPLY        2       /* ARP reply.  */
+    # #define        ARPOP_RREQUEST     3       /* RARP request.  */
+    # #define        ARPOP_RREPLY       4       /* RARP reply.  */
+    # #define        ARPOP_InREQUEST    8       /* InARP request.  */
+    # #define        ARPOP_InREPLY      9       /* InARP reply.  */
+    # #define        ARPOP_NAK          10      /* (ATM)ARP NAK.  */
+    ARPOP_REQUEST = 0x0001
+
+    ADDRESS = (iface, ETHERTYPE_ARP)
+
+    s = socket.socket(socket.AF_PACKET, socket.SOCK_RAW)
+    s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    s.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)
+    s.bind(ADDRESS)
+
+    dummy_mac = [255]*6
+    ARP_FRAME_AS_LIST = [
+        # ! means big endian
+        # B means unsigned byte
+        # H means unsigned half-short
+        struct.pack('!6B', *dummy_mac),
+        struct.pack('!6B', *local_mac),
+        struct.pack('!H', ETHERTYPE_ARP),
+        # struct arphdr {
+        struct.pack('!H', ETH_P_802_3),     # AR_HRD: Format of hardware address
+        struct.pack('!H', ETHERTYPE_IP),    # AR_PRO: Format of protocol address
+        struct.pack('!B', ETH_ALEN),        # AR_HLN: Length of hardware address
+        struct.pack('!B', 0x04),            # AR_PLN: Length of protocol address
+        struct.pack('!H', ARPOP_REQUEST),   # AR_OP: Arp opcode (command)
+        # }
+        struct.pack('!6B', *local_mac),     # SHA: Sender hardware address
+        struct.pack('!4B', *local_ip),      # SPA: Sender protocol address
+        struct.pack('!6B', *([0x00]*6)),    # THA: Target hardware address
+        struct.pack('!4B', *remote_ip),     # TPA: Target protocol address
+    ]
+
+    ARP_FRAME = b''.join(ARP_FRAME_AS_LIST)
+
+    s.send(ARP_FRAME)
+
+    s.close()
+    return
+
+
+responses = {}
+
+def reader(iface = 'wlan0', timeout=3):
+
+    print(f"reader: start.")
+
+    ETHERTYPE_ARP = 0x0806
+    ADDRESS = (iface, ETHERTYPE_ARP)
+
+    s = socket.socket(socket.AF_PACKET, socket.SOCK_RAW)
+    s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    s.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)
+    s.bind(ADDRESS)
+
+    to_ip = lambda b: '.'.join(map(str, b))
+
+    start_time = time.time()
+
+    s.settimeout(timeout)
+
+    while True:
+
+        try:
+            response = s.recv(0x40)
+        except socket.timeout:
+            break
+
+        dst_hw_addr = response[0:6].hex(':')
+        src_hw_addr = response[6:12].hex(':')
+        src_pr_addr = to_ip(response[28:32])
+        dst_pr_addr = to_ip(response[38:42])
+
+        if src_pr_addr in responses:
+            # got a duplicate response
+            continue
+
+        responses[src_pr_addr] = dict(
+            src_hw_addr=src_hw_addr,
+            dst_hw_addr=dst_hw_addr,
+            src_pr_addr=src_pr_addr,
+            dst_pr_addr=dst_pr_addr,
+        )
+
+        cmd = f"macs | grep '{src_hw_addr}' | cut -f2 -d' '"
+        machine_name = os.popen(cmd).read().strip()
+        print("reader: {0}\t{1}\t{2}".format(src_pr_addr, src_hw_addr, machine_name))
+
+        if time.time() - start_time > timeout:
+            break
+
+    print(f"reader: done.")
+    return
+
+
+def writer():
+    print(f"writer: start.")
+    threads = []
+    for final_octet in range(1, 256):
+        ip = f"192.168.0.{final_octet}"
+        # arp_request(ip)
+        thread = Thread(target=arp_request, args=(ip,))
+        threads.append(thread)
+
+    for thread in threads:
+        thread.start()
+
+    for thread in threads:
+        thread.join()
+
+    print(f"writer: done.")
+    return
+
+from threading import Thread
+t_reader = Thread(target=reader)
+t_writer = Thread(target=writer)
+
+t_writer.start()
+t_reader.start()
+
+t_reader.join()
+
+print(f"main: done")
+

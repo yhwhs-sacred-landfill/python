@@ -1,0 +1,26 @@
+#!/usr/bin/python3
+
+import sys
+import asyncio
+
+async def coro(n):
+    k = n
+    while k > 0:
+        print(f"coro({n}), counter is {k}")
+        await asyncio.sleep(0) # if this is nonzero, the program fails
+        k -= 1
+    return n
+
+coroutines = [coro(n) for n in range(20, -1, -1)]
+
+while True:
+
+    for coroutine in coroutines:
+        try:
+            coroutine.send(None)
+        except StopIteration as e:
+            print(f"result is {e}")
+            coroutines.remove(coroutine)
+
+    if not coroutines:
+        break

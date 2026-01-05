@@ -1,0 +1,7 @@
+#!/usr/bin/python3
+
+import re
+import requests
+content = requests.get("https://www.gutenberg.org/files/61/61.txt").content.decode('utf-8')
+content = re.sub('\r\n', '\n', content)
+content = re.sub('[bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ]', '', content, flags = re.I | re.S)

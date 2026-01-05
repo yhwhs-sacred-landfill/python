@@ -1,0 +1,40 @@
+#!/usr/bin/python3
+
+import os
+import sys
+import random
+import string
+
+def random_string(length = 10):
+    char_list = [random.choice(string.ascii_lowercase) for _ in range(length)]
+    return ''.join(char_list)
+
+def random_int():
+    return random.randint(0x0000, 0x1000)
+
+class descriptor:
+
+    def __init__(self, value):
+        self.value = value
+
+    def __get__(self, obj, objtype):
+        attr, value  = random_string(), random_int()
+        setattr(obj, attr, value)
+        return self.value
+
+    def __set__(self, obj, value):
+        obj.__dict__ = {}
+        self.value = value
+
+
+class Thing:
+
+    x = descriptor(42)
+    y = 69
+
+    def __init__(self):
+        pass
+
+thing = Thing()
+
+__import__('IPython').embed()

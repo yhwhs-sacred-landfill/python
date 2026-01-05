@@ -1,0 +1,40 @@
+#!/usr/bin/python3
+
+import time
+import asyncio
+
+def force_async(fn):
+    """ Turns a sync function to async function using threads """
+    import asyncio
+    from concurrent.futures import ThreadPoolExecutor
+    pool = ThreadPoolExecutor()
+
+    def wrapper(*args, **kwargs):
+        future = pool.submit(fn, *args, **kwargs)
+        return asyncio.wrap_future(future)  # make it awaitable
+
+    return wrapper
+
+@force_async
+def long_blocking_function():
+    time.sleep(10)
+    return True
+
+def long_blocking_function_too():
+    time.sleep(10)
+    return True
+
+async def run():  
+    futures1 = [long_blocking_function() for _ in range(10)]
+    futures2 = [force_async(long_blocking_function_too)() for _ in range(10)]
+    # done in 10 seconds
+    return await asyncio.gather(*futures1, *futures2)
+
+loop = asyncio.get_event_loop()
+
+before = time.time()
+results = loop.run_until_complete(run())
+after = time.time()
+print(f'Loop completed in {after - before} seconds.')
+
+loop.close()

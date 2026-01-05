@@ -1,0 +1,11 @@
+#!/usr/bin/ipython
+# Run as usual: ./ipython-scripting.ipy
+
+%autocall 1
+%ls *.desktop
+import os
+
+/print 1/2
+/print os.getcwd()
+,print using comma print with no parentheses
+;print using semicolon print with no parentheses

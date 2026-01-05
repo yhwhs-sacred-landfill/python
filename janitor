@@ -1,0 +1,24 @@
+#!/usr/bin/python3.6
+
+import os, sys, signal, time
+
+# This randomly locks up. Why?
+
+global i
+i = 0
+def maintain(a, b):
+    global i
+    print("{0}: Alarm handled. ({1}, {2})".format(i,a,b))
+    i += 1
+    time.sleep(0.1)
+    # os.kill(os.getpid(), signal.SIGALRM)
+    signal.alarm(1)
+
+signal.signal(signal.SIGALRM, maintain)
+
+signal.alarm(1)
+# os.kill(os.getpid(), signal.SIGALRM)
+
+while True:
+    signal.pause()
+    # time.sleep(100)

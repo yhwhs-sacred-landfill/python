@@ -1,0 +1,21 @@
+#!/usr/bin/python3
+
+async def fib(n):
+
+    if n in (0, 1):
+        return n
+
+    return await fib(n-1) + await fib(n-2)
+
+def run(coro):
+    """ Runs a native python coroutine. """
+    try:
+        coro.send(None)
+    except StopIteration as e:
+        return e.value
+
+coro = fib(9)
+result = run(coro)
+print(result)
+
+

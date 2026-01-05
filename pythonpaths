@@ -1,0 +1,33 @@
+#!/bin/bash
+
+code="import sys; print(sys.path)"
+
+cat > script.py << EOF
+#!/usr/bin/env python
+${code}
+EOF
+
+# We'll examine how sys.path is set when running
+
+# 1. From a script
+#
+# -E disables PYTHONPATH and PYTHONHOME
+# -S disables site.py modifications to sys.path
+# -s disables adding user site directory to sys.path.
+python -ES script.py
+python -Es script.py
+python -E script.py
+python -S script.py
+python -s script.py
+python script.py
+
+# 2. From stdin
+python -ESc "$code"
+python -Esc "$code"
+python -Ec "$code"
+python -Sc "$code"
+python -sc "$code"
+python -c "$code"
+
+# 3. Interactively
+# Same as 2.

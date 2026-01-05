@@ -1,0 +1,96 @@
+#!/usr/bin/python2 -B
+
+from __future__ import division, print_function
+import pygame
+from Classes import Experiment, Clickable, Button
+from Classes import Hero, Text, Background, Image, Slide
+
+w, h = (700, 700)
+
+exp = Experiment(w, h)
+exp.set_caption("Yo mama's experiment")
+exp.play_music("data/music.wav")
+screen = exp.screen
+
+
+###########################
+### Make the slide list ###
+###########################
+
+welcome = """
+Hey there babycakes!
+How are you?
+I am doing well.
+Anyways, welcome to the experiment!
+"""
+
+instructions = """
+Alright, here's what we're gonna do.
+You're gonna see some pictures,
+and we'll ask you some questions about them.
+Basically, that's 99% of psychology.
+Ready? Let's go!
+"""
+
+exp.add_slide(Slide(screen, msg = welcome))
+exp.add_slide(Slide(screen, msg = instructions))
+
+# Here's how to make a super custom slide #
+imageObject = Image(screen, "data/unicorn.jpg", 
+                    x = 0.50, y = 0.35, w = 0.5, h = 0.5)
+textObject  = Text(screen, "How does this make you feel?", 
+                    position = (0.50*w, 0.75*h))
+goodButton  = Button(screen, position = (0.2, 0.9), msg="Good!")
+badButton   = Button(screen, position = (0.8, 0.9), msg="Bad")
+
+# We can override the default methods for the Button instance
+oldOnClick = goodButton.onClick
+goodButton.onClick = \
+    lambda exp: (exp.log("User picked: good\n"), oldOnClick(exp))
+badButton.onClick  = \
+    lambda exp: (exp.log("User picked: bad\n"),  oldOnClick(exp))
+
+misc = [imageObject, textObject, goodButton, badButton]
+customSlide = Slide(screen, defaultButton = False, misc = misc)
+exp.add_slide(customSlide)
+### End of custom slide example ###
+
+finalSlide = Slide(screen, bg_path = "data/fin.png")
+finalSlide.button.setLabel("Bye!")
+exp.add_slide(finalSlide)
+##############################
+### Done making slide list ###
+##############################
+
+
+##############################
+###  Experiment main loop  ###
+##############################
+while not exp.done:
+
+    for event in pygame.event.get():
+
+        if event.type == pygame.KEYDOWN:
+            exp.pressedkeys.append(event.key)
+            exp.handle_key(event)
+
+        elif event.type == pygame.KEYUP:
+            try: exp.pressedkeys.remove(event.key)
+            except: pass
+
+        elif event.type == pygame.MOUSEBUTTONDOWN:
+            [obj.handle(event, exp) for obj in exp.slide.objects
+                if isinstance(obj, Clickable)]
+
+        elif event.type == pygame.QUIT:
+            exp.done = True
+            break
+
+    exp.slide.update(exp)
+    exp.slide.draw(screen)
+    pygame.display.flip()
+
+# GTFO
+exp.destruct()
+
+

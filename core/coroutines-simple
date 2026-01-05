@@ -1,0 +1,27 @@
+#!/usr/bin/python3
+
+import os, sys, re, glob, time
+
+# Most of the complexity lives in the expression "x = yield y"
+def server():
+    send, recv = 0, None
+    while True:
+        print("%s -> server -> %s" % (recv, send))
+        time.sleep(2)
+        recv = yield send
+        send += 1
+
+def client(server):
+    send = 100
+    next(server)
+    while True:
+        recv = server.send(send)
+        print("%s -> client -> %s" % (recv, send))
+        time.sleep(2)
+        send += 1
+
+s = server()
+c = client(s)
+
+
+

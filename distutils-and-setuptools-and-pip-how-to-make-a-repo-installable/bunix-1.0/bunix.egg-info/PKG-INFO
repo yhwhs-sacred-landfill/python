@@ -1,0 +1,27 @@
+Metadata-Version: 1.2
+Name: bunix
+Version: 1.0
+Summary: A unix shell monad
+Home-page: https://github.com/notarealdeveloper/unix
+Author: Jason Wilkes
+Author-email: notarealdeveloper@gmail.com
+License: UNKNOWN
+Description: # unix.py
+        
+        A unix shell monad.
+        
+        ## examples
+        
+        ```python
+        
+        import unix
+        
+        unix.cat('/etc/hosts').grep('[0-9]*')
+        
+        unix.curl('-s icanhazip.com')
+        
+        unix.cowsay('hello')
+        ```
+        
+Platform: UNKNOWN
+Requires-Python: >=3.6.0

@@ -1,0 +1,14 @@
+#!/usr/bin/env python
+
+import os
+import sys
+
+for file in ('a', 'b', 'c'):
+    os.mkfifo(file)
+    sys.stdout.write(f"{file}\n")
+    sys.stdout.flush()
+    fp = open(file, 'w')
+    fp.write(f'hello {file}')
+    fp.close()
+    os.remove(file)
+    print(f"removed {file}", file=sys.stderr)

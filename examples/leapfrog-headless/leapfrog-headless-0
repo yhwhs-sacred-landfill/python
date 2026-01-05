@@ -1,0 +1,30 @@
+#!/usr/bin/python3
+
+import os, sys, time, re
+
+counterpath = "/dev/shm/leapfrog-counter"
+
+nowname = os.path.basename(sys.argv[0])
+src = open(nowname, 'r').read()
+os.remove(nowname)
+
+time.sleep(1.0)
+
+for i in range(1, 15):
+    print("J%smp!!!" % ('u'*i))
+    time.sleep(0.05)
+    os.system('clear')
+
+if len(sys.argv) == 1: num = 1
+else: num = 1 + int(open(counterpath, "r").read())
+open(counterpath, "w").write(str(num))
+
+newname = "%s/leapfrog-headless-%s" % (os.getcwd(), num)
+open(newname, 'w').write(src)
+os.chmod(newname, 0o777)
+
+time.sleep(1.0)
+
+os.execv(newname, [newname, src])
+
+

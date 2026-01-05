@@ -1,0 +1,8 @@
+MANIFEST.in
+README.md
+setup.py
+bunix/__init__.py
+bunix.egg-info/PKG-INFO
+bunix.egg-info/SOURCES.txt
+bunix.egg-info/dependency_links.txt
+bunix.egg-info/top_level.txt

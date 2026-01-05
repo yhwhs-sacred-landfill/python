@@ -1,0 +1,14 @@
+#!/usr/bin/python3
+
+# Needed for all applications using dbus
+import dbus
+
+# Each login user should have a session bus, which is local to the 
+# session and used to communicate between desktop applications.
+# Connect to the session bus like this:
+session_bus = dbus.SessionBus()
+
+# The system bus is global and started on boot. Connect to it like this.
+system_bus = dbus.SystemBus()
+
+# I still don't have a minimal example of dbus usage.

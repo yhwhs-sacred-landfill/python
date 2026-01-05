@@ -1,0 +1,26 @@
+#!/usr/bin/python3
+
+import os, sys, time, re
+
+counterpath = "/dev/shm/leapfrog-counter"
+
+if len(sys.argv) == 1: 
+    num = 1
+else: 
+    num = 1 + int(open(counterpath, "r").read())
+
+open(counterpath, "w").write(str(num))
+
+print(num)
+
+nowprog = os.path.basename(sys.argv[0])
+newprog = "leapfrog-%s" % (num)
+os.system("cp %s %s" % (nowprog, newprog))
+time.sleep(1)
+os.remove(nowprog)
+time.sleep(1)
+
+os.chmod(newprog, 0o777)
+os.execv(os.getcwd() + '/' + newprog, [newprog, nowprog])
+
+

@@ -1,0 +1,35 @@
+#!/usr/bin/python3
+
+# You can obtain the offset at which a given string occurs on a drive
+# using some *very* convenient options to the strings command:
+
+# $ sudo strings -f -t x -n 10 /dev/sda12 | grep -Ei '\.(mp4|flv|png|jpg)'
+
+# One of the results that this returns is
+# /dev/sda12: 13d8108 /Linux/Linux Icons/psychopy.png
+
+# We can use hexdump to make sure we're interpreting this correctly:
+# sudo hexdump -Cv -s 0x13d8108 /dev/sda12 | head -n 5
+# Yep! We see exactly what we thought we would.
+
+# Now it's time to get serious. Open python as root.
+fp = open("/dev/sda12", "rb+")
+fp.seek(0x13d8108)
+fp.read(31)     # returns b'/Linux/Linux Icons/psychopy.png'
+fp.seek(0x13d8108)
+fp.write(b'HAHA GOTCHA BITCH!')
+fp.seek(0x13d8108)
+fp.read(31)     # returns b'HAHA GOTCHA BITCH!/psychopy.png'
+
+# At this point, hexdumping the location again still shows no change:
+# However! All we have to do is close the file object to sync the data.
+fp.close()
+
+# NOW we see the change!
+# sudo hexdump -Cv -s 0x13d8108 /dev/sda12 | head -n 2
+# 
+# 013d8108  4841484120474f54 4348412042495443  |HAHA GOTCHA BITC|
+# 013d8118  48212f7073796368 6f70792e706e6700  |H!/psychopy.png.|
+#
+# Holy fuck am I gonna have fun with this!
+

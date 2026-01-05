@@ -1,0 +1,43 @@
+#!/usr/bin/env python2
+
+import crypt
+
+def getSalt(cryptPass):
+    # Note: cryptPass is the second entry of /etc/shadow lines
+    # The format of cryptPass is $id$salt$encryptedpassword
+    # Here we set the variable salt = $id$salt$
+    # We CAN simply pull the first 12 characters, as follows:
+    # salt = cryptPass[0:12]
+    # However, this may be a less general method, than what follows
+    salt = ''
+    saltlist = cryptPass.split("$")[0:3]
+    for item in saltlist:
+        salt = salt + item + '$'
+    return salt
+
+def dictAttack(cryptPass):
+    # This function tests each word in the file dictionary.txt
+    # We encrypt each word in dictionary.txt with the salt,
+    # and compare the output to cryptPass from /etc/shadow
+    salt = getSalt(cryptPass)
+    dictFile = open('dictionary.txt','r')
+    for word in dictFile.readlines():
+        word = word.strip('\n')
+        cryptWord = crypt.crypt(word,salt)
+        if (cryptWord == cryptPass):
+            print "[+] Found Password: " + word + "\n"
+            return
+    print "[-] Password not in dictionary"
+    return
+
+def main():
+    passFile = open('shadow.txt')
+    for line in passFile.readlines():
+        if ":" in line:
+            user = line.split(':')[0]
+            cryptPass = line.split(':')[1]
+            print "[*] Cracking Password for: " + user
+            dictAttack(cryptPass)
+
+if __name__ == "__main__":
+    main()

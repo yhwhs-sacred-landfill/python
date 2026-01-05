@@ -1,0 +1,45 @@
+#!/usr/bin/env python2
+
+import mechanize
+import re
+
+password = '<insert-password-here>'
+
+# Set-up the browser object
+useragent = [('User-agent', 'Firefox')]
+br = mechanize.Browser()        # New browser instance
+br.set_handle_robots(False)     # Ignore robots.txt
+br.set_handle_refresh(False)    # It can sometimes hang without this
+br.addheaders = useragent       # Lie about ourselves
+
+
+# br.open("https://www.facebook.com/")
+baseurl = "http://192.168.0.2:8080"
+page = br.open(baseurl)
+
+# Another way: page = br.follow_link(text_regex="owncloud", nr=0)
+for link in br.links():
+    if 'owncloud' in link.url:
+        page = br.follow_link(link)
+        break
+
+# Getting the right form and writing data into it
+# for f in br.forms(): print f
+br.select_form("login")
+br.form['user'] = 'letshaveanadventure'
+br.form['password'] = password
+br.submit() 
+
+# Jump into the fun directory
+page = br.follow_link(text_regex="fun", nr=0)
+
+# Get the Claire video
+# Old way: 
+# re.findall('.*download.*', page.get_data())
+# re.findall('.*href.*leah.*', page.get_data())
+videolink = br.find_link(text_regex="leah")
+videolink = baseurl + videolink.url
+filename='/home/jason/Desktop/'+videolink.split('/')[-1]
+print("Downloading %s" % videolink)
+br.retrieve(videolink, filename=filename)
+

@@ -1,0 +1,53 @@
+#!/usr/bin/python3
+
+import os, sys, re, glob, time
+
+# Note: We don't need to call server.send(None) or next(server) to get
+# the generator to its first yield statement, because the "coroutine"
+# decorator I defined below does this for us :)
+
+error   = '\033[01;33m'
+green   = '\033[01;32m'
+blue    = '\033[01;34m'
+white   = '\033[00m'
+
+def graceful(f):
+    def wrapped(*args, **kwargs):
+        try: return f(*args, **kwargs)
+        except KeyboardInterrupt: sys.exit("\b\b%sClean exit" % error)
+    return wrapped
+
+def coroutine(f):
+    def started(*args, **kwargs):
+        cr = f(*args, **kwargs)
+        cr.send(None)   # Same as next(cr). Gets us to the 1st yield.
+        return cr
+    return started
+
+@graceful
+@coroutine
+def server():
+    print("Server has begun execution")
+    send = 0
+    while True:
+        recv = yield send
+        time.sleep(0.1)
+        send = recv + 2
+        print(blue + "%s -> server -> %s" % (recv, send) + white)
+        
+@graceful
+def client(server):
+    print("Client has begun execution")
+    send = 100
+    while send < 150:
+        recv = server.send(send)
+        time.sleep(0.1)
+        send = recv + 1
+        print(green + "%s -> client -> %s" % (recv, send) + white)
+
+s = server()        # This is a generator
+c = client(s)       # This is a regular function
+# client(server())  # This does the same thing as the two lines above
+
+
+

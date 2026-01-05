@@ -1,0 +1,22 @@
+#!/usr/bin/python3
+
+# Open python as root
+
+# This algorithm is dumb in multiple ways, but it's 100% clear
+# how to make it better. I'm just doing this as a proof-of-concept.
+
+disk = open("/dev/sdb", "rb+")
+contents = disk.read()
+beg = contents.find(b'\xff\xd8')
+end = contents.find(b'\xff\xd9')
+
+ofp = open("recovered.jpg", "wb+")
+ofp.write(contents[beg:end+len(b'\xff\xd9')])
+
+ofp.close()
+disk.close()
+
+import os
+os.chmod("recovered.jpg", 0o666)
+
+# A sha256sum shows that the original is identical to the recovered file.

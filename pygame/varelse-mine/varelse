@@ -1,0 +1,301 @@
+#!/usr/bin/env python2
+
+from __future__ import division
+import pygame
+import time
+import glob
+import random
+import os
+from random import randint
+
+
+def isBad(sprite):
+    return isinstance(sprite, Alien) or isinstance(sprite, EnemyBullet)
+
+def isTouching(sprite1, sprite2):
+    rect1 = sprite1.getRectangle()
+    rect2 = sprite2.getRectangle()
+    return not (
+        rect1.right  < rect2.left  or 
+        rect1.left   > rect2.right or 
+        rect1.bottom < rect2.top   or 
+        rect1.top    > rect2.bottom )
+
+def isTouchingAnyBads(sprite):
+    return any([isTouching(sprite, s) for s in Sprite.List 
+        if (isBad(s)) and (s != sprite)])
+
+
+os.system("cowsay Incoming Message From the Hegemon Command Station: "
+        + "You, Brother, Have been Chosen to Defend the People of "
+        + "the World from the Evil Space Fags. Good Luck!")
+
+name = raw_input("Enter Your Name: ")
+if name == "": name = "Wiggin"
+
+clandestine = False
+screenW = 1366
+screenH = 750
+columns = 20
+
+global toggle, score, bullets
+toggle  = 0
+score   = 0
+bullets = 0
+
+done = False
+pos = (0, 0)
+WHITE=(255, 255, 255)
+
+pygame.init()
+pygame.display.set_caption('Varlese')
+
+pygame.font.init()
+
+font = pygame.font.Font(pygame.font.get_default_font(), 20)
+screen = pygame.display.set_mode((screenW, screenH)) # screen appears
+pygame.mixer.init()
+
+# sounds
+laser   =   pygame.mixer.Sound("data/sounds/laser.wav")
+ex      =   pygame.mixer.Sound("data/sounds/ex.wav")
+music   =   pygame.mixer.Sound("data/sounds/music.wav")
+
+# images
+enemy_images = glob.glob("data/enemies/enemy*.png")
+
+bg_img = pygame.image.load("data/star.jpg").convert()
+bg    = pygame.transform.scale(bg_img, (screenW, screenH))
+start   = time.time()
+
+class Rectangle:
+    def __init__(self, x, y, w, h):
+        self.left = x
+        self.top = y
+        self.bottom = y + h
+        self.right = x + w
+
+
+class Sprite:
+
+    List = []
+    width  = int(screenW/columns)
+    height = int(screenW/columns)
+
+    def __init__(self, image_path = enemy_images[0]):
+        self.direction = 1
+        self.slowness = 1
+        self.x = 0
+        self.y = 0
+        self.w = Sprite.width
+        self.h = Sprite.height
+        self.setImage(image_path, self.w, self.h)
+        Sprite.List.append(self)
+
+    def getRectangle(self):
+        return Rectangle(self.x, self.y, self.w, self.h)
+
+    def setImage(self, image_path, w, h):
+        self.image = pygame.image.load(image_path)
+        self.image = pygame.transform.scale(self.image, (w, h))
+
+class Player(Sprite):
+    def __init__(self):
+        Sprite.__init__(self)
+        self.setImage("data/blayson.png", int((4/5)*self.w), self.h)
+        self.x = screenW / 2
+        self.y = screenH - self.h - 30
+        self.w = 30 # Width of the hitbox.  Doesn't affect image size.
+        self.h = 30 # Height of the hitbox. Doesn't affect image size.
+        self.speedx = 0
+
+    def _safe_set_x(self, newx):
+        if (newx >= 0) and (newx <= screenW-self.w): return newx
+        else: return self.x
+
+    def update(self):
+        self.x = self._safe_set_x(self.x + self.speedx)
+        for sprite in Sprite.List:
+            if sprite != self and isBad(sprite):
+                if isTouching(self, sprite) and (clandestine == False):
+                    global done
+                    done = True
+
+
+class Alien(Sprite):
+
+    speed = 0.1
+
+    def __init__(self):
+        Sprite.__init__(self, random.choice(enemy_images))
+        self.x = randint(0, screenW - 50)
+        self.y = randint(50, 250)
+        self.slowness = randint(1, 3)
+
+    def update(self):
+        if randint(1, 5000) == 1:
+            enemybullet = EnemyBullet()
+            enemybullet.x = self.x + 15
+            enemybullet.y = self.y + 30
+        if toggle % self.slowness == 0:
+            if   (self.x < 0):                self.direction = 1
+            elif (self.x > screenW - self.w): self.direction = -1
+            if   (self.y < screenH + 150):    self.x += self.direction
+            self.y += Alien.speed
+        if self.y > screenH + self.w: 
+            Sprite.List.remove(self)
+
+
+class Bullet(Sprite):
+
+    def __init__(self, x = None, y = None):
+        Sprite.__init__(self,"data/bullet.png")
+        size = (12,18)
+        self.image = pygame.transform.scale(self.image, size)
+        self.x = x
+        self.y = y
+        global bullets; bullets += 1
+        laser.play()
+
+    def update(self):
+        global score
+
+        for sprite in Sprite.List:
+            if isBad(sprite) & isTouching(self, sprite):
+                Sprite.List.remove(sprite)
+                ex.play()
+                if isinstance(sprite, Alien): score += 100
+    
+        if (self.y < 0) or isTouchingAnyBads(self):
+            Sprite.List.remove(self)
+            global bullets; bullets -= 1
+
+        self.y -= 1
+
+
+class EnemyBullet(Sprite):
+
+    speed = 0.2
+
+    def __init__(self):
+        Sprite.__init__(self,"data/enemy-bullet.png")
+        size = (12,18) # (width, height)
+        self.image = pygame.transform.scale(self.image, size)
+
+    def update(self):
+        if self.y > screenH: 
+            Sprite.List.remove(self)
+        self.y += EnemyBullet.speed
+
+
+def draw_frame(alist, score, name, start):
+    pygame.draw.rect(screen, (0, 0, 0), screen.get_rect())
+    screen.blit(bg, (0, 0))
+
+    now = time.time()-start
+    timem = font.render("TIME: %s" % now, True, WHITE)
+    screen.blit(timem, (10, screenH - 60))
+
+    scorem = font.render("SCORE: %s" % score, True, WHITE)
+    screen.blit(scorem, (10, screenH - 100))
+
+    namem = font.render(name, True, WHITE)
+    screen.blit(namem, dest=(10, screenH - 140))
+
+    for sprite in alist:
+        screen.blit(sprite.image, (sprite.x, sprite.y))
+    pygame.display.flip()
+
+
+def update_sprites():
+    global toggle
+    toggle += 1
+    if randint(1, 300) == 1:
+        alien = Alien()
+    for sprite in Sprite.List:
+        sprite.update()
+
+
+for x in range(5): Alien()
+
+
+print("BEGIN")
+player = Player()
+channel = music.play()
+lastupdate = time.time()
+
+level = 0
+random_range = 1000
+
+while not done:
+
+    if (score > 1500) and (level == 0):
+        music.stop()
+        music = pygame.mixer.Sound("data/sounds/chrono-1.wav")
+        music.play()
+        enemy_images = ["data/enemies/police.png"]
+        Alien.speed       *= 3
+        EnemyBullet.speed *= 3
+        level += 1
+    if (score > 3000) and (level == 1):
+        enemy_images += glob.glob("data/enemies/hatsticker.png")
+        level += 1
+    if (score > 4500) and (level == 2):
+        enemy_images = enemy_images[1:] \
+                     + glob.glob("data/enemies/jezebel*.png")
+        level += 1
+    if (score > 6000) and (level == 3):
+        enemy_images = enemy_images[1:] \
+                     + glob.glob("data/enemies/vegan*.png")
+        level += 1
+    if (score > 7500) and (level == 4):
+        music.stop()
+        music = pygame.mixer.Sound("data/sounds/chrono-2.wav")
+        music.play()
+        bg_img = pygame.image.load("data/final-stage.png").convert()
+        bg    = pygame.transform.scale(bg_img, (screenW, screenH))
+        enemy_images = glob.glob("data/enemies/andy*.png") \
+                     + glob.glob("data/enemies/tess*.png")
+        Alien.speed       += 2
+        EnemyBullet.speed += 2
+        random_range = 900
+        level += 1
+    if (score > 9000) and (level == 5):
+        random_range = 700
+        Sprite.width  = int(Sprite.width*1.5)
+        Sprite.height = int(Sprite.height*1.5)
+        level += 1
+    if (score > 10000) and (level == 6):
+        random_range = 500
+        Sprite.width  = int(Sprite.width*1.5)
+        Sprite.height = int(Sprite.height*1.5)
+        level += 1
+
+    for event in pygame.event.get():
+        if randint(1, random_range) == 1:
+            Alien()
+
+        elif event.type == pygame.KEYDOWN:
+            if event.key == pygame.K_SPACE:
+                if bullets <= 5:
+                    bullet = Bullet(x=player.x+11, y=player.y)
+            if event.key == pygame.K_LEFT:  player.speedx = -1
+            if event.key == pygame.K_RIGHT: player.speedx =  1
+
+        elif event.type == pygame.KEYUP:
+            # prevents freezing when we release a key that had
+            # previously been overridden by a more recently pressed key
+            if ((event.key == pygame.K_LEFT)  and (player.speedx < 0)) \
+            or ((event.key == pygame.K_RIGHT) and (player.speedx > 0)):
+                player.speedx = 0
+
+        elif event.type == pygame.QUIT:
+            done = True; break
+
+    draw_frame(Sprite.List, score, name, start)
+    update_sprites()
+
+print("SOLDIER: %s" % name)
+print("SCORE: %s"   % score)
+print("TIME: %s"    % (time.time()-start))
+pygame.quit()

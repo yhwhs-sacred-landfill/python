@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+
+#   Weather update client
+#   Connects SUB socket to tcp://localhost:5556
+#   Collects weather updates and finds avg temp in zipcode
+
+import sys
+import zmq
+
+#  Socket to talk to server
+context = zmq.Context()
+socket = context.socket(zmq.SUB)
+
+print("Collecting updates from weather server...")
+
+socket.connect("tcp://localhost:5556")
+
+# Subscribe to zipcode, default is NYC, 10001
+
+zip_filter = sys.argv[1] if len(sys.argv) > 1 else "10001"
+
+if isinstance(zip_filter, bytes):
+    zip_filter = zip_filter.decode()
+
+socket.setsockopt_string(zmq.SUBSCRIBE, zip_filter)
+
+# Process 5 updates
+total_temp = 0
+num_updates = 5
+for update_number in range(num_updates):
+    string = socket.recv_string()
+    zipcode, temperature, relhumidity = string.split()
+    total_temp += int(temperature)
+
+avg_temp = total_temp / (num_updates + 1)
+
+print(f"Average temperature for zipcode {zip_filter} was {avg_temp}F")
+

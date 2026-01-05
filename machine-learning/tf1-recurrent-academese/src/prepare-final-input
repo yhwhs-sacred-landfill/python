@@ -1,0 +1,28 @@
+#!/usr/bin/python3
+
+import os, sys, re, glob
+
+contents = open('data/evpsych-input.txt', 'r').read()
+contents = re.sub('\n', ' ', contents)
+contents = re.sub('\s+', ' ', contents)
+
+length = len(contents)
+i = 0
+chunks = []
+
+while i < length:
+    try:
+        chunk_1 = contents[i : i + 200]
+        i += 200
+        match = next(re.finditer('[a-z][.] [A-Z]', contents[i:]))
+        k = match.span()[0]
+        chunk_2 = contents[i:i+k+2]
+        i += k+3
+        chunks.append("%s%s\n" % (chunk_1, chunk_2))
+    except:
+        break
+
+fp = open('evpsych.txt', 'w')
+for chunk in chunks:
+    fp.write(chunk)
+fp.close()

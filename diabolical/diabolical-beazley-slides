@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+
+# version 1
+
+class Builtins:
+    def __repr__(self):
+        import os
+        out = os.popen("clear && fortune | cowsay").read()
+        print(out)
+        return ''
+
+builtins = Builtins()
+
+# version 2
+
+def fortune_cowsay(self):
+    import os
+    out = os.popen("clear && fortune | cowsay").read()
+    print(out)
+    return ''
+
+builtins = type('Builtins', (), {'__repr__': fortune_cowsay})()

@@ -1,0 +1,45 @@
+#!/usr/bin/python3
+
+# Open python as root
+
+JPG_BEG     = b'\xff\xd8'
+JPG_END     = b'\xff\xd9'
+FLV_BEG     = b'\x46\x4c\x56\x01\x05\x00\x00\x00\x09'
+FLV_END     = b'\x00\x00\x00\x00\x00\x00\x00\x00'*5 # Kludge, but works
+BUFSIZE     = 1024
+
+def extract_file(FILE_BEG, FILE_END, outfile = "recovered"):
+    disk = open("/dev/sdb", "rb+")
+
+    # Find the beginning of the file
+    buf = disk.read(BUFSIZE)
+    while len(buf) > 0:
+        loc = buf.find(FILE_BEG)
+        if loc < 0: buf = disk.read(BUFSIZE)
+        else: beg = disk.tell() - BUFSIZE + loc; break
+
+    disk.seek(beg)
+
+    # Find the end of the file
+    buf = disk.read(BUFSIZE)
+    while len(buf) > 0:
+        loc = buf.find(FILE_END)
+        if loc < 0: buf = disk.read(BUFSIZE)
+        else: end = disk.tell() - BUFSIZE + loc + len(FILE_END); break
+
+
+    # Write the recovered file to disk
+    ofp = open(outfile, "wb+")
+    fsize = end - beg
+    disk.seek(beg)
+    ofp.write(disk.read(fsize))
+    ofp.close()
+    disk.close()
+
+    import os
+    os.chmod(outfile, 0o666)
+
+
+extract_file(JPG_BEG, JPG_END, outfile = "recovered.jpg")
+extract_file(FLV_BEG, FLV_END, outfile = "recovered.flv")
+

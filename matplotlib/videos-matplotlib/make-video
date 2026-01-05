@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# Make 1000 png files:
+./annotate-gay
+
+# Make a video from those png files.
+ffmpeg -r 100 -f image2 -s 1920x1080 -i %03d.png -vcodec libx264 -crf 1 gay.mp4

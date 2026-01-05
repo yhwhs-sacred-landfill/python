@@ -1,0 +1,16 @@
+#!/usr/bin/python3
+
+# A simple example of a coroutine.
+
+def grep(pattern):
+    print("Looking for %s" % pattern)
+    while True:
+        line = (yield)
+        if pattern in line:
+            print(line)
+
+g = grep("python")
+next(g)
+g.send("Yeah, but no, but yeah, but no")
+g.send("A series of tubes")
+g.send("python generators rock!")

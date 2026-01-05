@@ -1,0 +1,33 @@
+#!/bin/bash
+
+DATA_DIR="data"
+
+INPUT_FILE="david-buss-ed-handbook-of-evolutionary-psychology.pdf"
+
+# parameters are left, top, right, bottom (in that order).
+pdfcrop --margins '-70 -90 -70 -100' "${DATA_DIR}/${INPUT_FILE}" "${DATA_DIR}/evpsych-cropped.pdf"
+
+# turn it into a text file
+pdftotext "${DATA_DIR}/evpsych-cropped.pdf"
+
+# the lines without any lowercase letters are
+# either page numbers, section headings, or garbage.
+cat "${DATA_DIR}/evpsych-cropped.txt" \
+  | grep -Pv '^[^a-z]+$' \
+  > "${DATA_DIR}/evpsych-input-pre.txt"
+
+cat "${DATA_DIR}/evpsych-input-pre.txt" \
+  | sed -r 's@[“”]@"@g' \
+  | sed -r "s@[‘’]@'@g" \
+  | sed -r 's@ – @ -- @g' \
+  | sed -r "s@[ ]?–[ ]?@-@g" \
+  | strings \
+  > "${DATA_DIR}/evpsych-input.txt"
+
+# Final step: Split at the periods that appear to be
+# at the end of english sentences (i.e., not splitting
+# at the periods in the middle of APA citations), in
+# lines of at least 200 characters (arbitrary choice),
+# and write the output to the file evpsych.txt in the
+# current directory.
+./prepare-final-input

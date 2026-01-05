@@ -1,0 +1,2 @@
+ip,date,qtstart,qtend,computer,condition,random,perm,strategyforward,strategybackward,accidental,touchtype,age,sex,handedness,primaryrace,english,multilingual
+128.111.112.227,2/5/2015,12:41,12:42,5,2,3389,8187,visual,auditory,4,True,1996,M,R,Asian,False,True

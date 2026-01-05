@@ -1,0 +1,11 @@
+#!/usr/bin/ipython3 -i
+
+from IPython import get_ipython
+
+ipython = get_ipython()
+
+ipython.run_cell_magic("script", "--out ret bash", "echo cake")
+
+print(f"ret is {ret}")
+
+

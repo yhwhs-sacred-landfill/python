@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+
+# On 2021-12-28, I used this script to update the timestamps
+# on files in this directory to be consistent with their true
+# history from an old folder on my external hard drive.
+
+import os
+import re
+import sys
+import pickle
+import hashlib
+import datetime
+import collections
+import multiprocessing as mp
+
+class File:
+
+    def __init__(self, path):
+        self.path = path
+        self.filebytes = open(path, 'rb').read()
+        self.hash = hashlib.md5(self.filebytes).hexdigest()
+        self.stat = os.stat(path)
+        self.mtime = datetime.datetime.fromtimestamp(self.stat.st_mtime)
+        self.ctime = datetime.datetime.fromtimestamp(self.stat.st_ctime)
+        self.root = self.path.split('/')[0] + '/'
+        self.stem = re.sub(self.root, '', self.path)
+
+    def __eq__(self, other):
+        return self.hash == other.hash
+
+    def __repr__(self):
+        mtime = self.mtime.isoformat()
+        ctime = self.ctime.isoformat()
+        return f"File(path={self.path}, mtime={mtime}, ctime={ctime})"
+
+class FilePair:
+
+    def __init__(self, old, new):
+        self.old = old
+        self.new = new
+        assert self.old.hash == self.new.hash
+
+    def __repr__(self):
+        return f"old={self.old}, new={self.new}"
+
+
+class Directory:
+
+    def __init__(self, path):
+        self.path = path
+        self.stat = os.stat(path)
+        self.mtime = datetime.datetime.fromtimestamp(self.stat.st_mtime)
+        self.ctime = datetime.datetime.fromtimestamp(self.stat.st_ctime)
+        self.root = self.path.split('/')[0] + '/'
+        self.stem = re.sub(self.root, '', self.path)
+
+    def __eq__(self, other):
+        return self.stem == other.stem
+
+    def __repr__(self):
+        mtime = self.mtime.isoformat()
+        ctime = self.ctime.isoformat()
+        return f"Directory(path={self.path}, mtime={mtime}, ctime={ctime})"
+
+def findfiles(dirname):
+    popen = os.popen(f"find {dirname} -type f")
+    for line in popen:
+        yield line.strip()
+
+def finddirs(dirname):
+    popen = os.popen(f"find {dirname} -type d")
+    for line in popen:
+        yield line.strip()
+
+def tofile(path):
+    file = File(path)
+    print(file)
+    return file
+
+olddir = 'python-original/'
+newdir = 'python3/'
+if not os.path.exists(newdir):
+    print(f"newdir should be another copy of the full python dir.")
+    sys.exit(1)
+
+with mp.Pool(mp.cpu_count()) as pool:
+    oldfiles = pool.map(tofile, findfiles(olddir))
+    newfiles = pool.map(tofile, findfiles(newdir))
+
+hashes = collections.defaultdict(list)
+for file in oldfiles:
+    hashes[file.hash].append(file)
+for file in newfiles:
+    hashes[file.hash].append(file)
+
+hashes = dict(hashes)
+hashes = {k:v for k,v in hashes.items()}
+with open('hashes.pkl', 'wb') as fp:
+    pickle.dump(hashes, fp)
+
+print(f"Saved hashes.pkl")
+
+pairs = []
+for hash, files in hashes.items():
+    if len(files) != 2:
+        continue
+    a, b = files
+    if a.root.startswith(olddir) and b.root.startswith(newdir):
+        pair = FilePair(old=a, new=b)
+        pairs.append(pair)
+    elif b.root.startswith(olddir) and a.root.startswith(newdir):
+        pair = FilePair(old=b, new=a)
+        pairs.append(pair)
+    else:
+        continue
+
+singles = []
+for hash, files in hashes.items():
+    if len(files) == 1:
+        singles.append(files[0])
+
+for single in singles:
+    if single.path.startswith(olddir):
+        print(single)
+
+sys.exit(0)
+
+for pair in pairs:
+    old, new = pair.old, pair.new
+    olddirname = os.path.dirname(olddir)
+    newdirname = os.path.dirname(newdir)
+    cmd = f"touch -r '{old.path}' '{new.path}'"
+    os.system(cmd)
+    cmd = f"touch -r '{olddirname}' '{newdirname}'"
+    os.system(cmd)
+

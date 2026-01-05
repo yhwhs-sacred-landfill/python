@@ -1,0 +1,72 @@
+#!/usr/bin/env python
+
+import os, re
+from bs4 import BeautifulSoup
+
+try:
+    import urllib.request as urllib
+except:
+    import urllib
+
+def getUrlsForPage(pagenum):
+    domain  = 'http://www.ted.com'
+    url = domain + '/talks/browse?page=' + str(pagenum)
+    page = urllib.urlopen(url).read()
+    soup = BeautifulSoup(page)
+    suburls = [ tag['href'] for tag in soup('a') if '/talks' in tag['href'] ]
+    suburls = sorted(set(suburls))
+    suburls = [ domain+suburl for suburl in suburls if not 'talks/browse' in suburl ]
+    return suburls
+
+def getFileFromSuburl(suburl):
+    subpage = str(urllib.urlopen(suburl).read())
+    filename = suburl.split('/')[-1]
+    try:
+        filelink = re.findall('[^"]*mp3[^"]*', subpage)[0]
+        filename += '.mp3'
+    except:
+        try:
+            filelink = re.findall('[^"]*\.mp4\?api[^"]*', subpage)[-1]
+            filename += '.mp4'
+        except:
+            pass
+    finally:
+        if os.path.exists(filename):
+            print("Already have %s. Moving on." % filename)
+            return
+        else:
+            try:
+                print("Downloading: %s" % filename)
+                urllib.urlretrieve(filelink, filename)
+            except:
+                os.system('echo %s >> missing' % filename)
+                pass
+
+def video2audio():
+    print("TRANSLATING MP4 FILES TO MP3")
+    mp4files = list(filter(lambda file: '.mp4' in file, os.listdir()))
+    for mp4file in mp4files:
+        print("Translating mp4 to mp3: %s" % mp4file)
+        cmd = """ffmpeg -loglevel quiet -i %s -vn -ar 44100 -ac 2 -b:v 64k -f mp3 %s""" % (mp4file, mp4file[:-1]+'3')
+        os.system(cmd)
+        os.remove(mp4file)
+
+def main():
+    sandbox='TED'
+    if not os.path.exists(sandbox):
+        os.mkdir(sandbox)
+    os.chdir(sandbox)
+    for pagenum in range(6,13):
+        print("GETTING FILES FROM PAGE %s" % str(pagenum))
+        suburls = getUrlsForPage(pagenum)
+        for suburl in suburls:
+            getFileFromSuburl(suburl)
+    video2audio()
+
+try:
+    main()
+except KeyboardInterrupt:
+    pass
+    # os.chdir('..')
+    # os.system('rm -r TED')
+

@@ -1,0 +1,37 @@
+#!/usr/bin/python3
+
+import random
+import asyncio
+
+
+class AsyncCountdown:
+
+    def __init__(self, start):
+        self.start = start
+        self.n = self.start
+
+    def __aiter__(self):
+        return self
+
+    async def __anext__(self):
+        await asyncio.sleep(random.random())
+        self.n -= 1
+        if self.n < 0:
+            raise StopAsyncIteration
+        return self.n + 1
+
+
+async def async_for(n = 10, label = ''):
+    prefix = '' if label is '' else f'{label}: '
+    async for k in AsyncCountdown(n):
+        print(f'{prefix}T-minus {k}')
+
+loop = asyncio.get_event_loop()
+
+futures = (async_for(n = 10, label = i) for i in range(10))
+
+loop.run_until_complete(
+    asyncio.gather(*futures)
+)
+
+loop.close()

@@ -1,0 +1,58 @@
+#!/usr/bin/python3
+
+import os, sys, re, glob, time
+
+# NOTE: This is from an old version of this code, but it still explains
+# some of the underlying issues reasonably well, so I'll keep it around.
+#
+# All the complexity of this generator lives in the line "x = yield i**2"
+# =======================================================================
+# When we call r = next(g) on an instance of gen, we get:
+# x is None             # Printed from inside gen()
+# i is (whatever i is)  # Printed from inside gen()
+# r is i**2             # Outside gen(): The value that gen() yielded.
+# 
+# When we call r = g.send(value) on an instance of gen, we get:
+# x is value            # Printed from inside gen()
+# i is (whatever i is)  # Printed from inside gen()
+# r is i**2             # Outside gen(): The value that gen() yielded.
+
+error   = '\033[01;33m'
+green   = '\033[01;32m'
+blue    = '\033[01;34m'
+white   = '\033[00m'
+
+def graceful(f):
+    def wrapped(*args, **kwargs):
+        try: return f(*args, **kwargs)
+        except KeyboardInterrupt: sys.exit("\b\b%sClean exit" % error)
+    return wrapped
+
+@graceful
+def server():
+    print("Server has begun execution")
+    send = 0
+    while True:
+        recv = yield send
+        time.sleep(0.1)
+        send = recv + 2
+        print(blue + "%s -> server -> %s" % (recv, send) + white)
+        
+@graceful
+def client(server):
+    print("Client has begun execution")
+    send = 100
+    server.send(None)   # Same as next(server). Gets us to the 1st yield.
+    while send < 150:
+        recv = server.send(send)
+        time.sleep(0.1)
+        send = recv + 1
+        print(green + "%s -> client -> %s" % (recv, send) + white)
+
+s = server()        # This is a generator
+c = client(s)       # This is a regular function
+
+# client(server())  # This does the same thing as the two lines above
+
+
+

@@ -1,0 +1,103 @@
+#!/usr/bin/python3
+
+import os
+import re
+import sys
+import time
+import requests
+
+import aiohttp
+import aiofile # AIOFile, Reader, Writer
+import asyncio
+
+from operator import add
+from functools import reduce
+
+import multiprocessing as mp
+
+def split_list(list, pieces):
+    n = int(len(list) / pieces)
+    return [list[i:i + n] for i in range(0, len(list), n)]
+
+
+base_urls = [
+    'http://boards.4chan.org/b/thread/771806674/ylyl-you-must-reply-with-your-own-image-if-you',
+    'http://boards.4chan.org/b/thread/771822713/michigan-sluts',
+    'http://boards.4chan.org/gif/thread/12937175/alexis-texas',
+    'http://boards.4chan.org/gif/thread/12937335',
+    'http://boards.4chan.org/gif/thread/12965633/arab-girls',
+    'http://boards.4chan.org/hr/thread/3176949/kpop-general-favorite-edition',
+    'http://boards.4chan.org/hr/thread/3162135/celeb-thread-challenge-must-be-nude-or-semi-nude',
+    'http://boards.4chan.org/hr/thread/3161642/jessica-nigri',
+    'http://boards.4chan.org/hr/thread/3176279/tsg-taylor-swift-general',
+    'http://boards.4chan.org/hr/thread/3131819/adelaide-kane',
+    'http://boards.4chan.org/s/thread/18236377/artistic-nudes',
+    'http://boards.4chan.org/hc/thread/1358310/blowjob-eyes',
+    'http://boards.4chan.org/hc/thread/1354078/sluts-in-wedge-heels',
+    'http://boards.4chan.org/hc/thread/1304730',
+    'http://boards.4chan.org/hc/thread/1354776',
+    'http://boards.4chan.org/hc/thread/1345381',
+    'http://boards.4chan.org/hc/thread/1351618/dumb-dirty-slut-exposed',
+    'http://boards.4chan.org/hc/thread/1343642',
+    'http://boards.4chan.org/hc/thread/1337911',
+    'http://boards.4chan.org/hc/thread/1353733',
+    'http://boards.4chan.org/hc/thread/1355527',
+    'http://boards.4chan.org/hc/thread/1326950',
+    'http://boards.4chan.org/hc/thread/1354665',
+]
+
+async def get_suburls(loop, client, url):
+    print(f'Asynchronously fetching suburls in page {url}')
+    async with client.get(url) as response:
+        assert response.status == 200, f'failed: url {url}'
+        page = await response.read()
+        return [f'http:{link}' for link in re.findall('//is2.4chan.org/[^"]+', page.decode())]
+
+async def fetch(loop, client, url):
+    try:
+        basename = os.path.basename(url)
+        print(f"fetch: before 'async with client.get(url)' with url {url}")
+        async with client.get(url) as response:
+            assert response.status == 200
+            print(f"fetch: after 'async with client.get(url)' with url {url}")
+            content = await response.read()
+            print(f"fetch: after 'await response.read()' with url {url}")
+            aio_file = aiofile.AIOFile(basename, 'wb+', loop = loop)
+            await aio_file.write(content)
+            print(f"fetch: after 'await aio_file.write(content)' with url {url}")
+            await aio_file.fsync()
+            print(f"fetch: after 'await aio_file.fsync()' with url {url}")
+            aio_file.close()
+    except aiohttp.client_exceptions.ServerDisconnectedError:
+        print(f'fetch: got server disconnected error for url {url}')
+
+DATA_DIR = 'files'
+
+if not os.path.exists(DATA_DIR):
+    os.makedirs(DATA_DIR, exist_ok = True)
+
+loop = asyncio.get_event_loop()
+
+# asynchronously get image links from all pages
+client = aiohttp.ClientSession(loop = loop)
+futures = [asyncio.ensure_future(get_suburls(loop, client, base_url)) for base_url in base_urls]
+url_lists = loop.run_until_complete(asyncio.gather(*futures))
+urls = reduce(add, url_lists)
+
+def async_get(loop, urls):
+    # asynchronously get all images
+    client = aiohttp.ClientSession(loop = loop)
+    futures = [asyncio.ensure_future(fetch(loop, client, url)) for url in urls]
+    results = loop.run_until_complete(asyncio.gather(*futures))
+    client.close()
+
+os.chdir(DATA_DIR)
+
+before = time.time()
+async_get(loop, urls)
+after = time.time()
+print(f"Total time: {after - before} seconds")
+
+os.chdir('..')
+
+loop.close()

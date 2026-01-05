@@ -1,0 +1,20 @@
+#!/usr/bin/python3
+
+# This was useful in fixing an ascii/utf-8 character
+# encoding goofup in an earlier version, but I'm ~80%
+# sure it's not required anymore. Note: the fact that
+# we're replacing null bytes + one chat with newlines
+# here isn't the important part. In the original version,
+# simply having python *3* read the files and rewrite
+# them seemed to be a more reliable way to convert from
+# ascii/iso/whatever to unicode, presumably since
+# strings in python 3 are always unicode by default.
+
+import re, glob
+
+files = sorted(glob.glob('saved-logs/*.log'))
+
+for file in files:
+    contents = open(file).read()
+    contents = re.sub('\x00.', '\n', contents)
+    print(contents, file = open(file, 'w'))

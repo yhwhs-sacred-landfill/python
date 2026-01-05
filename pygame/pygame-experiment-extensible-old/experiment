@@ -1,0 +1,155 @@
+#!/usr/bin/python2 -B
+
+from __future__ import division, print_function
+from Constants import *
+from Classes import Clickable, Button, Hero, Background, Text, Image
+import re
+import time
+import pygame
+
+fn  = "results/log-%s" % re.sub(' +', '-', time.asctime()).lower()
+log = open(fn, "w")
+start_time = time.clock()
+
+pygame.init()
+pygame.font.init()
+pygame.mixer.init()
+pygame.display.set_caption("Yo mama's experiment")
+screen = pygame.display.set_mode((w, h))
+music = pygame.mixer.Sound("sounds/music.wav")
+music.play()
+
+
+def makeSlideList():
+
+    slideList = []
+    slideList.append(Slide(screen, msg = welcome))
+    slideList.append(Slide(screen, msg = instructions))
+
+    ### Here's how to make a super custom slide ###
+    imageObject = Image("pictures/unicorn.jpg", x = 100, y = 50, 
+                        w = w - 200, h = h - 300 + 30)
+    textObject  = Text("How does this make you feel?", 
+                        position = (w/2, 350))
+    goodButton = Button(screen, position = (20,  h - 70), msg="Good!")
+    badButton  = Button(screen, position = (w-120, h - 70), msg="Bad")
+
+    # We can overload the default methods for the Button instance
+    oldOnClick = goodButton.onClick
+    goodButton.onClick = lambda self: \
+        (log.write("User picked: good\n"), oldOnClick(self))
+    badButton.onClick  = lambda self: \
+        (log.write("User picked: bad\n"), oldOnClick(self))
+
+    misc = [imageObject, textObject, goodButton, badButton]
+    customSlide = Slide(screen, defaultButton = False, misc = misc)
+    slideList.append(customSlide)
+    ### End of custom slide example ###
+
+    finalSlide = Slide(screen, bg_path = "pictures/fin.png")
+    finalSlide.button.setLabel("Bye!")
+    slideList.append(finalSlide)
+
+    return slideList
+
+
+class State:
+
+    def __init__(self):
+
+        self.index  = 0
+        self.slides = makeSlideList()
+        self.slide  = self.slides[self.index]
+        self.done   = False
+        self.pressedkeys = []
+
+    def goToNextSlide(self):
+        try: self.index += 1; self.slide  = self.slides[self.index]
+        except IndexError:   self.done   = True
+
+    def goToPrevSlide(self):
+        if (self.index == 0): pass
+        else: self.index -= 1; self.slide  = self.slides[self.index]
+
+    def key_handler(self):
+        if   event.key == pygame.K_SPACE:       self.goToNextSlide()
+        elif event.key == pygame.K_BACKSPACE:   self.goToPrevSlide()
+
+
+class Slide:
+    def __init__(self, screen, 
+                    bg_path         = "pictures/background.jpg", 
+                    msg             = None,
+                    defaultButton   = True,
+                    misc            = []
+                ):
+
+        self.objects    = []
+        self.screen     = screen
+
+        self.background = Background(screen, path = bg_path)
+        self.objects.append(self.background)
+
+        # Optional slide elements
+        if msg is not None:
+            self.text = Text(msg)
+            self.objects.append(self.text)
+
+        if defaultButton:
+            self.button = Button(screen)
+            self.objects.append(self.button)
+
+        self.misc       = misc
+        [self.objects.append(obj) for obj in self.misc]
+
+        self.hero       = Hero()
+        self.objects.append(self.hero)
+        
+
+    def update(self, state):
+        [obj.update(state) for obj in self.objects 
+            if hasattr(obj, 'update')]
+
+    def draw(self, screen):
+        [obj.draw(screen) for obj in self.objects]
+
+
+
+state = State()
+
+
+while not state.done:
+
+    for event in pygame.event.get():
+
+        if event.type == pygame.KEYDOWN:
+            state.pressedkeys.append(event.key)
+
+            state.key_handler()
+            # Let users go to next slide using spacebar
+            # if event.key == pygame.K_SPACE: state.goToNextSlide()
+
+        elif event.type == pygame.KEYUP:
+            try: state.pressedkeys.remove(event.key)
+            except: pass
+
+        elif event.type == pygame.MOUSEBUTTONDOWN:
+            [obj.handle(event, state) for obj in state.slide.objects
+                if isinstance(obj, Clickable)]
+
+        elif event.type == pygame.QUIT:
+            state.done = True
+            break
+
+    state.slide.update(state)
+    state.slide.draw(screen)
+    pygame.display.flip()
+
+# GTFO
+music.stop()
+pygame.quit()
+end_time = time.clock()
+log.write("Total duration: %s seconds\n" % (end_time - start_time))
+log.close()
+
+

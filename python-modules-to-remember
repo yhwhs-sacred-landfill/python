@@ -1,0 +1,4 @@
+# Python modules to remember
+* pyquery - jquery for python, works like beautifulsoup but often easier.
+* appdirs - dynamically determine where ~/.cache, ~/.local/share etc equivalents are for any os.
+* gleam - seems to be a really good visualize-y tool.

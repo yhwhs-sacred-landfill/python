@@ -1,0 +1,8 @@
+#!/usr/bin/python3
+
+import os, sys, time
+
+print("In hot potato 1")
+time.sleep(0.5)
+cmd = "%s/hot-potato-2" % os.getcwd()
+os.execl(cmd, 'x')

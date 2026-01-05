@@ -1,0 +1,37 @@
+#!/usr/bin/python3
+
+"""
+The function `countdown` below is an async generator,
+and allows us to use an async for loop to iterate over it.
+"""
+
+import random
+import asyncio
+
+async def format(n):
+    return f"{n} seconds"
+
+async def countdown(n):
+    while n > 0:
+        await asyncio.sleep(random.random())
+        yield await format(n)
+        n -= 1
+
+async def async_job(n, label = ''):
+    outputs = []
+    async for k in countdown(n):
+        output = f'{label}T-minus {k}'
+        print(output)
+        outputs.append(output)
+    return output
+
+async def main():
+    num_coroutines = 5
+    countdown_from = 10
+    async_jobs = [
+        async_job(n = countdown_from, label = f"Task {i}: ")
+        for i in range(num_coroutines)
+    ]
+    return await asyncio.gather(*async_jobs)
+
+asyncio.run(main())

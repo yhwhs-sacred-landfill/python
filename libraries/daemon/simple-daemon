@@ -1,0 +1,37 @@
+#!/usr/bin/python3.4
+
+import os, sys, time
+
+# Start it: ./simple-daemon start 
+# Stop it:  ./simple-daemon stop
+
+BASENAME = os.path.basename(sys.argv[0])
+STDOUT = '/home/jason/Desktop/{0}.log'.format(BASENAME)
+
+try:
+    from daemon import runner
+except:
+    sys.stdout.write("Need the 'daemon' module.\n"
+    "Gentoo: emerge -a dev-python/python-daemon\n"
+    "Arch:  pacman -S python-daemon\n"
+    "Debian: apt-get install python-daemon\n")
+    sys.exit(1)
+
+class App:
+    def __init__(self):
+        self.stdin_path = '/dev/null'
+        self.stdout_path = STDOUT
+        self.stderr_path = STDOUT
+        self.pidfile_path =  '/tmp/{0}.pid'.format(BASENAME)
+        self.pidfile_timeout = 5
+
+    def run(self):
+        i = 0
+        while True:
+            print("{0}: Howdy!  Gig'em!  Whoop!".format(i))
+            i += 1
+            time.sleep(1)
+
+app = App()
+daemon_runner = runner.DaemonRunner(app)
+daemon_runner.do_action()
